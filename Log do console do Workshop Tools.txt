@@ -1,0 +1,1791 @@
+Connection in progress...
+==========================================================
+=============== VConsole Buffered Messages ===============
+==========================================================
+Steam AppId(570), BreakpadId(375360)
+InitSteamLogin: Initializing breakpad.
+SteamAPI_Init succeeded.  SteamID is [U:1:67855589] (76561198028121317), AppID is 570
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting non standard break pad app id: 375360
+CSteam3Client::Activate succeeded.  SteamID is [U:1:67855589] (76561198028121317), AppID is 570
+Visibility enabled.
+USRLOCAL path using Steam profile data folder:
+C:\Program Files (x86)\Steam\userdata\67855589\570\local
+Determined driver version for graphics adapter 0 [output 0] '': 32.0.21045.29003
+Creating render device for graphics adapter 0 'AMD Radeon RX 6600' [VendorId 0x1002 / DeviceId 0x73FF]: 32.0.21045.29003
+Loaded video settings config from 'cfg\video_tools.txt'
+Successfully created dx11 swap chain [    Discard |    NoTear]
+Pagefile: estimated 1mb CPU 7379mb GPU needed, 21904mb pagefile free
+---------------
+Path ID:             File Path:
+ADDONS               "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota_addons\" 
+CONTENT              "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\content\dota_addons\horde_mode_custom_habilities\" 
+CONTENT              "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\content\dota\" 
+CONTENT              "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\content\core\" 
+CONTENTADDONS        "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\content\dota_addons\" 
+CONTENTROOT          "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\content\" 
+DEFAULT_WRITE_PATH   "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\pak01.vpk" (vpk) C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\pak01.vpk
+DEFAULT_WRITE_PATH   "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\" 
+EXECUTABLE_PATH      "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\bin\win64\" 
+EXECUTABLE_PATH      "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\bin\" 
+GAME                 "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota_addons\horde_mode_custom_habilities\" 
+GAME                 "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\pak01.vpk" (vpk) C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\pak01.vpk
+GAME                 "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\pak01.vpk" (vpk) C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\pak01.vpk
+GAME                 "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\shaders_pc.vpk" (vpk) C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\shaders_pc.vpk
+GAME                 "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\shaders_pc.vpk" (vpk) C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\shaders_pc.vpk
+GAME                 "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\" 
+GAME                 "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\" 
+GAMEBIN              "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\bin\win64\" 
+GAMEBIN              "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\bin\" 
+GAMEBIN              "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\bin\win64\" 
+GAMEBIN              "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\bin\" 
+GAMEROOT             "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\" 
+MOD                  "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\pak01.vpk" (vpk) C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\pak01.vpk
+MOD                  "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\" 
+PLATFORM             "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\pak01.vpk" (vpk) C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\pak01.vpk
+PLATFORM             "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\" 
+SHADER_SOURCE        "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\src\shaders\dota\" 
+SHADER_SOURCE        "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\src\shaders\core\" 
+SHADER_SOURCE        "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\src\shaders\dota_core\" 
+SHADER_SOURCE_MOD    "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\src\shaders\dota\" 
+SHADER_SOURCE_ROOT   "C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\src\shaders\" 
+USRLOCAL             "C:\Program Files (x86)\Steam\userdata\67855589\570\local\" 
+command line arguments:
+-addon horde_mode_custom_habilities -tools -steam -condebug
+Initialized low level socket/threading support.
+Set SteamNetworkingSockets P2P_STUN_ServerList to '155.133.227.50:3478' as per SteamNetworkingSocketsSerialized
+SDR RelayNetworkStatus:  avail=Attempting  config=Attempting  anyrelay=Not Attempted   (Attempt #1 to fetch config (only-if-cached) from https://api.steampowered.com/ISteamApps/GetSDRConfig/v1?appid=570)
+AuthStatus (steamid:76561198028121317):  Attempting  (Requesting cert)
+Pending ping measurement until network config is obtained.
+SDR RelayNetworkStatus:  avail=Attempting  config=Attempting  anyrelay=Waiting   (Attempt #1 to fetch config (only-if-cached) from https://api.steampowered.com/ISteamApps/GetSDRConfig/v1?appid=570)
+Got ISteamNetworkingSockets user interfaces from standalone lib
+Network System Initialized
+Initialized Embree v4.04.00.
+Parse error on scripts/surfaceproperties_steamaudio.txt: Failed to open file
+Parse error on scripts/surfaceproperties_steamaudio.txt: Failed to open file
+AssetSystem: Mod 'dota' set to read-only
+AssetSystem: Mod 'core' set to read-only
+Failed to find mod help file 'resource/toolhelp_models_gamedata_fgd_brazilian.txt' (dota) - new help will be written to 'C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\resource\toolhelp_models_gamedata_fgd_brazilian.txt'
+Failed to find mod help file 'resource/toolhelp_models_base_fgd_brazilian.txt' (core) - new help will be written to 'C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\resource\toolhelp_models_base_fgd_brazilian.txt'
+Failed to find mod help file 'resource/toolhelp_modeldoc_editor_brazilian.txt' (dota) - new help will be written to 'C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\resource\toolhelp_modeldoc_editor_brazilian.txt'
+Failed to find help file 'resource/toolhelp_helpsystem_brazilian.txt' - new help will be written to 'C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\resource\toolhelp_helpsystem_brazilian.txt'
+Failed to find mod help file 'resource/toolhelp_dota_fgd_brazilian.txt' (dota) - new help will be written to 'C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\resource\toolhelp_dota_fgd_brazilian.txt'
+Failed to find mod help file 'resource/toolhelp_base_fgd_brazilian.txt' (core) - new help will be written to 'C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\resource\toolhelp_base_fgd_brazilian.txt'
+Registering system tool for extension:           '.css':                       Visual Studio Code (exe 'C:\Users\Salatiel\AppData\Local\Programs\Microsoft VS Code\Code.exe' args '"{FilePath}"')
+Registering system tool for extension:           '.xml':                           Microsoft Edge (exe 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe' args '--single-argument {FilePath}')
+Registering system tool for extension:           '.svg':                                    Brave (exe 'C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe' args '--single-argument {FilePath}')
+Registering system tool for extension:           '.txt':                                Notepad++ (exe 'C:\Program Files\Notepad++\notepad++.exe' args '"{FilePath}"')
+AssetSystem loaded persistent info from 3 layers / 401777 assets in 0.87s
+Scanning for Asset Files (1/6): 'Game (dota_addons/horde_mode_custom_habilities)' = C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota_addons\horde_mode_custom_habilities\, previously scanned 0 directories and 0 files
+Scanning for Asset Files (2/6): 'Game (dota)' = C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\, previously scanned 480 directories and 4925 files
+Scanning for Asset Files (3/6): 'Game (core)' = C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\core\, previously scanned 480 directories and 4925 files
+Scanning for Asset Files (4/6): 'Content (dota_addons/horde_mode_custom_habilities)' = C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\content\dota_addons\horde_mode_custom_habilities\, previously scanned 480 directories and 4925 files
+Scanning for Asset Files (5/6): 'Content (dota)' = C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\content\dota\, previously scanned 956 directories and 9827 files
+Scanning for Asset Files (6/6): 'Content (core)' = C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\content\core\, previously scanned 956 directories and 9827 files
+AssetSystem files scanned in 0.09 seconds.
+AssetSystem pruned 0 stale assets
+Asset System - Updating dependency information...
+AssetSystem dependency data propagated in 2.36s (refreshed 1663 of 401542)
+AssetSystem dependency graph created in 2.41 seconds.
+AssetSystem saved persistent info for 1 layers / 4902 assets in 0.010 sec
+AssetSystem initialized in 3.40 seconds. [0.87 load, 0.09 scan, 2.41 dependencies, 0.01 save]
+Failed to find help file 'resource/toolhelp_fgd_from_asset_brazilian.txt' - new help will be written to 'C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\resource\toolhelp_fgd_from_asset_brazilian.txt'
+Clamping split screen users to 1 due to -tools mode.
+Sound Initialization: Finish, Device Sampling Rate: 44100
+ILocalize::AddFile() failed to load file "resource/keybindings_brazilian.txt".
+Failed loading resource "panorama/dynamic_images_teamfandom_12_2163.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_9247354.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_7554697.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_1061269.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_7422789.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_5.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_15.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8261648.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8605863.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_10150413.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8376426.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8724984.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8597391.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_7732977.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8261554.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_9467224.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8702318.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_10149530.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8724984.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8260932.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_10136357.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_2672298.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8169775.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8255756.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_6209166.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_1838315.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_2672298.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_2163.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_9823272.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8261554.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_crownfall.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_9572001.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_dark_carnival.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_ti12.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_9964962.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_9247354.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_8261500.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_7119388.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_5017210.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_8255888.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_2586976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_726228.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_2163.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_9351740.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_13_10150538.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_9640842.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_9691969.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_8291895.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_9651185.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_7732977.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_9303484.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_9572001.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_7119388.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_9467224.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_8255888.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_36.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_9247354.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_12_8261500.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_8261500.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_8599101.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_5.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_9467224.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_9303484.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_8255888.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_9255039.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_8597976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_8291895.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_8605863.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_7119388.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_8728920.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_2163.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_8254400.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8599101.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_15.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_11_9080405.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_7119388.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8574561.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8255888.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8255756.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8597976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8291895.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8894818.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8724984.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8254400.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8244493.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8605863.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8728920.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_7391077.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_8260983.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_2163.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8724984.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_10_39.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8574561.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8975678.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8971308.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_9019673.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8261500.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_7453020.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8668460.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8944440.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8736661.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_1061269.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_7391077.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_7119388.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8244493.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_6209166.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_39.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8525778.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8376696.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_2672298.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_9017006.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8598633.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8375259.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8588969.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8118197.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8261882.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8255756.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8254145.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8545488.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_7732977.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8255888.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8254400.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8261554.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_7422789.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_2586976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8607159.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_5014799.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8856662.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8230115.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8680612.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8686313.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8687717.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8599101.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8894818.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_2163.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_111474.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8291895.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8390848.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_1838315.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8597391.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8944302.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8572181.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8597976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8214850.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_7554697.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8740097.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_7119077.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_7626304.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8728920.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8205424.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8376426.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8606828.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8604954.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_36.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_7300277.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_7584152.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_9_8740972.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_7626304.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8944337.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_7584152.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_9017006.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_7391077.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_36.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8616073.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_15.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8255756.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8686786.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_2672298.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8291895.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8254145.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8205424.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_7390454.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8607159.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8390848.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8686313.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8597976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8863825.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8525778.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8944440.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_1061269.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8261882.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_5014799.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8856662.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8244493.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8169775.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8702318.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_1838315.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8604954.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8606828.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8318683.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8687717.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8944302.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8733722.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_7422789.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_7453020.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8736661.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8230115.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_726228.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8740097.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_5.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8668460.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8261500.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_7119077.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8588969.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8599101.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8118197.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8376696.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8545488.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_7119388.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_111474.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8254400.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8894818.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8255888.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8574561.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_2163.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_7554697.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_39.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_2586976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8944221.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8605863.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8260983.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8728920.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_7300277.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_8_8214850.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8863825.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_7390454.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8572181.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8936210.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8261554.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8736661.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8254145.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8214850.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_726228.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8244493.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8261500.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_4.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_7453020.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_6209804.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_1520578.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_15.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8687717.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_6209166.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8733722.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_5.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8545488.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8616073.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8588969.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8724829.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8944440.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8261648.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8421850.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8376696.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8255888.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_7422789.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_7119388.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_36.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_5014799.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8131728.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8856662.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_1061269.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8686786.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8538804.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8740097.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8574561.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8894818.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8944302.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8597391.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8261882.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8740972.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8725475.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8230115.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8390848.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8126892.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8607159.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8582076.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8680612.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8668460.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_7391077.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8375259.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_7300277.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8291895.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8604954.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_7732977.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8118197.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_7119077.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8597976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_350190.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8606828.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8944221.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8728920.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8605863.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_7554697.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8376426.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8318683.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8344760.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8254400.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8205424.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_39.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8260983.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_111474.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_1838315.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_2586976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8525778.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_8599101.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_7_2163.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_726228.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8131728.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8724984.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8261500.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_7119077.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_2163.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8525778.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_6209804.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8728920.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_36.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8721219.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8597976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_7390454.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_1838315.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_2672298.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8605863.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8376426.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8214850.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_350190.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_2586976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_39.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_15.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8254400.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8291895.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_7391077.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_7119388.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_7732977.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8599101.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_6_8260983.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_1520578.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8230115.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8597183.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8572181.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_7554697.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8255888.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8686313.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8740972.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8598633.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8741446.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8118197.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8124688.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8606828.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8686786.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8390848.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_46.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8214850.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_7390454.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8728920.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8244493.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8205424.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_2108395.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8736661.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8375259.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_1061269.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_39.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8254400.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8597391.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8616073.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8607159.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8588969.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_36.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8260932.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8605863.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8376426.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8261882.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_111474.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8574561.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8291895.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_7119388.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_7732977.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8599101.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8126892.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8255756.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8721219.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8582076.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8545488.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8360138.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8260983.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_6209804.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8261500.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_5.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_5055770.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8421850.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8724829.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_2289950.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8525778.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_7356881.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_6209166.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_7407260.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_4.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_7453020.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8668460.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8724984.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_2586976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_5014799.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_7391077.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8261648.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8180753.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8680612.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_15.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_726228.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_7119077.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8272699.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8604954.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8597976.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8687717.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8376696.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_350190.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8725475.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8169775.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8131728.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_teamfandom_5_8318683.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_plus.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_dark_carnival_game_mode.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_events.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_ti15.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_ti14.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_monster_hunter.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_ti13.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_fall2021.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_ti11.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_spring2021.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_ti10.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_ti8.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_ti9.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_ti7.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_staging.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_set_portraits.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_profile_backgrounds.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_abilities.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_splash_ads.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_profile_badges.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images_heroes.vpdi_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/dynamic_images.vpdi_c" (ERROR_FILEOPEN: File not found)
+BUG:  client couldn't look up codegen info for CEntityClass()
+CClientSteamContext init ok, logged on = 1
+BUG:  server couldn't look up codegen info for CEntityClass()
+Event System loaded 94 events from file: vpk:C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/core/pak01.vpk:resource/core.gameevents.
+Event System loaded 277 events from file: vpk:C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota/pak01.vpk:resource/game.gameevents.
+CGameEventManager::AddListener: event 'client_reload_addon_game_keyvalues' unknown.
+[Ability Schema]: Next 10 available ids are: 264,276,314,315,341,342,345,373,410,415,
+Hero npc_dota_hero_juggernaut is using an invalid ability special_bonus_unique_juggernaut in its bot skill build!
+Hero npc_dota_hero_nevermore is using an invalid ability special_bonus_unique_nevermore_4 in its bot skill build!
+Hero npc_dota_hero_tiny is using an invalid ability special_bonus_strength_8 in its bot skill build!
+Hero npc_dota_hero_kunkka is using an invalid ability special_bonus_spell_aoe_100 in its bot skill build!
+Hero npc_dota_hero_lina is using an invalid ability special_bonus_attack_damage_25 in its bot skill build!
+Hero npc_dota_hero_witch_doctor is using an invalid ability special_bonus_hp_200 in its bot skill build!
+Hero npc_dota_hero_necrolyte is using an invalid ability special_bonus_spell_aoe_75 in its bot skill build!
+Hero npc_dota_hero_warlock is using an invalid ability special_bonus_unique_warlock_upheaval_aoe in its bot skill build!
+Hero npc_dota_hero_skeleton_king is using an invalid ability special_bonus_attack_speed_50 in its bot skill build!
+Hero npc_dota_hero_death_prophet is using an invalid ability special_bonus_unique_death_prophet_exorcism_duration_on_kill in its bot skill build!
+Hero npc_dota_hero_death_prophet is using an invalid ability special_bonus_attack_speed_50 in its bot skill build!
+Hero npc_dota_hero_death_prophet is using an invalid ability special_bonus_unique_death_prophet_3 in its bot skill build!
+Hero npc_dota_hero_dragon_knight is using an invalid ability special_bonus_attack_damage_15 in its bot skill build!
+Hero npc_dota_hero_dazzle is using an invalid ability special_bonus_unique_dazzle_poison_touch_attack_range_bonus in its bot skill build!
+Hero npc_dota_hero_dazzle is using an invalid ability special_bonus_mp_regen_175 in its bot skill build!
+Hero npc_dota_hero_dazzle is using an invalid ability special_bonus_unique_dazzle_nothl_projection_duration in its bot skill build!
+Hero npc_dota_hero_dazzle is using an invalid ability special_bonus_unique_dazzle_4 in its bot skill build!
+ReadSteamRemoteStorageFile( bufOut, "cfg/dotakeys_personal.lst" ) -> 0.001573 seconds
+Discarding hotkey for item=item_lunar_crest because it no longer exists!
+ReadSteamRemoteStorageFile( bufOut, "cfg/pending_replay_requests.lst" ) -> 0.001237 seconds
+ReadSteamRemoteStorageFile( bufOut, "scripts/clientstorage.txt" ) -> 0.001372 seconds
+CEntitySystem::BuildEntityNetworking (parallel build of client) took 146.899 msecs for 4053 out of 4176 classes
+Event System loaded 94 events from file: vpk:C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/core/pak01.vpk:resource/core.gameevents.
+Event System loaded 277 events from file: vpk:C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota/pak01.vpk:resource/game.gameevents.
+Hero npc_dota_hero_juggernaut is using an invalid ability special_bonus_unique_juggernaut in its bot skill build!
+Hero npc_dota_hero_nevermore is using an invalid ability special_bonus_unique_nevermore_4 in its bot skill build!
+Hero npc_dota_hero_tiny is using an invalid ability special_bonus_strength_8 in its bot skill build!
+Hero npc_dota_hero_kunkka is using an invalid ability special_bonus_spell_aoe_100 in its bot skill build!
+Hero npc_dota_hero_lina is using an invalid ability special_bonus_attack_damage_25 in its bot skill build!
+Hero npc_dota_hero_witch_doctor is using an invalid ability special_bonus_hp_200 in its bot skill build!
+Hero npc_dota_hero_necrolyte is using an invalid ability special_bonus_spell_aoe_75 in its bot skill build!
+Hero npc_dota_hero_warlock is using an invalid ability special_bonus_unique_warlock_upheaval_aoe in its bot skill build!
+Hero npc_dota_hero_skeleton_king is using an invalid ability special_bonus_attack_speed_50 in its bot skill build!
+Hero npc_dota_hero_death_prophet is using an invalid ability special_bonus_unique_death_prophet_exorcism_duration_on_kill in its bot skill build!
+Hero npc_dota_hero_death_prophet is using an invalid ability special_bonus_attack_speed_50 in its bot skill build!
+Hero npc_dota_hero_death_prophet is using an invalid ability special_bonus_unique_death_prophet_3 in its bot skill build!
+Hero npc_dota_hero_dragon_knight is using an invalid ability special_bonus_attack_damage_15 in its bot skill build!
+Hero npc_dota_hero_dazzle is using an invalid ability special_bonus_unique_dazzle_poison_touch_attack_range_bonus in its bot skill build!
+Hero npc_dota_hero_dazzle is using an invalid ability special_bonus_mp_regen_175 in its bot skill build!
+Hero npc_dota_hero_dazzle is using an invalid ability special_bonus_unique_dazzle_nothl_projection_duration in its bot skill build!
+Hero npc_dota_hero_dazzle is using an invalid ability special_bonus_unique_dazzle_4 in its bot skill build!
+CEntitySystem::BuildEntityNetworking (parallel build of server) took 164.759 msecs for 4039 out of 4160 classes
+[STARTUP] {28.989} server module init ok
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_default.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_default.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_default.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_default.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_default.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_default.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_default.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_opaque.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_opaque.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_opaque.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_opaque.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_opaque.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_opaque.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/panorama_world_panel_lit_opaque.vmat!
+Failed loading resource "scripts/ping_wheel_staging.vdata_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "scripts/roadtoti_staging.vdata_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "scripts/candy_shops_staging.vdata_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "scripts/featured_gamemodes_staging.vdata_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "scripts/tracked_stats_match_staging.vdata_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "scripts/tracked_stats_team_staging.vdata_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "scripts/tracked_stats_player_staging.vdata_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "scripts/trophies_staging.vdata_c" (ERROR_FILEOPEN: File not found)
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/point_worldtext_default_background.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/point_worldtext_default_background.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/point_worldtext_default_background.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/point_worldtext_default_background.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/point_worldtext_default_background.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/point_worldtext_default_background.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material dev/point_worldtext_default_background.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/luminaire.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/luminaire.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/luminaire.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/luminaire.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/luminaire.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/luminaire.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/luminaire.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/primary_white.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/primary_white.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/primary_white.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/primary_white.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/primary_white.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/primary_white.vmat!
+No valid vcs file found for shader generic.vfx
+CMaterial2::LoadShadersAndSetupModes(1663): Error creating shader generic.vfx for material materials/dev/primary_white.vmat!
+Failed loading resource "soundevents/soundevents_dota_staging.vsndevts_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "soundevents/soundevents_test.vsndevts_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "scripts/tools/anim_preview_archetypes.vdata_c" (ERROR_FILEOPEN: File not found)
+ReadSteamRemoteStorageFile( bufOut, "cfg/dota_player_loadout_shuffle.txt" ) -> 0.001378 seconds
+Telling Steam it is safe to update the app
+Logged on to Steam, set GC connection state to NO_SESSION
+Send msg 4006 (k_EMsgGCClientHello), 112 bytes
+ReadSteamRemoteStorageFile( bufOut, "cfg/contextual_tips_history.json" ) -> 0.001089 seconds
+FS:  Tried to FileExists NULL filename!
+ILocalize::AddFile() failed to load file "".
+Failed to load mutations file! scripts/battlepass/ti2018/mutations.txt
+Loaded 'user_keys.vcfg' from SteamRemoteStorage, 54 bytes OK
+Loaded 'user_convars.vcfg' from SteamRemoteStorage, 12480 bytes OK
+Discarding hotkey for item=item_lunar_crest because it no longer exists!
+CHostStateMgr::QueueNewRequest( Idle (levelload), 1 )
+Stall detected.
+ChangeUIState: DOTA_GAME_UI_STATE_INVALID -> DOTA_GAME_UI_STATE_LOADING_SCREEN
+Source2Init OK
+HostStateRequest::Start(HSR_IDLE):  loop(levelload) id(1) addons() desc(Idle (levelload))
+SwitchToLoop levelload requested:  id [1] addons []
+Time: 0.224609
+Blocked change to read-only path C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\content\dota\panorama\layout.xsd!
+ReadSteamRemoteStorageFile( bufOut, "cfg/viewedheropatches.cfg" ) -> 0.001204 seconds
+Successfully loaded player info from 'scripts/dota_pro_player_info.json'
+ReadSteamRemoteStorageFile( bufOut, "cfg/fantasy_crafting.lst" ) -> 0.000758 seconds
+ReadSteamRemoteStorageFile( bufOut, "cfg/challenge_selections.cfg" ) -> 0.000887 seconds
+WriteSteamRemoteStorageFileAsync( "cfg/last_match.dat" ) -> at 87.941
+ReadSteamRemoteStorageFile( bufOut, "favorite_friends.json" ) -> 0.000520 seconds
+ReadSteamRemoteStorageFile( bufOut, "scripts/dota_acknowledged_violators.txt" ) -> 0.000644 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/alchemist_1522549557.build" ) -> 0.000896 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/antimage_1588373027.build" ) -> 0.000770 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/arc_warden_scratch.build" ) -> 0.000777 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/brewmaster_1513640226.build" ) -> 0.000645 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/broodmother_1514587138.build" ) -> 0.000596 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/centaur_1513639665.build" ) -> 0.000952 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/chaos_knight_1514301020.build" ) -> 0.000735 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/chaos_knight_1740858579.build" ) -> 0.000640 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/chen_1558913798.build" ) -> 0.000513 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/crystal_maiden_1576797294.build" ) -> 0.000594 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/dark_seer_1558116481.build" ) -> 0.000641 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/dark_willow_1512660515.build" ) -> 0.000563 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/dawnbreaker_1644010462.build" ) -> 0.000568 seconds
+Unable to parse keyvalues in guide from cloud (file 'guides/dawnbreaker_1644010462.build')
+ReadSteamRemoteStorageFile( bufOut, "guides/dazzle_1553481348.build" ) -> 0.000661 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/enchantress_1565823750.build" ) -> 0.000637 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/grimstroke_1550261556.build" ) -> 0.000549 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/gyrocopter_1664424849.build" ) -> 0.000544 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/huskar_1574806953.build" ) -> 0.000765 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/huskar_1592158496.build" ) -> 0.000642 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/huskar_1743288509.build" ) -> 0.000542 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/jakiro_1663972945.build" ) -> 0.000660 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/juggernaut_1668625601.build" ) -> 0.000724 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/juggernaut_scratch.build" ) -> 0.000590 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/keeper_of_the_light_1517866276.build" ) -> 0.000575 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/lich_1586057062.build" ) -> 0.000700 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/medusa_1586579826.build" ) -> 0.000707 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/medusa_1586580110.build" ) -> 0.000599 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/monkey_king_scratch.build" ) -> 0.000686 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/naga_siren_1668546404.build" ) -> 0.000855 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/necrolyte_scratch.build" ) -> 0.000617 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/obsidian_destroyer_scratch.build" ) -> 0.000553 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/ogre_magi_1518571009.build" ) -> 0.000680 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/omniknight_1746489313.build" ) -> 0.000619 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/oracle_1690925801.build" ) -> 0.000603 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/oracle_1741549358.build" ) -> 0.000611 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/phantom_assassin_1513454520.build" ) -> 0.000673 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/phantom_lancer_1513391011.build" ) -> 0.000650 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/phantom_lancer_1690484696.build" ) -> 0.000708 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/rattletrap_1667427856.build" ) -> 0.000557 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/razor_scratch.build" ) -> 0.000599 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/shadow_shaman_scratch.build" ) -> 0.000669 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/skywrath_mage_1551747386.build" ) -> 0.000527 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/slardar_1512603379.build" ) -> 0.000561 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/slardar_scratch.build" ) -> 0.000758 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/sniper_1664148968.build" ) -> 0.000753 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/spirit_breaker_1592794547.build" ) -> 0.000705 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/treant_1550263394.build" ) -> 0.000664 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/undying_1575668633.build" ) -> 0.000801 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/viper_1594177633.build" ) -> 0.000565 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/warlock_1569115324.build" ) -> 0.000522 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/wisp_1553916170.build" ) -> 0.000583 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/witch_doctor_1558150882.build" ) -> 0.000569 seconds
+ReadSteamRemoteStorageFile( bufOut, "guides/_1643494324.build" ) -> 0.000379 seconds
+Unable to parse keyvalues in guide from cloud (file 'guides/_1643494324.build')
+ReadSteamRemoteStorageFile( bufOut, "cfg/herobuilds.cfg" ) -> 0.000700 seconds
+ReadSteamRemoteStorageFile( bufOut, "cfg/saved_sets.kv" ) -> 0.000517 seconds
+ReadSteamRemoteStorageFile( bufOut, "cfg/dismissed_help_tips.txt" ) -> 0.000754 seconds
+ReadSteamRemoteStorageFile( bufOut, "scripts/lobby_settings.txt" ) -> 0.000797 seconds
+CLocalize::CompileString failed to localize: '#DOTA_Plus_ProfileCard_TimeRemainingDays'
+ILocalize::AddFile() failed to load file "resource/localization/broadcastfacts_english.txt".
+ILocalize::AddFile() failed to load file "resource/localization/broadcastfacts_brazilian.txt".
+Host activate: Idle (levelload)
+Raw keyboard mode: 0
+Writing configuration for slot 0
+Saved 'user_keys.vcfg' to SteamRemoteStorage, 54 bytes OK
+Saved user config file 'cfg/user_keys_0_slot0.vcfg': type 1
+Saved user config file 'cfg/user_keys_0_slot0.vcfg_lastclouded': type 3
+Saved 'user_convars.vcfg' to SteamRemoteStorage, 12480 bytes OK
+Saved user config file 'cfg/user_convars_0_slot0.vcfg': type 1
+Saved user config file 'cfg/user_convars_0_slot0.vcfg_lastclouded': type 3
+Running SteamAPI_RunCallbacks for first time
+Certificate expires in 22h08m at 1797262397 (current time 1797182684), will renew in 20h08m
+Recv msg 4009 (k_EMsgGCClientConnectionStatus), 12 bytes
+In logon queue; waiting for GC to confirm connection.
+Recv msg 4004 (k_EMsgGCClientWelcome), 532 bytes
+Received client welcome from GC.
+CMsgClientWelcome subscribed: 1 up-to-date, 0 out-of-date
+GC reported matchgroups version 107
+Received weekend tourney schedule.
+Got SDR network config.  Loaded revision 1794268433 OK
+Performing ping measurement
+SDR RelayNetworkStatus:  avail=Attempting  config=OK  anyrelay=Attempting   (Performing ping measurement)
+AuthStatus (steamid:76561198028121317):  OK  (OK)
+Send msg 2536 (k_EMsgGCRequestStoreSalesData), 12 bytes
+Send msg 2617 (k_EMsgClientToGCCancelUnfinalizedTransactions), 8 bytes
+Recv msg 29 (k_ESOMsg_CacheSubscribedUpToDate), 44 bytes
+CLocalize::FindSafe failed to localize: 'invalid index'
+Failed to load inventory scratchpad information file "cfg/dota_player_scratchpad.txt"!
+Recv msg 15002 (k_EMsgGCToClientEventPointsUpdated), 1161 bytes
+Recv msg 7388 (k_EMsgDOTAGetEventPointsResponse), 1156 bytes
+Recv msg 15002 (k_EMsgGCToClientEventPointsUpdated), 95 bytes
+Recv msg 7388 (k_EMsgDOTAGetEventPointsResponse), 91 bytes
+Recv msg 15002 (k_EMsgGCToClientEventPointsUpdated), 33 bytes
+Recv msg 7388 (k_EMsgDOTAGetEventPointsResponse), 29 bytes
+Recv msg 15002 (k_EMsgGCToClientEventPointsUpdated), 74 bytes
+Recv msg 7388 (k_EMsgDOTAGetEventPointsResponse), 70 bytes
+Recv msg 15002 (k_EMsgGCToClientEventPointsUpdated), 33 bytes
+Recv msg 7388 (k_EMsgDOTAGetEventPointsResponse), 29 bytes
+Recv msg 15002 (k_EMsgGCToClientEventPointsUpdated), 102 bytes
+Recv msg 7388 (k_EMsgDOTAGetEventPointsResponse), 98 bytes
+Recv msg 15002 (k_EMsgGCToClientEventPointsUpdated), 35 bytes
+Recv msg 7388 (k_EMsgDOTAGetEventPointsResponse), 31 bytes
+Recv msg 15002 (k_EMsgGCToClientEventPointsUpdated), 35 bytes
+Recv msg 7388 (k_EMsgDOTAGetEventPointsResponse), 31 bytes
+Recv msg 15002 (k_EMsgGCToClientEventPointsUpdated), 40 bytes
+Recv msg 7388 (k_EMsgDOTAGetEventPointsResponse), 36 bytes
+Recv msg 8747 (k_EMsgGCToClientGuildMembersDataUpdated), 33 bytes
+Recv msg 8678 (k_EMsgGCToClientGuildMembershipUpdated), 14 bytes
+Recv msg 8689 (k_EMsgGCToClientAccountGuildEventDataUpdated), 54 bytes
+Recv msg 8675 (k_EMsgGCToClientGuildDataUpdated), 551 bytes
+CAsyncWriteInProgress::OnComplete( "cfg/last_match.dat" ) -> Success at 88.939
+Finished requesting news data
+CL:  CLoopModeLevelLoad::MaybeSwitchToGameLoop switching to "game" loopmode with addons ()
+SwitchToLoop game requested:  id [1] addons []
+Send msg 7197 (k_EMsgGCMatchmakingStatsRequest), 8 bytes
+Send msg 8879 (k_EMsgClientToGCRankRequest), 19 bytes
+Send msg 8673 (k_EMsgClientToGCRequestGuildData), 19 bytes
+WriteSteamRemoteStorageFileAsync( "cfg/chat.cfg" ) -> at 88.982
+ReadSteamRemoteStorageFile( bufOut, "cfg/chat.cfg" ) -> 0.000903 seconds
+WriteSteamRemoteStorageFileAsync( "cfg/fantasy_crafting.lst" ) -> at 89.001
+KeyValues::ParseIncludedKeys: Couldn't load included keyvalue file C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/dark_carnival/scripts/npc/npc_abilities_level_override.txt
+KeyValues::ParseIncludedKeys: Couldn't load included keyvalue file C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/dark_carnival/scripts/npc/npc_abilities_level_override.txt
+L4S detection: no.  up_ecn1=plain_extra(DSCPOther)  down_dscp45=plain_extra(DSCPOther)
+We will send ECN=0 (ECN config value=-1)
+[Relay gru#61 (155.133.227.40:27029) only] L4S detection: neutral.  up_ecn1=pass_ecn1  down_dscp45=pass_dscp45.
+[Relay gru#61 (155.133.227.40:27029) only] We will send ECN=0 (ECN config value -1)
+Failed to load. pName='DOTANeutralItems', bIncrementVersion=false, list: 
+C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/dark_carnival/scripts/npc/npc_neutral_items_custom.txt
+[Ability Schema]: Next 10 available ids are: 264,276,314,315,341,342,345,373,410,415,
+[Relay eze#141 (155.133.255.163:27017) only] L4S detection: neutral.  up_ecn1=pass_ecn1  down_dscp45=pass_dscp45.
+[Relay eze#141 (155.133.255.163:27017) only] We will send ECN=0 (ECN config value -1)
+[Relay scl#76 (155.133.249.179:27044) only] L4S detection: neutral.  up_ecn1=pass_ecn1  down_dscp45=pass_dscp45.
+[Relay scl#76 (155.133.249.179:27044) only] We will send ECN=0 (ECN config value -1)
+[Relay lim#26 (155.133.244.35:27040) only] L4S detection: neutral.  up_ecn1=pass_ecn1  down_dscp45=pass_dscp45.
+[Relay lim#26 (155.133.244.35:27040) only] We will send ECN=0 (ECN config value -1)
+[Relay iad#135 (162.254.192.89:27023) only] L4S detection: neutral.  up_ecn1=pass_ecn1  down_dscp45=pass_dscp45.
+[Relay iad#135 (162.254.192.89:27023) only] We will send ECN=0 (ECN config value -1)
+[Relay jnb#46 (155.133.238.178:27060) only] L4S detection: neutral.  up_ecn1=pass_ecn1  down_dscp45=pass_dscp45.
+[Relay jnb#46 (155.133.238.178:27060) only] We will send ECN=0 (ECN config value -1)
+[Relay lhr#35 (162.254.196.66:27049) only] L4S detection: neutral.  up_ecn1=pass_ecn1  down_dscp45=pass_dscp45.
+[Relay lhr#35 (162.254.196.66:27049) only] We will send ECN=0 (ECN config value -1)
+[Relay par#114 (185.25.182.50:27036) only] L4S detection: neutral.  up_ecn1=pass_ecn1  down_dscp45=pass_dscp45.
+[Relay par#114 (185.25.182.50:27036) only] We will send ECN=0 (ECN config value -1)
+[Relay lax#360 (162.254.195.70:27122) only] L4S detection: neutral.  up_ecn1=pass_ecn1  down_dscp45=pass_dscp45.
+[Relay lax#360 (162.254.195.70:27122) only] We will send ECN=0 (ECN config value -1)
+[Relay ams#100 (155.133.248.40:27022) only] L4S detection: neutral.  up_ecn1=pass_ecn1  down_dscp45=pass_dscp45.
+[Relay ams#100 (155.133.248.40:27022) only] We will send ECN=0 (ECN config value -1)
+FS:  Tried to FileExists NULL filename!
+ILocalize::AddFile() failed to load file "".
+[Relay dfra#55 (89.222.108.162:27023) only] L4S detection: neutral.  up_ecn1=pass_ecn1  down_dscp45=pass_dscp45.
+[Relay dfra#55 (89.222.108.162:27023) only] We will send ECN=0 (ECN config value -1)
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+[Relay vie#147 (146.66.155.69:27023) only] L4S detection: unusual.  up_ecn1=pass_ecn1  down_dscp45=unusual(ECN0,DSCPOther).
+[Relay vie#147 (146.66.155.69:27023) only] We will send ECN=0 (ECN config value -1)
+UpdateCompleterDataModelstime: 1624.1630ms
+[Relay mad#42 (155.133.246.34:27056) only] L4S detection: unusual.  up_ecn1=pass_ecn1  down_dscp45=unusual(ECN0,DSCPOther).
+[Relay mad#42 (155.133.246.34:27056) only] We will send ECN=0 (ECN config value -1)
+CNetworkGameServerBase::SetServerState (ss_dead -> ss_waitingforgamesessionmanifest)
+SV:  maxplayers set to 1
+Initializing script VM...
+...done
+CPlayerVoiceListener::GameInit()
+CAsyncWriteInProgress::OnComplete( "cfg/chat.cfg" ) -> Success at 92.949
+CAsyncWriteInProgress::OnComplete( "cfg/fantasy_crafting.lst" ) -> Success at 92.949
+Recv msg 2618 (k_EMsgClientToGCCancelUnfinalizedTransactionsResponse), 19 bytes
+Recv msg 8674 (k_EMsgClientToGCRequestGuildDataResponse), 19 bytes
+Recv msg 8880 (k_EMsgGCToClientRankResponse), 29 bytes
+Recv msg 7198 (k_EMsgGCMatchmakingStatsResponse), 308 bytes
+Recv msg 2538 (k_EMsgGCRequestStoreSalesDataUpToDateResponse), 16 bytes
+Send msg 7009 (k_EMsgGCJoinChatChannel), 26 bytes
+Auto selecting weekend tourney division 'south_america' based on ping to best region of 4ms
+Selected division changed to 'south_america'
+Send msg 8137 (k_EMsgClientToGCMyTeamInfoRequest), 17 bytes
+Send msg 8879 (k_EMsgClientToGCRankRequest), 19 bytes
+**** Panel TimeRangeSlider has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel TimeScrubSlider has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel SliderAndMarkers has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel TimeScrubSlider has fill-parent-flow for width, but isn't in a flowing right layout
+Failed loading resource "materials/sprites/blueglow1.vmat_c" (ERROR_FILEOPEN: File not found)
+SV:  Spawn Server: <empty>
+CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+Send msg 15000 (k_EMsgClientToGCGetEventPoints), 24 bytes
+Send msg 8676 (k_EMsgClientToGCRequestGuildMembership), 17 bytes
+Send msg 8853 (k_EMsgClientToGCGetHeroStickers), 17 bytes
+Send msg 9023 (k_EMsgClientToGCMonsterHunterGetUserData), 17 bytes
+Send msg 8078 (k_EMsgClientToGCGetQuestProgress), 17 bytes
+CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+Send msg 8687 (k_EMsgClientToGCRequestAccountGuildEventData), 23 bytes
+CL:  CWaitForGameServerStartupPrerequisite done waiting for server
+CL:  CCreateGameClientJob creating client connection to 'loopback'
+[#3646069493 pipe] connected
+[#4021704029 pipe] connected
+Created poll group for socket 'client'
+Created poll group for socket 'server'
+Connected loopback client=d9529af5@loopback:1 <-> server=efb6555d@loopback:0
+Tick packet desired receive margin now 35.0ms.  cl_tickpacket_recvmargin_desired=5  cl_tickpacket_desired_queuelength=0.  engine_frametime_warnings_enable=0, cl_async_usercmd_send=1
+Recv msg 8136 (k_EMsgGCToClientTeamsInfo), 339 bytes
+Send msg 8673 (k_EMsgClientToGCRequestGuildData), 21 bytes
+Send msg 8793 (k_EMsgClientToGCGetCurrentPrivateCoachingSession), 17 bytes
+Send msg 7427 (k_EMsgGCNotificationsRequest), 17 bytes
+Recv msg 8880 (k_EMsgGCToClientRankResponse), 29 bytes
+Associating NetChan Smith @ loopback:0 (loopback:0) with Steam Net Connection handle #4021704029 (userdata 0)
+Failed loading resource "panorama/images/players/0_png.vtex_c" (ERROR_FILEOPEN: File not found)
+Associating NetChan server @ loopback:1 (loopback:1) with Steam Net Connection handle #3646069493 (userdata 1)
+CL:  Connected to 'loopback:1'
+Recv msg 7010 (k_EMsgGCJoinChatChannelResponse), 50 bytes
+Client 0 'Smith' setting rate to 80000
+Game: "Dota 2"
+Map: "<empty>"
+Players: 1 (0 bots) / 1 humans
+Build: 10996 (revision 11337872)
+Server Number: 1
+CL:  CNetworkGameClient::ProcessServerInfo
+ReadSteamRemoteStorageFile( bufOut, "voice_ban.dt" ) -> 0.001332 seconds
+LoadResponseSystem scripts/talker/response_rules.vrr - Start
+response rule announcer_Tease has no speaker!
+response rule announcer_dlc_darkest_dungeon_CustomIsDarkestDungeonAnnIsAnnounceIdleLateGameChance_25%(3) has no CONCEPT!
+response rule announcer_dlc_darkest_dungeon_CustomIsDarkestDungeonAnnIsAnnounceIdleLateGameChance_25% has no CONCEPT!
+response rule monkey_king_Chance_5% has no CONCEPT!
+response rule monkey_king_Chance_5%IsMKCrown has no CONCEPT!
+CResponseSystem:  scripts/talker/response_rules.vrr (35583 rules, 3204 criteria, and 35583 responses)
+scripts/talker/response_rules.vrr | : discarded rule because of invalid criterion 0:  IsAutoTidehunterCatch
+LoadResponseSystem scripts/talker/response_rules.vrr - Finish
+Recv msg 15001 (k_EMsgClientToGCGetEventPointsResponse), 40 bytes
+Recv msg 8677 (k_EMsgClientToGCRequestGuildMembershipResponse), 25 bytes
+Recv msg 8854 (k_EMsgClientToGCGetHeroStickersResponse), 21 bytes
+Recv msg 9024 (k_EMsgClientToGCMonsterHunterGetUserDataResponse), 1696 bytes
+Recv msg 8079 (k_EMsgClientToGCGetQuestProgressResponse), 19 bytes
+Recv msg 8688 (k_EMsgClientToGCRequestAccountGuildEventDataResponse), 58 bytes
+Recv msg 7428 (k_EMsgGCNotificationsResponse), 21 bytes
+Recv msg 8674 (k_EMsgClientToGCRequestGuildDataResponse), 560 bytes
+Recv msg 8794 (k_EMsgClientToGCGetCurrentPrivateCoachingSessionResponse), 19 bytes
+Tick packet desired receive margin now 71.7ms.  cl_tickpacket_recvmargin_desired=5  cl_tickpacket_desired_queuelength=0.  engine_frametime_warnings_enable=0, cl_async_usercmd_send=1
+CNetworkGameClient::ProcessClassInfo: create on client true
+CNetworkGameClient::ProcessClassInfo: creating client serializers from local server serializers (crc 0, server api exists)
+CL:  loaded 39 replay compatability settings from 'vpk:C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/core/pak01.vpk:./scripts/replay_compatability_settings.txt'
+CL:  loaded 24 replay compatability settings from 'vpk:C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota/pak01.vpk:./scripts/replay_compatability_settings.txt'
+Client missing networkable entity class CPhysMagnet
+Client missing networkable entity class CSpotlightEnd
+CNetworkGameClientBase::LinkClasses took 158.854 msec
+Ping measurement completed in 5.6s.  Relays: 24 valid, 1 great, 3 good+, 10 ok+, 10 ignored
+Ping location: gru=4+0,eze=31+3/32+0,scl=50+5/51+3,lim=80+8,iad=116+11/118+0,atl=120+12/131+0,ord=148+14/135+11,lhr=137+13,dlhr=/138+13,par=139+13,fra=223+22/148+13,sgp=342+34/299+24
+SDR RelayNetworkStatus:  avail=OK  config=OK  anyrelay=OK   (OK.  Relays: 24 valid, 1 great, 3 good+, 10 ok+, 10 ignored)
+CL:  CGameClientConnectPrerequisite connection succeeded
+ChangeUIState: DOTA_GAME_UI_STATE_LOADING_SCREEN -> DOTA_GAME_UI_STATE_DASHBOARD
+SV:  IGameSystem::LoopActivateAllSystems {
+HO:  IGameSystem::LoopActivateAllSystems {
+HO:  } IGameSystem::LoopActivateAllSystems done
+SV:  } IGameSystem::LoopActivateAllSystems done
+SV:  Game started
+CL:  IGameSystem::LoopActivateAllSystems {
+ReadSteamRemoteStorageFile( bufOut, "scripts/control_groups.txt" ) -> 0.000913 seconds
+ReadSteamRemoteStorageFile( bufOut, "scripts/item_suggest_preference.txt" ) -> 0.000559 seconds
+CL:  } IGameSystem::LoopActivateAllSystems done
+CL:  CNetworkGameClient::OnSwitchLoopModeFinished( game : success )
+Send msg 7503 (k_EMsgClientToGCEmoticonDataRequest), 17 bytes
+Send msg 7534 (k_EMsgClientToGCGetProfileCard), 22 bytes
+Send msg 8713 (k_EMsgClientToGCRequestActiveGuildChallenge), 23 bytes
+Send msg 8944 (k_EMsgClientToGCOverworldGetUserData), 19 bytes
+Send msg 15100 (k_EMsgClientToGCGetPeriodicResource), 30 bytes
+SV:  Sending full update to client Smith (reason:  initial update)
+1.43 OnHltvReplay END
+CNetworkGameClientBase::OnReceivedUncompressedPacket(), received full update
+Resetting prediction state because we received a full update
+Receiving 0.0K non-incremental update from server
+change callback spew threshold 0.200000 msecs
+server @ loopback:1:  NetChan Setting Timeout to 30.00 seconds
+CL:  Signon traffic "server":  incoming 13.071 KB [10 netframes], outgoing 1.277 KB [9 netframes]
+Setting cl_cq_min_queue=2
+Smith @ loopback:0:  NetChan Setting Timeout to 20.00 seconds
+Send msg 8886 (k_EMsgClientToGCShowcaseGetUserData), 24 bytes
+Send msg 8729 (k_EMsgClientToGCRequestAccountGuildPersonaInfoBatch), 191 bytes
+Failed loading resource "panorama/images/heroes/icons/npc_dota_loadout_generic_png.vtex_c" (ERROR_FILEOPEN: File not found)
+Send msg 8800 (k_EMsgClientToGCGetAvailablePrivateCoachingSessionsSummary), 17 bytes
+Recv msg 8714 (k_EMsgClientToGCRequestActiveGuildChallengeResponse), 39 bytes
+Recv msg 7535 (k_EMsgClientToGCGetProfileCardResponse), 45 bytes
+Recv msg 8945 (k_EMsgClientToGCOverworldGetUserDataResponse), 1656 bytes
+Recv msg 15101 (k_EMsgClientToGCGetPeriodicResourceResponse), 25 bytes
+Recv msg 7504 (k_EMsgGCToClientEmoticonData), 79 bytes
+**** Panel BotScriptDedicatedChoices has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for height, but isn't in a flowing down or up layout
+**** Panel BotScriptDedicatedChoices has fill-parent-flow for width, but isn't in a flowing right layout
+Recv msg 8887 (k_EMsgClientToGCShowcaseGetUserDataResponse), 228 bytes
+Recv msg 8730 (k_EMsgClientToGCRequestAccountGuildPersonaInfoBatchResponse), 143 bytes
+Send msg 8034 (k_EMsgClientToGCGetProfileCardStats), 17 bytes
+Recv msg 8801 (k_EMsgClientToGCGetAvailablePrivateCoachingSessionsSummaryResponse), 23 bytes
+Recv msg 8035 (k_EMsgClientToGCGetProfileCardStatsResponse), 69 bytes
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1865489264 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -1854621008 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+materials/models/items/bristleback/bristlebot/dark_carnival_bristlebot_goo_proj_ball.vmat Shader: spring_meteor.vfx attribute 'DepthPassBatchID' set in mode 'Default' does not match value set in another mode 1 != 0.
+materials/models/items/bristleback/bristlebot/dark_carnival_bristlebot_goo_proj_ball.vmat Shader: spring_meteor.vfx attribute 'DepthPassBatchID' set in mode 'DotaForward' does not match value set in another mode 0 != 1.
+Model models/items/tidehunter/tidehunter_carnival/tidehunter_carnival_back.vmdl: Attempted to attach attachment ArbitraryParityChain_plc0_L to an unknown bone pinky0_1_L!
+Model models/items/tidehunter/tidehunter_carnival/tidehunter_carnival_back.vmdl: Attempted to attach attachment ArbitraryChain2_plc2 to an unknown bone tongue2_1!
+Model models/items/lich/dark_carnival_lich/dark_carnival_lich_weapon.vmdl: Attempted to attach attachment attach_hose_top_L_REF to an unknown bone hose_top_end_L!
+Model models/items/lich/dark_carnival_lich/dark_carnival_lich_weapon.vmdl: Attempted to attach attachment attach_hose_top_R_REF to an unknown bone hose_top_end_R!
+Model models/items/lich/dark_carnival_lich/dark_carnival_lich_weapon.vmdl: Attempted to attach attachment attach_hose_bot_L_REF to an unknown bone hose_bot_end_L!
+Model models/items/lich/dark_carnival_lich/dark_carnival_lich_weapon.vmdl: Attempted to attach attachment attach_hose_bot_R_REF to an unknown bone hose_bot_end_R!
+Failed loading resource "panorama/images/spellicons/dota_base_ability_png.vtex_c" (ERROR_FILEOPEN: File not found)
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel HealthbarsPreview has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel AbilityBarHeroSelectorContainer has fill-parent-flow for height, but isn't in a flowing down or up layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+Failed loading resource "panorama/images/econ/sets/v2/npc_dota_hero_largo_0_small_png.vtex_c" (ERROR_FILEOPEN: File not found)
+Send msg 7197 (k_EMsgGCMatchmakingStatsRequest), 8 bytes
+Recv msg 7198 (k_EMsgGCMatchmakingStatsResponse), 308 bytes
+Send msg 7197 (k_EMsgGCMatchmakingStatsRequest), 8 bytes
+Recv msg 7198 (k_EMsgGCMatchmakingStatsResponse), 308 bytes
+==============================================================
+=============== End VConsole Buffered Messages ===============
+==============================================================
+VConsole client connection from 127.0.0.1
+Too many non-culled draws (alloc 0, need 12), resizing!
+can't solve quadratic for light 20.000000 20.000000
+can't solve quadratic for light 20.000000 20.000000
+can't solve quadratic for light 20.000000 20.000000
+] dota_launch_custom_game horde_mode_custom_habilities Horde_2p
+Loading custom game "horde_mode_custom_habilities" with map "Horde_2p"
+CHostStateMgr::QueueNewRequest( Loading (Horde_2p), 2 )
+HostStateRequest::Start(HSR_GAME):  loop(levelload) id(2) addons(horde_mode_custom_habilities) desc(Loading (Horde_2p))
+SwitchToLoop levelload requested:  id [2] addons [horde_mode_custom_habilities]
+CL:  IGameSystem::LoopDeactivateAllSystems {
+WriteSteamRemoteStorageFileAsync( "scripts/control_groups.txt" ) -> at 243.909
+WriteSteamRemoteStorageFileAsync( "scripts/item_suggest_preference.txt" ) -> at 243.909
+CL:  } IGameSystem::LoopDeactivateAllSystems done
+Disconnecting from server: NETWORK_DISCONNECT_LOOPDEACTIVATE
+Closing Steam Net Connection on socket 'client' to loopback:1, handle #3646069493 (2055 NETWORK_DISCONNECT_LOOPDEACTIVATE)
+CloseSteamNetConnection handle #3646069493 (userdata 1)
+Disassociating NetChan server @  (unknown) from Steam Net Connection handle #3646069493 (userdata 1)
+[#3646069493 pipe 'server'] closed by app, linger requested but not needed (2055) NETWORK_DISCONNECT_LOOPDEACTIVATE
+[#4021704029 pipe 'Smith'] closed by peer (2055): NETWORK_DISCONNECT_LOOPDEACTIVATE
+Removing Steam Net Connection for loopback:1, handle #3646069493
+Closing 'client' poll group
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  Server shutting down: NETWORK_DISCONNECT_LOOPDEACTIVATE (55)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'Smith' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 0 'Smith' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+Closing Steam Net Connection on socket 'server' to loopback:0, handle #4021704029 (1001 NETWORK_DISCONNECT_SHUTDOWN)
+CloseSteamNetConnection handle #4021704029 (userdata 0)
+Disassociating NetChan Smith @  (unknown) from Steam Net Connection handle #4021704029 (userdata 0)
+Removing Steam Net Connection for loopback:0, handle #4021704029
+CPlayerVoiceListener::PostSpawnGroupUnload()
+Closing 'server' poll group
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 34 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 34 tables
+WriteSteamRemoteStorageFileAsync( "voice_ban.dt" ) -> at 243.931
+CPlayerVoiceListener::GameShutdown()
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting non standard break pad app id: 375360
+Mounting addon 'horde_mode_custom_habilities'
+On-demand recompile of asset panorama/layout/custom_game/custom_loading_screen.vxml
+ -> reason: At least one out-of-date dependency: panorama/layout/custom_game/custom_loading_screen.xml (file CRC changed - found 'e397101a', expected '2f8e26b4')
+Cannot recompile 'panorama/layout/custom_game/custom_loading_screen.vxml': Active compiled file (C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/horde_mode_custom_habilities/panorama/layout/custom_game/custom_loading_screen.vxml_c) is in different mod than active content file (C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/content/dota/panorama/layout/custom_game/custom_loading_screen.xml) - recompiling would have no visible effect. (dota_addons/horde_mode_custom_habilities is masking dota)
+WARNING: Failed on-demand recompile for asset panorama/layout/custom_game/custom_loading_screen.vxml
+ChangeUIState: DOTA_GAME_UI_STATE_DASHBOARD -> DOTA_GAME_UI_STATE_LOADING_SCREEN
+LoadingDisplay changed from NONE to LOADING (map="")
+CAsyncWriteInProgress::OnComplete( "scripts/control_groups.txt" ) -> Success at 244.102
+CAsyncWriteInProgress::OnComplete( "scripts/item_suggest_preference.txt" ) -> Success at 244.102
+CAsyncWriteInProgress::OnComplete( "voice_ban.dt" ) -> Success at 244.103
+Steam Net connection #4021704029 pipe 'Smith' closed by peer, reason 2055: NETWORK_DISCONNECT_LOOPDEACTIVATE
+CloseSteamNetConnection handle #4021704029 (userdata -1)
+CL:  CLoopModeLevelLoad::MaybeSwitchToGameLoop switching to "game" loopmode with addons (horde_mode_custom_habilities)
+SwitchToLoop game requested:  id [2] addons [horde_mode_custom_habilities]
+Failed loading resource "panorama/images/players/0_png.vtex_c" (ERROR_FILEOPEN: File not found)
+Cannot open C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota_addons\horde_mode_custom_habilities to calculate addon CRC!
+SteamGameServer_Init()
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting non standard break pad app id: 375360
+SteamGameServer_Init() OK, logging on to Steam
+CNetworkSystem::InitGameServer: SteamGameServerNetworking() OK
+src\steamnetworkingsockets\clientlib\steam\csteamnetworkingsockets_steam.cpp(344): Assertion Failed: m_hSteamPipe == 0
+CNetworkGameServerBase::SetServerState (ss_dead -> ss_waitingforgamesessionmanifest)
+SV:  maxplayers set to 64
+Created poll group for socket 'server'
+AuthStatus (invalid):  Waiting  (Waiting for Steam login)
+Network socket 'server' opened on port 27015
+[Ability Schema]: Next 10 available ids are: 33,34,35,36,40,95,96,103,104,107,
+Special value mana_per_hit in hordebrs_ultra_manaburn has too many values!
+Special value bonus_damage in hordebrs_ultra_puredmg has too many values!
+Special value bonus_armor in hordebrs_ultra_armor_aura has too many values!
+Special value amp_amount in hordebrs_ultra_magic_amp_aura has too many values!
+Special value bonus_damage_pct in hordebrs_reduce_dmg has too many values!
+Special value bonus_attack_speed in hordebrs_attackspeed_aura has too many values!
+Special value bonus_attack_speed in hordebrs_attackspeed_slow_aura has too many values!
+Too many special bonuses on rattletrap_power_cogs(mana_burn)!
+Event System loaded 5 events from file: C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/horde_mode_custom_habilities/scripts/custom.gameevents.
+Initializing script VM...
+...done
+SV:  Executing server defaults
+SV:  Executing listen server config file
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_INIT'
+SV:  CGameRulesGameSystem::GameInit installed game rules
+CPlayerVoiceListener::GameInit()
+SV:  Connection to Steam servers successful.
+SV:  ServerSteamID=[A:1:2859735067:52987] (90299572839258139).
+[STARTUP] {245.480} logged on to Steam
+Logged on to Steam, set GC connection state to NO_SESSION
+Send msg 4007 (k_EMsgGCServerHello), 22 bytes
+Gameserver logged on to Steam, assigned identity steamid:90299572839258139
+AuthStatus (steamid:90299572839258139):  Attempting  (Requesting cert)
+OnSteamServersConnected()
+On-demand recompile of asset particles/ui_mouseactions/range_finder_cone.vpcf
+ -> reason: At least one out-of-date dependency: particles/ui_mouseactions/range_finder_cone.vpcf (file CRC changed - found 'c68675e1', expected 'c1661d59')
+Cannot recompile 'particles/ui_mouseactions/range_finder_cone.vpcf': Active compiled file (C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/horde_mode_custom_habilities/particles/ui_mouseactions/range_finder_cone.vpcf_c) is in different mod than active content file (C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/content/dota/particles/ui_mouseactions/range_finder_cone.vpcf) - recompiling would have no visible effect. (dota_addons/horde_mode_custom_habilities is masking dota)
+WARNING: Failed on-demand recompile for asset particles/ui_mouseactions/range_finder_cone.vpcf
+Failed loading resource "particles/ui_mouseactions/range_finder_cone.vpcf_c" (ERROR_COMPILEFAIL: Tools mode - tried to (re)compile an asset but failed)
+SV:  VAC secure mode disabled.
+AuthStatus (steamid:90299572839258139):  OK  (OK)
+Certificate expires in 47h59m at 1797355637 (current time 1797182841), will renew in 45h59m
+Recv msg 4005 (k_EMsgGCServerWelcome), 26 bytes
+Received server welcome from GC.
+CMsgClientWelcome subscribed: 0 up-to-date, 0 out-of-date
+GC Connection established for server version 7030
+Server:  Inactive
+Client:  Disconnected
+----- Status -----
+  Queued   :  game
+@ Current  :  levelload
+CL:  CGameClientConnectPrerequisite status
+CL:  sequential     :  'CGameClientConnectPrerequisite'
+CL:  pending        :  1/7 [382.556 msec]
+CL:  prerequisite   :  .'CWaitForGameServerStartupPrerequisite'
+CL:  waiting        :  ..waiting for IsServerRunning()
+CL:  pending        :  2/7 [not started]
+CL:  prerequisite   :  .'CCreateGameClientPrerequisite'
+CL:  pending        :  3/7 [not started]
+CL:  prerequisite   :  .'CConnectGameClientPrerequisite'
+CL:  pending        :  4/7 [not started]
+CL:                 :  .'CLoadStartupResourcePrerequisite'
+CL:  waiting        :  ..waiting for startup resource list
+CL:  pending        :  5/7 [not started]
+CL:  prerequisite   :  .'CLoadSpawnGroupsPrerequisite'
+CL:  firstspawngroup:  ..waiting for first spawn group
+CL:  pending        :  6/7 [not started]
+CL:  prerequisite   :  .'CAsyncShaderCompilePrerequisite'
+CL:  pending        :  7/7 [not started]
+CL:  prerequisite   :  .'CFinalizeConnectionPrerequisite'
+---
+Failed loading resource "particles/neutral_fx/miniboss_damage_reflect_explosion.vpcf_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "materials/particle/particle_ring_blurry_generic_projected.vmat_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "materials/sprites/blueglow1.vmat_c" (ERROR_FILEOPEN: File not found)
+[Spawner] creating Spawner
+ERROR: RESOURCE_TYPE_MODEL resource 'models/development/invisiblebox.vmdl' (B7327BEA68A2EB38) requested is still pending and is not loaded.
+[ItemFunctions] creating itemFunctions
+[ItemFunctions] itemFunctions started!
+CCustomGameEventManager::Script_RegisterListener - Registered CosmeticContent:RequestVoiceLinePacks
+CCustomGameEventManager::Script_RegisterListener - Registered CosmeticContent:EquipSpray
+CCustomGameEventManager::Script_RegisterListener - Registered CosmeticContent:UpdateVoiceLines
+CCustomGameEventManager::Script_RegisterListener - Registered RequestInitialSpawnHeroID
+CCustomGameEventManager::Script_RegisterListener - Registered WelcomePanelDismissed
+CCustomGameEventManager::Script_RegisterListener - Registered RefreshButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered LevelUpButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered UltraMaxLevelButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered FreeSpellsButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered CombatLogButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered SelectMainHeroButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered SelectSpawnHeroButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered SpawnEnemyButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered SpawnAllyButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered SwapHeroButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered RemoveHeroButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered LevelUpHero
+CCustomGameEventManager::Script_RegisterListener - Registered MaxLevelUpHero
+CCustomGameEventManager::Script_RegisterListener - Registered ScepterHero
+CCustomGameEventManager::Script_RegisterListener - Registered ShardHero
+CCustomGameEventManager::Script_RegisterListener - Registered ResetHero
+CCustomGameEventManager::Script_RegisterListener - Registered ToggleInvulnerabilityHero
+CCustomGameEventManager::Script_RegisterListener - Registered InvulnOnHero
+CCustomGameEventManager::Script_RegisterListener - Registered InvulnOffHero
+CCustomGameEventManager::Script_RegisterListener - Registered DummyTargetButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered ChangeHeroButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered ChangeCosmeticsButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered SpawnCreepsButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered SpawnSingleCreepWaveButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered TowersEnabledButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered PauseButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered LeaveButtonPressed
+CCustomGameEventManager::Script_RegisterListener - Registered SpawnRuneDoubleDamagePressed
+CCustomGameEventManager::Script_RegisterListener - Registered SpawnRuneHastePressed
+CCustomGameEventManager::Script_RegisterListener - Registered SpawnRuneIllusionPressed
+CCustomGameEventManager::Script_RegisterListener - Registered SpawnRuneInvisibilityPressed
+CCustomGameEventManager::Script_RegisterListener - Registered SpawnRuneRegenerationPressed
+CCustomGameEventManager::Script_RegisterListener - Registered SpawnRuneArcanePressed
+INITIALIAZING.......
+[WebServer] Started!
+[Confrontation] Started!
+CCustomGameEventManager::Script_RegisterListener - Registered equip_pet
+CCustomGameEventManager::Script_RegisterListener - Registered unequip_pet
+CCustomGameEventManager::Script_RegisterListener - Registered equip_effect
+CCustomGameEventManager::Script_RegisterListener - Registered unequip_effect
+CCustomGameEventManager::Script_RegisterListener - Registered unit_switched_check
+CCustomGameEventManager::Script_RegisterListener - Registered enable_pet_effects
+CCustomGameEventManager::Script_RegisterListener - Registered disable_pet_effects
+CCustomGameEventManager::Script_RegisterListener - Registered enable_pet_fly
+CCustomGameEventManager::Script_RegisterListener - Registered disable_pet_fly
+CCustomGameEventManager::Script_RegisterListener - Registered patreon_update_chat_wheel_favorites
+[Donation] Started!
+CCustomGameEventManager::Script_RegisterListener - Registered highfive_request
+CCustomGameEventManager::Script_RegisterListener - Registered spray_request
+CCustomGameEventManager::Script_RegisterListener - Registered player_tipped
+CCustomGameEventManager::Script_RegisterListener - Registered save_player_color
+CCustomGameEventManager::Script_RegisterListener - Registered Help:SetPlayerName
+CCustomGameEventManager::Script_RegisterListener - Registered Help:SetPlayerTeleportSettings
+CCustomGameEventManager::Script_RegisterListener - Registered equip_reward
+CCustomGameEventManager::Script_RegisterListener - Registered unequip_reward
+CCustomGameEventManager::Script_RegisterListener - Registered equip_armory_item
+CCustomGameEventManager::Script_RegisterListener - Registered unequip_armory_item
+CCustomGameEventManager::Script_RegisterListener - Registered enable_quickcast_slot
+CCustomGameEventManager::Script_RegisterListener - Registered disable_quickcast_slot
+CCustomGameEventManager::Script_RegisterListener - Registered enable_quickcast_slot2
+CCustomGameEventManager::Script_RegisterListener - Registered disable_quickcast_slot2
+CCustomGameEventManager::Script_RegisterListener - Registered cast_item
+[Battlepass] Started!
+CCustomGameEventManager::Script_RegisterListener - Registered SelectVO
+CCustomGameEventManager::Script_RegisterListener - Registered SelectFavoriteVO
+CCustomGameEventManager::Script_RegisterListener - Registered ChatWheelLocked
+CCustomGameEventManager::Script_RegisterListener - Registered ChatWheelSetup
+CCustomGameEventManager::Script_RegisterListener - Registered FavWheelSetup
+[ChatWheel] Started!
+CCustomGameEventManager::Script_RegisterListener - Registered select_custom_hero
+[AntiGrief] Started
+CCustomGameEventManager::Script_RegisterListener - Registered attempt_kick
+CCustomGameEventManager::Script_RegisterListener - Registered count_vote
+[VoteKick] Started
+CCustomGameEventManager::Script_RegisterListener - Registered upgrade_building
+[BuildingUpgrades] Started
+LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
+LUA Memory usage warning: The VM has hit a new high usage of 50,331,648 bytes.
+LUA Memory usage warning: The VM has hit a new high usage of 83,886,080 bytes.
+PostInit
+79553.236328125
+0
+75782.158203125
+Precaching cosmetic content...
+Precaching Horde assets...
+Items precached
+Models precached
+Particles precached
+Particle folders precached
+CResponseSystem: failed to load scripts/talker/response_rules_custom.txt
+Bosses precached
+Sounds precached
+can't solve quadratic for light 0.000000 0.000000
+can't solve quadratic for light 0.000000 0.000000
+can't solve quadratic for light 0.000000 0.000000
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ -254002640 ]
+Shader spring_meteor.vfx attribute "DepthPassBatchID" has inconsistent value or type across multiple shaders of a feature combo! [ 1 ]
+Failed loading resource "models/items/legion_commander/demon_sword.vmdl_c" (ERROR_FILEOPEN: File not found)
+ models/particle/explosion/fx_explosion_capped_sphere.vmdl : Animations loaded but no animation data found
+ models/props_structures/xp_shrine/xp_shrine_stones.vmdl : Animations loaded but no animation data found
+SV:  Spawn Server: Horde_2p
+CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+CL:  CWaitForGameServerStartupPrerequisite done waiting for server
+CL:  CCreateGameClientJob creating client connection to 'loopback'
+[#2112941078 pipe] connected
+[#4264937275 pipe] connected
+Created poll group for socket 'client'
+Connected loopback client=7df0ec16@loopback:1 <-> server=fe35c73b@loopback:0
+Tick packet desired receive margin now 35.0ms.  cl_tickpacket_recvmargin_desired=5  cl_tickpacket_desired_queuelength=0.  engine_frametime_warnings_enable=0, cl_async_usercmd_send=1
+Associating NetChan Smith @ loopback:0 (loopback:0) with Steam Net Connection handle #4264937275 (userdata 0)
+Associating NetChan server @ loopback:1 (loopback:1) with Steam Net Connection handle #2112941078 (userdata 1)
+CL:  Connected to 'loopback:1'
+ClientPutInServer create new player controller [Smith]
+Client 0 'Smith' setting rate to 80000
+Game: "Dota 2"
+Map: "Horde_2p"
+Players: 1 (0 bots) / 64 humans
+Build: 10996 (revision 11337872)
+Server Number: 2
+CL:  CNetworkGameClient::ProcessServerInfo
+[Ability Schema]: Next 10 available ids are: 33,34,35,36,40,95,96,103,104,107,
+Special value mana_per_hit in hordebrs_ultra_manaburn has too many values!
+Special value bonus_damage in hordebrs_ultra_puredmg has too many values!
+Special value bonus_armor in hordebrs_ultra_armor_aura has too many values!
+Special value amp_amount in hordebrs_ultra_magic_amp_aura has too many values!
+Special value bonus_damage_pct in hordebrs_reduce_dmg has too many values!
+Special value bonus_attack_speed in hordebrs_attackspeed_aura has too many values!
+Special value bonus_attack_speed in hordebrs_attackspeed_slow_aura has too many values!
+Too many special bonuses on rattletrap_power_cogs(mana_burn)!
+Event System loaded 5 events from file: C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/horde_mode_custom_habilities/scripts/custom.gameevents.
+Initializing script VM...
+...done
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_INIT'
+CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_INIT
+CDOTA_Hud_Main::DeleteGameEndScreen deleted GameEndContainer
+CL:  CGameRulesGameSystem::GameInit installed game rules
+ReadSteamRemoteStorageFile( bufOut, "voice_ban.dt" ) -> 0.000905 seconds
+On-demand recompile of asset panorama/layout/custom_game/custom_ui_manifest.vxml
+ -> reason: At least one out-of-date dependency: Panorama Layout Compiler Version (was:14, now:16)
+Recompiling resource asset: 'panorama/layout/custom_game/custom_ui_manifest.vxml'
+- dota_addons\horde_mode_custom_habilities\panorama\layout\custom_game\custom_ui_manifest.xml
+[SKILL] custom_ui.js carregado
+Tick packet desired receive margin now 71.7ms.  cl_tickpacket_recvmargin_desired=5  cl_tickpacket_desired_queuelength=0.  engine_frametime_warnings_enable=0, cl_async_usercmd_send=1
+CNetworkGameClient::ProcessClassInfo: create on client true
+CNetworkGameClient::ProcessClassInfo: creating client serializers from local server serializers (crc 0, server api exists)
+Client missing networkable entity class CPhysMagnet
+Client missing networkable entity class CSpotlightEnd
+CNetworkGameClientBase::LinkClasses took 142.039 msec
+Failed loading resource "panorama/images/heroes/icons/npc_dota_hero_announcer_killing_spree_png.vtex_c" (ERROR_FILEOPEN: File not found)
+Failed loading resource "panorama/images/heroes/icons/npc_dota_hero_announcer_png.vtex_c" (ERROR_FILEOPEN: File not found)
+CL:  CGameClientConnectPrerequisite connection succeeded
+ChangeUIState: DOTA_GAME_UI_STATE_LOADING_SCREEN -> DOTA_GAME_UI_STATE_INGAME
+SV:  IGameSystem::LoopActivateAllSystems {
+HO:  IGameSystem::LoopActivateAllSystems {
+HO:  } IGameSystem::LoopActivateAllSystems done
+CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+SV:  } IGameSystem::LoopActivateAllSystems done
+Created physics for Horde_2p
+Failed to SetNPCWaypoint to target 'lane_bot_pathcorner_badguys_1', no match found.
+Failed to SetNPCWaypoint to target 'lane_top_pathcorner_badguys_1', no match found.
+Failed to SetNPCWaypoint to target 'map_boss_waypoint_1', no match found.
+Failed to SetNPCWaypoint to target 'map_boss_waypoint_1', no match found.
+CCustomGameEventManager::Script_RegisterListener - Registered horde_vote_difficulty
+CCustomGameEventManager::Script_RegisterListener - Registered horde_request_hero_list
+CCustomGameEventManager::Script_RegisterListener - Registered horde_request_skill_list
+CCustomGameEventManager::Script_RegisterListener - Registered horde_select_team
+Bot ward spot ward_spot_radiant_jungle_above_mid not found in map; falling back to hardcoded location.
+Bot ward spot ward_spot_radiant_high_point_top not found in map; falling back to hardcoded location.
+Bot ward spot ward_spot_radiant_high_point_mid not found in map; falling back to hardcoded location.
+Bot ward spot ward_spot_radiant_high_point_bottom not found in map; falling back to hardcoded location.
+Bot ward spot ward_spot_dire_high_point_top not found in map; falling back to hardcoded location.
+Bot ward spot ward_spot_dire_high_point_bottom not found in map; falling back to hardcoded location.
+Bot ward spot ward_spot_dire_jungle_below_mid not found in map; falling back to hardcoded location.
+Bot ward spot ward_spot_dire_jungle_top not found in map; falling back to hardcoded location.
+SV:  64 player server started
+SV:  addon='horde_mode_custom_habilities'
+CSource2Server::GameServerSteamAPIActivated()
+--- Sent CMsgGameServerInfo to GC
+server_public_ip_addr: 3195224638
+server_private_ip_addr: 3232235781
+server_port: 27015
+server_tv_port: 0
+server_key: ""
+server_hibernation: false
+server_type: GAME
+server_region: 0
+server_loadavg: 0.338360876
+server_tv_broadcast_time: -120
+server_game_time: 0
+relay_slots_max: 0
+relays_connected: 0
+relay_clients_connected: 0
+tv_secret_code: 1354911353624154736
+server_version: 7030
+server_cluster: 0
+assigned_server_tv_port: 27020
+allow_custom_games: BOTH
+build_version: 7030
+
+---
+CL:  IGameSystem::LoopActivateAllSystems {
+ReadSteamRemoteStorageFile( bufOut, "scripts/control_groups.txt" ) -> 0.000910 seconds
+ReadSteamRemoteStorageFile( bufOut, "scripts/item_suggest_preference.txt" ) -> 0.000609 seconds
+CL:  } IGameSystem::LoopActivateAllSystems done
+Host activate: Loading (Horde_2p)
+CL:  CNetworkGameClient::OnSwitchLoopModeFinished( game : success )
+SV:  "Smith<0><[U:1:67855589]><>" STEAM USERID validated
+Send msg 4508 (k_EMsgGCGameServerInfo), 82 bytes
+SV:  Sending full update to client Smith (reason:  initial update)
+1.83 OnHltvReplay END
+CNetworkGameClientBase::OnReceivedUncompressedPacket(), received full update
+VConsole Rejecting Message: 'EFUL'
+Resetting prediction state because we received a full update
+Receiving 6.1K non-incremental update from server
+Created physics for Horde_2p
+DOTABaseGameMode::Spawn()
+  681: 4.137000 msec change 'OnForcedHUDSkinChanged()' on field m_ForcedHUDSkin(path=0) for ent dota_base_game_mode(C_DOTABaseGameMode) name=''
+   96: 2.361500 msec change 'OnGameModeEntityChanged()' on field m_hGameModeEntity(path=0/29) for ent dota_gamerules(C_DOTAGamerulesProxy) name=''
+server @ loopback:1:  NetChan Setting Timeout to 30.00 seconds
+CL:  Signon traffic "server":  incoming 168.849 KB [19 netframes], outgoing 1.377 KB [18 netframes]
+Added prediction for player slot 0 ()
+Smith @ loopback:0:  NetChan Setting Timeout to 20.00 seconds
+CDOTA_PlayerResource: Adding player SteamID 76561198028121317 to PlayerID 0 FakeClient=0, preferred PlayerID = -1
+PR:OnFullyJoinedServer 0:[U:1:67855589]
+PR:SetLeaverStatus 0:[U:1:67855589] DOTA_LEAVER_NONE
+PR:SetConnectionState 0:[U:1:67855589] DOTA_CONNECTION_STATE_CONNECTED NETWORK_DISCONNECT_INVALID
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_CUSTOM_GAME_SETUP'
+CCustomGameEventManager::Script_RegisterListener - Registered check_ability
+--- Sent CMsgGameServerInfo to GC
+server_public_ip_addr: 3195224638
+server_private_ip_addr: 3232235781
+server_port: 27015
+server_tv_port: 0
+server_key: ""
+server_hibernation: false
+server_type: GAME
+server_region: 0
+server_loadavg: 0.379565418
+server_tv_broadcast_time: -120
+server_game_time: -15
+relay_slots_max: 0
+relays_connected: 0
+relay_clients_connected: 0
+tv_secret_code: 1354911353624154736
+server_version: 7030
+server_cluster: 0
+assigned_server_tv_port: 27020
+allow_custom_games: BOTH
+build_version: 7030
+
+---
+PR:SetPlusSubscriptionStatus 0:[U:1:67855589] IsPlusSubscriber:No
+PR:SetWasMVPLastGame 0:[U:1:67855589] WasMVPLastGame:No
+PR:SetFavoriteTeamPacked 0:[U:1:67855589] unFavTeamPacked:0
+CLocalize::FindSafe failed to localize: 'invalid index'
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_CUSTOM_GAME_SETUP'
+On-demand recompile of asset panorama/layout/custom_game/team_select.vxml
+ -> reason: At least one out-of-date dependency: panorama/layout/custom_game/team_select.xml (file CRC changed - found '71145e0e', expected '5802cb2')
+Cannot recompile 'panorama/layout/custom_game/team_select.vxml': Active compiled file (C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/horde_mode_custom_habilities/panorama/layout/custom_game/team_select.vxml_c) is in different mod than active content file (C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/content/dota/panorama/layout/custom_game/team_select.xml) - recompiling would have no visible effect. (dota_addons/horde_mode_custom_habilities is masking dota)
+WARNING: Failed on-demand recompile for asset panorama/layout/custom_game/team_select.vxml
+On-demand recompile of asset panorama/styles/custom_game/team_select.vcss
+ -> reason: At least one out-of-date dependency: panorama/styles/custom_game/team_select.css (file CRC changed - found '7e134674', expected 'e18eaaa')
+Cannot recompile 'panorama/styles/custom_game/team_select.vcss': Active compiled file (C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/horde_mode_custom_habilities/panorama/styles/custom_game/team_select.vcss_c) is in different mod than active content file (C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/content/dota/panorama/styles/custom_game/team_select.css) - recompiling would have no visible effect. (dota_addons/horde_mode_custom_habilities is masking dota)
+WARNING: Failed on-demand recompile for asset panorama/styles/custom_game/team_select.vcss
+On-demand recompile of asset panorama/scripts/custom_game/team_select.vjs
+ -> reason: At least one out-of-date dependency: JavaScript Compiler Version (was:3, now:4)
+Recompiling resource asset: 'panorama/scripts/custom_game/team_select.vjs'
+- dota_addons\horde_mode_custom_habilities\panorama\scripts\custom_game\team_select.vjs
+LoadingDisplay changed from LOADING to CUSTOM_GAME_SETUP (map="Horde_2p")
+CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_CUSTOM_GAME_SETUP
+JS Exception! *** Skipping rest of script *** 
+
+Panel__onload
+line:1, col:0
+
+>> OnVoteLoadingDone()
+
+Uncaught ReferenceError: OnVoteLoadingDone is not defined
+   at (anonymous)
+(Panel__onload:1:1)
+Recv msg 24 (k_ESOMsg_CacheSubscribed), 20444 bytes
+Recv msg 24 (k_ESOMsg_CacheSubscribed), 42 bytes
+Send msg 4508 (k_EMsgGCGameServerInfo), 82 bytes
+Too many non-culled draws (alloc 128, need 374), resizing!
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_mediumSelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 1)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_mediumSelect_onactivate:1:1)
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_hardSelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 2)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_hardSelect_onactivate:1:1)
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_ultraSelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 3)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_ultraSelect_onactivate:1:1)
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_easySelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 0)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_easySelect_onactivate:1:1)
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_mediumSelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 1)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_mediumSelect_onactivate:1:1)
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_hardSelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 2)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_hardSelect_onactivate:1:1)
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_ultraSelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 3)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_ultraSelect_onactivate:1:1)
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_HERO_SELECTION'
+Muted Players: 
+Send msg 8870 (k_EMsgServerToGCLobbyInitialized), 8 bytes
+scripts\vscripts\internal\web_server.lua:48: attempt to index local 'request' (a nil value)
+stack traceback:
+	scripts\vscripts\internal\web_server.lua:48: in function 'GlobalSettings'
+	scripts\vscripts\internal\web_server.lua:38: in function 'StateChanged'
+	scripts\vscripts\events.lua:10: in function <scripts\vscripts\events.lua:1>
+Script Runtime Error: scripts\vscripts\internal\web_server.lua:48: attempt to index local 'request' (a nil value)
+stack traceback:
+	scripts\vscripts\internal\web_server.lua:48: in function 'GlobalSettings'
+	scripts\vscripts\internal\web_server.lua:38: in function 'StateChanged'
+	scripts\vscripts\events.lua:10: in function <scripts\vscripts\events.lua:1>
+CLocalize::FindSafe failed to localize: 'invalid index'
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_HERO_SELECTION'
+LoadingDisplay changed from CUSTOM_GAME_SETUP to NONE (map="Horde_2p")
+CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_HERO_SELECTION
+PregameHud - eGameState is now DOTA_GAMERULES_STATE_HERO_SELECTION
+PregameHud - SetPreGameVisible 1
+Blessing row starting at 'cast_range_1' doesn't match the first row's costs; the cost header won't line up
+Job EconItemSearch has spent >3.000ms without yielding: 68.593ms
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+Job EconItemSearch has spent >3.000ms without yielding: 12.037ms
+Job EconItemSearch has spent >3.000ms without yielding: 10.006ms
+Send msg 4523 (k_EMsgClientToGCAggregateMetrics), 31 bytes
+CLocalize::FindSafe failed to localize: '#npc_dota_hero_sniper_npedesc2'
+--- Sent CMsgGameServerInfo to GC
+server_public_ip_addr: 3195224638
+server_private_ip_addr: 3232235781
+server_port: 27015
+server_tv_port: 0
+server_key: ""
+server_hibernation: false
+server_type: GAME
+server_region: 0
+server_loadavg: 0.271061331
+server_tv_broadcast_time: -120
+server_game_time: -29.9999962
+relay_slots_max: 0
+relays_connected: 0
+relay_clients_connected: 0
+tv_secret_code: 1354911353624154736
+server_version: 7030
+server_cluster: 0
+assigned_server_tv_port: 27020
+allow_custom_games: BOTH
+build_version: 7030
+
+---
+Send msg 4508 (k_EMsgGCGameServerInfo), 82 bytes
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_STRATEGY_TIME'
+CLocalize::FindSafe failed to localize: 'invalid index'
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_STRATEGY_TIME'
+CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_STRATEGY_TIME
+PregameHud - eGameState is now DOTA_GAMERULES_STATE_STRATEGY_TIME
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_TEAM_SHOWCASE'
+--- Sent CMsgGameServerInfo to GC
+server_public_ip_addr: 3195224638
+server_private_ip_addr: 3232235781
+server_port: 27015
+server_tv_port: 0
+server_key: ""
+server_hibernation: false
+server_type: GAME
+server_region: 0
+server_loadavg: 0.20476456
+server_tv_broadcast_time: -120
+server_game_time: -16
+relay_slots_max: 0
+relays_connected: 0
+relay_clients_connected: 0
+tv_secret_code: 1354911353624154736
+server_version: 7030
+server_cluster: 0
+assigned_server_tv_port: 27020
+allow_custom_games: BOTH
+build_version: 7030
+
+---
+CLocalize::FindSafe failed to localize: 'invalid index'
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_TEAM_SHOWCASE'
+CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_TEAM_SHOWCASE
+PregameHud - eGameState is now DOTA_GAMERULES_STATE_TEAM_SHOWCASE
+Send msg 4508 (k_EMsgGCGameServerInfo), 82 bytes
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_WAIT_FOR_MAP_TO_LOAD'
+CLocalize::FindSafe failed to localize: 'invalid index'
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_WAIT_FOR_MAP_TO_LOAD'
+CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_WAIT_FOR_MAP_TO_LOAD
+PregameHud - eGameState is now DOTA_GAMERULES_STATE_WAIT_FOR_MAP_TO_LOAD
+S:Gamerules: entering state 'DOTA_GAMERULES_STATE_PRE_GAME'
+m_flPreGameStartTime set to 108.03
+m_flStateTransitionTime set to 10107.03
+FindTowers
+--- Sent CMsgGameServerInfo to GC
+server_public_ip_addr: 3195224638
+server_private_ip_addr: 3232235781
+server_port: 27015
+server_tv_port: 0
+server_key: ""
+server_hibernation: false
+server_type: GAME
+server_region: 0
+server_loadavg: 0.342496186
+server_tv_broadcast_time: -120
+server_game_time: -9999
+relay_slots_max: 0
+relays_connected: 0
+relay_clients_connected: 0
+tv_secret_code: 1354911353624154736
+server_version: 7030
+server_cluster: 0
+assigned_server_tv_port: 27020
+allow_custom_games: BOTH
+build_version: 7030
+
+---
+Field m_flCooldownLength tried to quantize an out-of-range value (10239.000000, range is 0.000000->1024.000000) clamping.
+Field m_flCooldownLength tried to quantize an out-of-range value (10239.000000, range is 0.000000->1024.000000) clamping.
+Field m_flCooldownLength tried to quantize an out-of-range value (10239.000000, range is 0.000000->1024.000000) clamping.
+Field m_flCooldownLength tried to quantize an out-of-range value (10239.000000, range is 0.000000->1024.000000) clamping.
+Field m_flCooldownLength tried to quantize an out-of-range value (10239.000000, range is 0.000000->1024.000000) clamping.
+CLocalize::FindSafe failed to localize: 'invalid index'
+CLocalize::FindSafe failed to localize: 'invalid index'
+C:Gamerules: entering state 'DOTA_GAMERULES_STATE_PRE_GAME'
+CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_PRE_GAME
+PregameHud - eGameState is now DOTA_GAMERULES_STATE_PRE_GAME
+JS Exception! *** Skipping rest of script *** 
+
+Panel__onload
+line:1, col:0
+
+>> OnVoteLoadingDone()
+
+Uncaught ReferenceError: OnVoteLoadingDone is not defined
+   at (anonymous)
+(Panel__onload:1:1)
+**** Panel Hint has fill-parent-flow for width, but isn't in a flowing right layout
+Too many non-culled draws (alloc 384, need 555), resizing!
+Send msg 4508 (k_EMsgGCGameServerInfo), 82 bytes
+PregameHud - SetPreGameVisible 0
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_mediumSelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 1)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_mediumSelect_onactivate:1:1)
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_hardSelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 2)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_hardSelect_onactivate:1:1)
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_ultraSelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 3)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_ultraSelect_onactivate:1:1)
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_hardSelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 2)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_hardSelect_onactivate:1:1)
+JS Exception! *** Skipping rest of script *** 
+
+RadioButton_ultraSelect_onactivate
+line:1, col:0
+
+>> OnVoteButtonPressed('difficulty', 3)
+
+Uncaught ReferenceError: OnVoteButtonPressed is not defined
+   at (anonymous)
+(RadioButton_ultraSelect_onactivate:1:1)
+Too many non-culled draws (alloc 640, need 838), resizing!
