@@ -59,3 +59,56 @@ function GameMode:ApplyCustomSkills(hero, skillNames)
     print("[CustomSkills] Slots aplicados: " .. table.concat(ordem, " | "))
     return true
 end
+
+
+-- Nomes das teclas em cada posicao (fixas pelo jogo; a habilidade e que muda de posicao)
+CUSTOM_SKILLS_KEY_LABELS = { "Q", "W", "E", "T", "Y", "R" }
+
+-- Escolha em andamento do host: slot 1..6 -> nome da habilidade
+function GameMode:GetHordeSelection()
+    self.hordeSelection = self.hordeSelection or {}
+    return self.hordeSelection
+end
+
+function GameMode:SetHordeSkillSlot(slot, name)
+    if not slot or slot < 1 or slot > CUSTOM_SKILLS_SLOT_COUNT then
+        print("[CustomSkills] Posicao invalida: use 1 a " .. CUSTOM_SKILLS_SLOT_COUNT .. ".")
+        return false
+    end
+    self:GetHordeSelection()[slot] = name
+    print("[CustomSkills] Posicao " .. slot .. " (" .. CUSTOM_SKILLS_KEY_LABELS[slot] .. ") = " .. name)
+    return true
+end
+
+function GameMode:SwapHordeSkillSlots(a, b)
+    if not a or not b or a < 1 or a > CUSTOM_SKILLS_SLOT_COUNT or b < 1 or b > CUSTOM_SKILLS_SLOT_COUNT then
+        print("[CustomSkills] Posicoes invalidas para troca: use 1 a " .. CUSTOM_SKILLS_SLOT_COUNT .. ".")
+        return false
+    end
+    if a == CUSTOM_SKILLS_SLOT_COUNT or b == CUSTOM_SKILLS_SLOT_COUNT then
+        print("[CustomSkills] A ultimate (posicao 6, R) nao pode trocar de lugar.")
+        return false
+    end
+    local sel = self:GetHordeSelection()
+    sel[a], sel[b] = sel[b], sel[a]
+    print("[CustomSkills] Trocadas posicoes " .. a .. " e " .. b .. ".")
+    return true
+end
+
+function GameMode:ClearHordeSelection()
+    self.hordeSelection = {}
+    print("[CustomSkills] Escolha limpa.")
+end
+
+function GameMode:ApplyHordeSelection(hero)
+    local sel = self:GetHordeSelection()
+    local list = {}
+    for i = 1, CUSTOM_SKILLS_SLOT_COUNT do
+        if not sel[i] then
+            print("[CustomSkills] Falta escolher a posicao " .. i .. " (" .. CUSTOM_SKILLS_KEY_LABELS[i] .. ").")
+            return false
+        end
+        list[i] = sel[i]
+    end
+    return self:ApplyCustomSkills(hero, list)
+end

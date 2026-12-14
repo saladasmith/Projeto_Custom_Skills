@@ -1,7 +1,13 @@
 -- Escolha do modo Custom Skills (somente o host).
--- Teste inicial: o host digita no chat "-customskills" ou "-original".
--- Padrao: Original. Quando o painel do Panorama estiver pronto, o comando sera substituido por ele.
--- "-testeskills" aplica a lista de teste ao heroi do host (somente no modo Custom Skills).
+-- Comandos no chat (somente o host):
+--   -customskills / -original       escolhe o modo (so antes da partida comecar)
+--   -skill <posicao> <habilidade>   define a habilidade de uma posicao (1 a 6)
+--   -troca <posicao> <posicao>      troca duas posicoes (as teclas nao mudam)
+--   -aplicar                        aplica a escolha ao heroi do host
+--   -limpar                         limpa a escolha
+--   -testeskills                    aplica a lista de teste ao heroi
+-- Posicoes: 1=Q, 2=W, 3=E, 4=T, 5=Y, 6=R (ultimate)
+-- Padrao: Original. Quando o painel do Panorama estiver pronto, estes comandos serao substituidos por ele.
 
 require('custom_skills/apply')
 
@@ -36,33 +42,49 @@ function GameMode:OnHordeModeChat(params)
     local sMessage = string.lower(params.text or "")
     sMessage = sMessage:match("^%s*(.-)%s*$")
 
-    if sMessage == "-testeskills" then
+    -- Modo: so o host, e so antes da partida comecar
+    if sMessage == "-customskills" or sMessage == "-original" then
         if not GameMode:IsHordeHost(params.playerid) then
-            print("[CustomSkills] Teste ignorado: quem digitou nao e o host.")
+            print("[CustomSkills] Comando ignorado: quem digitou nao e o host.")
             return
         end
-        if not GameMode:IsCustomSkillsEnabled() then
-            print("[CustomSkills] Teste ignorado: modo Original ativo.")
+        if not GameMode:CanChangeHordeMode() then
+            print("[CustomSkills] Comando ignorado: a partida ja comecou.")
             return
         end
-        local hero = PlayerResource:GetSelectedHeroEntity(params.playerid)
-        GameMode:ApplyCustomSkills(hero, CUSTOM_SKILLS_TEST_LIST)
+        GameMode:SetCustomSkillsMode(sMessage == "-customskills")
         return
     end
 
-    if sMessage ~= "-customskills" and sMessage ~= "-original" then
+    local cmd, a, b = sMessage:match("^%-(%a+)%s*(%S*)%s*(%S*)$")
+    if not cmd then
+        return
+    end
+    if cmd ~= "skill" and cmd ~= "troca" and cmd ~= "aplicar" and cmd ~= "limpar" and cmd ~= "testeskills" then
         return
     end
 
+    -- Demais comandos: so o host, so no modo Custom Skills
     if not GameMode:IsHordeHost(params.playerid) then
         print("[CustomSkills] Comando ignorado: quem digitou nao e o host.")
         return
     end
-
-    if not GameMode:CanChangeHordeMode() then
-        print("[CustomSkills] Comando ignorado: a partida ja comecou.")
+    if not GameMode:IsCustomSkillsEnabled() then
+        print("[CustomSkills] Comando ignorado: modo Original ativo.")
         return
     end
 
-    GameMode:SetCustomSkillsMode(sMessage == "-customskills")
+    if cmd == "skill" then
+        GameMode:SetHordeSkillSlot(tonumber(a), b)
+    elseif cmd == "troca" then
+        GameMode:SwapHordeSkillSlots(tonumber(a), tonumber(b))
+    elseif cmd == "limpar" then
+        GameMode:ClearHordeSelection()
+    elseif cmd == "aplicar" then
+        local hero = PlayerResource:GetSelectedHeroEntity(params.playerid)
+        GameMode:ApplyHordeSelection(hero)
+    elseif cmd == "testeskills" then
+        local hero = PlayerResource:GetSelectedHeroEntity(params.playerid)
+        GameMode:ApplyCustomSkills(hero, CUSTOM_SKILLS_TEST_LIST)
+    end
 end
