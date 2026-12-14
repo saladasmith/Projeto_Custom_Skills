@@ -10,6 +10,7 @@ end
 ------------------------------------------------------------------------------------------
 
 require('load_modules')
+require('custom_skills/mode')
 
 ------------------------------------------------------------------------------------------
 
@@ -92,6 +93,7 @@ function GameMode:InitGameMode()
     ListenToGameEvent("player_chat", Dynamic_Wrap(GameMode, 'OnPlayerChat'), self)
     ListenToGameEvent("player_team", Dynamic_Wrap(GameMode, 'OnPlayerTeamChanged'), self)
     CustomGameEventManager:RegisterListener( "setting_vote",  Dynamic_Wrap(GameMode, "OnSettingVote"))
+    self:InitCustomSkillsMode()
 
     local spew = 0
     if BAREBONES_DEBUG_SPEW then
