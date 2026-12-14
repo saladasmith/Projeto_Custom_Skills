@@ -20,6 +20,8 @@ function Escrever($mensagem) {
     Add-Content -Path $arquivoLog -Value $linha
 }
 
+$codigoFinal = 0
+
 try {
     Escrever "Inicio da copia."
 
@@ -54,9 +56,13 @@ try {
     }
 
     Escrever "Concluido. Codigo robocopy $LASTEXITCODE (menor que 8 significa sucesso)."
-    exit 0
 }
 catch {
     Escrever ("ERRO: " + $_.Exception.Message)
-    exit 1
+    $codigoFinal = 1
 }
+
+Write-Host ""
+Write-Host "Log salvo em: $arquivoLog"
+Read-Host "Pressione Enter para fechar"
+exit $codigoFinal
