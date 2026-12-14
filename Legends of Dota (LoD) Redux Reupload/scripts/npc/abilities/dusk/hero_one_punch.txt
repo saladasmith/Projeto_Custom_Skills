@@ -1,0 +1,62 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// HERO: One Punch
+	//=====================================================================================================
+	"hero_one_punch"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/dusk/hero_one_punch"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES | DOTA_UNIT_TARGET_FLAG_NOT_ANCIENTS"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityTextureName"			"custom/hero_one_punch"
+		"AnimationPlaybackRate"			"0.9"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastRange"				"150"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"45"
+		"HasScepterUpgrade"				"1"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "crit" "150 175 200"
+            "landing_delay" "1.0"
+            "landing_aoe"
+				{
+					"value"	"500"
+					"affected_by_aoe_increase"	"1"
+				}
+            "landing_damage" "200 250 300"
+            "landing_stun" "1.5 1.75 2.0"
+            "scepter_crit" "175 200 225"
+            "scepter_landing_damage" "250 300 350"
+        }
+
+		"precache"
+		{
+			"particle" "particles/units/heroes/hero_hero/one_punch_air.vpcf"
+			"particle" "particles/units/heroes/hero_hero/one_punch_land.vpcf"
+		}
+
+		"ReduxFlags"	"crit | stun | upgradeable"
+		"ReduxPerks"	"enemymoving"
+	}
+}

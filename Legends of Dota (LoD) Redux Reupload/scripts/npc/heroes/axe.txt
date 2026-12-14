@@ -1,0 +1,124 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Ability: Axe Berserker's Call
+	//=================================================================================================================
+	"axe_berserkers_call"
+	{
+		"ReduxFlags"                    "tank | upgradeable"
+		"ReduxPerks"                    "rage"
+		"ReduxBans"                     "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // long bkb piercing stun
+		"ReduxCost"                     "20"
+	}
+
+	//=================================================================================================================
+	// Ability: Axe Battle Hunger
+	//=================================================================================================================
+	"axe_battle_hunger"
+	{
+		//"ReduxFlags"                        ""
+		"ReduxPerks"                        "rage"
+	}
+
+	//=================================================================================================================
+	// Ability: Axe Counter Helix
+	//=================================================================================================================
+	"axe_counter_helix"
+	{
+		"ReduxFlags"                        "tank | upgradeable" // tank because of scepter
+		"ReduxPerks"                        "blades"
+		"ReduxCost"                         "10"
+	}
+
+	//=================================================================================================================
+	// Ability: Axe Culling Blade
+	//=================================================================================================================
+	"axe_culling_blade"
+	{
+		"ReduxPerks"                        "blades | rage"
+		"ReduxCost"                         "10" // because of scaling per kill
+	}
+
+	//=================================================================================================================
+	// Axe: One Man Army (current Innate)
+	//=================================================================================================================
+	"axe_one_man_army"
+	{
+		//"AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		//"AbilityTextureName"                "custom/npc_dota_hero_axe_perk"
+
+		"ReduxFlags"                        "tank"
+	}
+
+	"special_bonus_unique_axe"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "axe_battle_hunger"
+	}
+
+	"special_bonus_unique_axe_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "axe_berserkers_call"
+	}
+
+	"special_bonus_unique_axe_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "axe_counter_helix"
+	}
+
+	"special_bonus_unique_axe_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "axe_culling_blade"
+	}
+
+	"special_bonus_unique_axe_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "axe_battle_hunger"
+	}
+
+	"special_bonus_unique_axe_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "axe_berserkers_call"
+	}
+
+	"special_bonus_unique_axe_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "axe_battle_hunger"
+	}
+
+	"special_bonus_unique_axe_culling_blade_speed_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "axe_culling_blade"
+	}
+}

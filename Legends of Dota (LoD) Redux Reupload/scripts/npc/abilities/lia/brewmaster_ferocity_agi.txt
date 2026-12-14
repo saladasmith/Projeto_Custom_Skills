@@ -1,0 +1,24 @@
+"DOTAAbilities" {
+	"brewmaster_ferocity_agi" {
+		"BaseClass" "ability_lua"
+		"ScriptFile" "abilities/life_in_arena/brewmaster_ferocity_agi"
+		"AbilityBehavior" "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityTextureName" "custom/brewmaster_ferocity_agi"
+		"AbilityUnitTargetFlags" "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+
+		"AbilityCastRange"                                                     "%radius"
+		"AoERadius"                                                            "%radius"
+
+		"AbilityValues"
+        {
+            "bonus_agility" "2 3 4 5"
+            "radius"
+			{
+				"value"			"700"
+				"affected_by_aoe_increase"	"1"
+			}
+        }
+
+		"ReduxPerks" "rage"
+	}
+}

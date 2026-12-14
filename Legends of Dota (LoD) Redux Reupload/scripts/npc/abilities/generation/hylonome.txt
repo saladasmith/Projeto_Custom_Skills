@@ -1,0 +1,822 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    //
+    //
+    //
+    //
+    //
+    //                              Hylonome
+    //                              Concept and code from slayer
+    //
+    //
+    //
+    //
+    //=================================================================================================================
+    //=================================================================================================================
+    // Hylonome: Eldritch Blast
+    //=================================================================================================================
+    "hylonome_eldritch_pull"
+    {
+
+        // Overview
+        //-------------------------------------------------------------------------------------------------------------
+        // Ability is mostly working as intended.
+        // Visually, she's supposed to unleash a tentacle out of her hand that latches onto her target and pulls it toward her.
+        //-------------------------------------------------------------------------------------------------------------
+
+        // General
+        //--------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "custom/hylonome_ethereal_rip"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        "ReduxFlags"                    "stun"
+        "ReduxPerks"                    "demon | enemymoving"
+
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_2"
+        "AbilityCooldown"               "12"
+        "AbilityCastPoint"              "0.3"
+        "AbilityManaCost"               "100 110 120 130"
+        "AbilityCastRange"              "%cast_range"
+        "AbilityProcsMagicStick"        "1"
+
+        "AbilityDamage"                 "70 140 210 280"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "cast_range" "600 700 800 900"
+            "distance" "-350 -450 -550 -650"
+            "move_slow" "-40"
+            "duration" "4"
+            "damage" "70 140 210 280"
+        }
+        "precache"
+        {
+            "particle"          "particles/units/heroes/hero_phantom_assassin/phantom_assassin_crit_impact.vpcf"
+            "particle"          "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow.vpcf"
+        }
+
+        "OnSpellStart"
+        {
+            "RunScript"
+            {
+                "ScriptFile"        "abilities/nextgeneration/hero_hylonome/hylonome_ethereal_rip.lua"
+                "Function"          "SpellStart"
+            }
+        }
+
+        // Modifiers
+        //-------------------------------------------------------------------------------------------------------------
+        "Modifiers"
+        {
+            "modifier_hylonome_eldritch_pull"
+            {
+                "Passive"           "0"
+                "IsHidden"          "1"
+                "IsDebuff"          "0"
+
+                "OnCreated"
+                {
+                    "FireSound"
+                    {
+                        "EffectName"        "hero_bloodseeker.bloodRite.silence"
+                        "Target"            "TARGET"
+                    }
+                    "FireSound"
+                    {
+                        "EffectName"        "Hero_PhantomAssassin.Arcana_Layer"
+                        "Target"            "TARGET"
+                    }
+                    "FireEffect"
+                    {
+                        "EffectName"            "particles/units/heroes/hero_phantom_assassin/phantom_assassin_crit_impact.vpcf"
+                        "EffectAttachType"          "start_at_customorigin"
+                        "ControlPointEntities"
+                        {
+                            "TARGET"        "follow_origin"
+                            "TARGET"        "follow_origin"
+                        }
+                    }
+                    "FireEffect"
+                    {
+                        "EffectName"    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow.vpcf"
+                        "EffectAttachType"  "attach_hitloc"
+                        "Target"        "TARGET"
+                    }
+                    "RunScript"
+                    {
+                        "ScriptFile"        "abilities/nextgeneration/hero_hylonome/hylonome_ethereal_rip.lua"
+                        "Function"          "Interrupt"
+                    }
+                    "ApplyModifier"
+                    {
+                        "ModifierName"          "modifier_hylonome_eldritch_pull_debuff"
+                        "Target"                "TARGET"
+                    }
+                    "Damage"
+                    {
+                        "Target"        "TARGET"
+                        "Type"          "DAMAGE_TYPE_MAGICAL"
+                        "Damage"        "%AbilityDamage"
+                    }
+                    "Knockback"
+                    {
+                        "Target"        "TARGET"
+                        "Center"        "CASTER"
+                        "Duration"      "0.5"
+                        "Distance"  "%distance"
+                        "Height"        "50"
+                        "IsFixedDistance"   "0"
+                        "ShouldStun"    "1"
+                    }
+                    "RemoveModifier"
+                    {
+                        "ModifierName"  "modifier_hylonome_eldritch_pull"
+                        "Target"        "TARGET"
+                    }
+                }
+            }
+            "modifier_hylonome_eldritch_pull_debuff"
+            {
+                "IsDebuff"              "1"
+                "IsPurgable"            "1"
+                "IsHidden"          "0"
+                "Duration"              "%duration"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE"  "%move_slow"
+                }
+            }
+        }
+    }
+    "hylonome_eldritch_pull_op"
+    {
+
+        // Overview
+        //-------------------------------------------------------------------------------------------------------------
+        // Ability is mostly working as intended.
+        // Visually, she's supposed to unleash a tentacle out of her hand that latches onto her target and pulls it toward her.
+        //-------------------------------------------------------------------------------------------------------------
+
+        // General
+        //--------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "custom/hylonome_ethereal_rip_op"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        "ReduxFlags"                    "stun"
+        "ReduxPerks"                    "demon | enemymoving"
+        "ReduxCost"                     "120"
+
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_2"
+        "AbilityCooldown"               "12"
+        "AbilityCastPoint"              "0.3"
+        "AbilityManaCost"               "100 110 120 130"
+        "AbilityCastRange"              "%cast_range"
+        "AbilityProcsMagicStick"        "1"
+
+        "AbilityDamage"                 "75 150 225 300"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "cast_range" "400 700 1000 1300"
+            "distance" "-300 -600 -900 -1200"
+            "move_slow" "-70"
+            "duration" "5"
+            "damage" "180 270 360 450"
+        }
+        "precache"
+        {
+            "particle"          "particles/units/heroes/hero_phantom_assassin/phantom_assassin_crit_impact.vpcf"
+            "particle"          "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow.vpcf"
+        }
+
+        "OnSpellStart"
+        {
+            "RunScript"
+            {
+                "ScriptFile"        "abilities/nextgeneration/hero_hylonome/hylonome_ethereal_rip.lua"
+                "Function"          "SpellStart"
+            }
+        }
+
+        // Modifiers
+        //-------------------------------------------------------------------------------------------------------------
+        "Modifiers"
+        {
+            "modifier_hylonome_eldritch_pull"
+            {
+                "Passive"           "0"
+                "IsHidden"          "1"
+                "IsDebuff"          "0"
+
+                "OnCreated"
+                {
+                    "FireSound"
+                    {
+                        "EffectName"        "hero_bloodseeker.bloodRite.silence"
+                        "Target"            "TARGET"
+                    }
+                    "FireSound"
+                    {
+                        "EffectName"        "Hero_PhantomAssassin.Arcana_Layer"
+                        "Target"            "TARGET"
+                    }
+                    "FireEffect"
+                    {
+                        "EffectName"            "particles/units/heroes/hero_phantom_assassin/phantom_assassin_crit_impact.vpcf"
+                        "EffectAttachType"          "start_at_customorigin"
+                        "ControlPointEntities"
+                        {
+                            "TARGET"        "follow_origin"
+                            "TARGET"        "follow_origin"
+                        }
+                    }
+                    "FireEffect"
+                    {
+                        "EffectName"    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow.vpcf"
+                        "EffectAttachType"  "attach_hitloc"
+                        "Target"        "TARGET"
+                    }
+                    "RunScript"
+                    {
+                        "ScriptFile"        "abilities/nextgeneration/hero_hylonome/hylonome_ethereal_rip.lua"
+                        "Function"          "Interrupt"
+                    }
+                    "ApplyModifier"
+                    {
+                        "ModifierName"          "modifier_hylonome_eldritch_pull_debuff"
+                        "Target"                "TARGET"
+                    }
+                    "Damage"
+                    {
+                        "Target"        "TARGET"
+                        "Type"          "DAMAGE_TYPE_MAGICAL"
+                        "Damage"        "%AbilityDamage"
+                    }
+                    "Knockback"
+                    {
+                        "Target"        "TARGET"
+                        "Center"        "CASTER"
+                        "Duration"      "0.7"
+                        "Distance"  "%distance"
+                        "Height"        "0"
+                        "IsFixedDistance"   "0"
+                        "ShouldStun"    "1"
+                    }
+                    "RemoveModifier"
+                    {
+                        "ModifierName"  "modifier_hylonome_eldritch_pull"
+                        "Target"        "TARGET"
+                    }
+                }
+            }
+            "modifier_hylonome_eldritch_pull_debuff"
+            {
+                "IsDebuff"              "1"
+                "IsPurgable"            "1"
+                "IsHidden"          "0"
+                "Duration"              "%duration"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE"  "%move_slow"
+                }
+            }
+        }
+    }
+    //=================================================================================================================
+    // Hylonome: Battle Rhythm
+    //=================================================================================================================
+    "hylonome_battle_rhythm"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "custom/hylonome_battle_rhythm"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus_evasion" "5 7.5 10 12.5"
+            "bonus_movement_speed" "5 6 7 8"
+            "max_stacks" "7"
+            "duration" "15"
+        }
+
+        "precache"
+        {
+            "particle"  "particles/units/heroes/hero_centaur/centaur_stampede_haste.vpcf"
+        }
+        "Modifiers"
+        {
+            "modifier_battle_rhythm_passive"
+            {
+                "Passive"           "1"
+                "IsHidden"          "1"
+
+                "OnAttackLanded"
+                // "%attack_damage" is set to the damage value before mitigation
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"        "abilities/nextgeneration/hero_hylonome/hylonome_battle_rhythm.lua"
+                        "Function"          "ModifyStacks"
+                    }
+                }
+            }
+            "modifier_battle_rhythm"
+            {
+                "Passive"           "0"
+                "IsHidden"          "0"
+                "IsBuff"            "1"
+                "Duration"          "%duration"
+
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_EVASION_CONSTANT"            "%bonus_evasion"
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE" "%bonus_movement_speed"
+                }
+
+                "OnDestroy"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"        "abilities/nextgeneration/hero_hylonome/hylonome_battle_rhythm.lua"
+                        "Function"          "ResetTargetTable"
+                    }
+                }
+            }
+        }
+    }
+
+    //=================================================================================================================
+    // Hylonome: Laceration (old)
+    //=================================================================================================================
+    "hylonome_laceration"
+    {
+
+        // Overview
+        //-------------------------------------------------------------------------------------------------------------
+        // Ability needs to be renamed to something more fitting. Almost working as intended.
+        // On death, the modifiers reset regardless of the ability's cooldown. Not sure how to fix.
+        //-------------------------------------------------------------------------------------------------------------
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitDamageType"             "DAMAGE_TYPE_PHYSICAL"
+        "AbilityTextureName"                            "hylonome_laceration"
+        "BaseClass"                     "ability_datadriven"
+        "AbilityCooldown"                   "65.0 55.0 45.0 35.0"
+
+        "ReduxPerks"                        "blades"
+
+        "precache"
+        {
+            "particle"      "particles/units/heroes/hero_hylonome/hylonome_armor_buff.vpcf"
+            "particle"      "particles/econ/items/bloodseeker/bloodseeker_eztzhok_weapon/bloodseeker_bloodrage_eztzhok_ovr_arc.vpcf"
+        }
+
+        "OnSpellStart"
+        {
+            "ApplyModifier"
+            {
+                "ModifierName"      "modifier_hylonome_check_health"
+                "Target"            "CASTER"
+            }
+        }
+
+        // Modifiers
+        //-------------------------------------------------------------------------------------------------------------
+        "Modifiers"
+        {
+            "modifier_hylonome_check_health"
+            {
+                "Passive"               "1"
+                "IsHidden"          "0"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MIN_HEALTH"      "1"
+                }
+                "OnTakeDamage"
+                {
+                    "RunScript"
+                    {
+                        "Target"            "CASTER"
+                        "ScriptFile"        "abilities/nextgeneration/hero_hylonome/hylonome_laceration.lua"
+                        "Function"          "checkHealth"
+                    }
+                }
+            }
+            "modifier_hylonome_laceration_buff"
+            {
+                "Passive"               "0"
+                "IsHidden"          "1"
+                "Duration"              "%duration"
+                "OnCreated"
+                {
+                    "AttachEffect"
+                    {
+                        "EffectName"            "particles/units/heroes/hero_hylonome/hylonome_armor_buff.vpcf"
+                        "EffectAttachType"          "follow_origin"
+                        "Target"                "CASTER"
+                    }
+                }
+                "OnTakeDamage"
+                {
+                    "RunScript"
+                    {
+                        "Target"            "CASTER"
+                        "ScriptFile"        "abilities/nextgeneration/hero_hylonome/hylonome_laceration.lua"
+                        "Function"          "removeStack"
+                    }
+                }
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_ABSOLUTE_NO_DAMAGE_MAGICAL"      "1"
+                    "MODIFIER_PROPERTY_ABSOLUTE_NO_DAMAGE_PHYSICAL"     "1"
+                    "MODIFIER_PROPERTY_ABSOLUTE_NO_DAMAGE_PURE"     "1"
+                    "MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE"      "%bonus_damage"
+                }
+                "OnDestroy"
+                {
+                    "RemoveModifier"
+                    {
+                        "ModifierName"      "modifier_hylonome_laceration_stack"
+                        "Target"            "CASTER"
+                    }
+                }
+            }
+            "modifier_hylonome_laceration_stack"
+            {
+                "Passive"               "0"
+                "IsHidden"          "0"
+                "Duration"              "%duration"
+                //Check LUA to see if all stacks have been removed during the duration, if YES then remove the buff modifier
+            }
+            "modifier_hylonome_laceration_cooldown"
+            {
+                "Passive"               "0"
+                "IsHidden"          "1"
+                "Duration"              "65.0 55.0 45.0 35.0"
+                "OnDestroy"
+                {
+                    "RunScript"
+                    {
+                        "Target"            "CASTER"
+                        "ScriptFile"        "abilities/nextgeneration/hero_hylonome/hylonome_laceration.lua"
+                        "Function"          "reapplyAbility"
+                    }
+                }
+            }
+        }
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_damage" "500"
+            "stacks" "5"
+            "duration" "15"
+        }
+    }
+
+    //=================================================================================================================
+    // Hylonome: Anemic Aura
+    //=================================================================================================================
+    "hylonome_anemic_aura"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "abilities/nextgeneration/hero_hylonome/hylonome_anemic_aura.lua"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PURE"
+        "AbilityTextureName"            "custom/hylonome_anemic_aura"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "IsBreakable"                   "1"
+
+        "ReduxPerks"                    "aura | blood | poison"
+
+        "precache"
+        {
+            "particle"  "particles/items3_fx/star_emblem_shield_glow.vpcf"
+			"particle"  "particles/status_fx/status_effect_rupture.vpcf"
+			"particle"  "particles/units/heroes/hero_ogre_magi/ogre_magi_bloodlust_buff_arcs.vpcf"
+        }
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "radius"
+			{
+				"value"			"700"
+				"affected_by_aoe_increase"	"1"
+			}
+            "heal_reduction" "15 30 45 60"
+            "chance" "15 20 25 30"
+            "bleed_damage" "7" // current hp percent dmg
+            "duration" "5"
+        }
+    }
+    //=================================================================================================================
+    // Hylonome: Libation
+    //=================================================================================================================
+    "hylonome_libation"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "custom/hylonome_libation_bloodrage"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PURE"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+
+        "AbilityCooldown"               "50 45 40"
+        "AbilityManaCost"               "100 125 150"
+
+        "AbilityCastRange"              "%distance"
+        "AbilityCastPoint"              "0.3"
+        "AbilityCastAnimation"          "ACT_DOTA_ATTACK_EVENT"
+        "AbilityProcsMagicStick"        "1"
+        "HasScepterUpgrade"             "1"
+
+        "ReduxFlags"                    "upgradeable"
+        "ReduxPerks"                    "drain | demon | blood"
+
+        "precache"
+        {
+            "particle"  "particles/libation_casting_blade_kill.vpcf"
+            "particle"  "particles/hylonome_tentacle_tako.vpcf"
+            "particle"  "particles/other/hylonome_libation_attack_buff.vpcf"
+            "particle"  "particles/hylonome_libation.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "damage_per_second" "60 100 140" // Pure damage type!
+            "movement_slow" "-15 -20 -25"
+            "interval" "0.1"
+            "lifesteal" "50" // spell lifesteal
+            "distance"	"750" // break distance
+            "duration" "12.0"
+            "radius_scepter"
+            {
+                "value"			"0"
+                "special_bonus_scepter"     "=500"
+                "affected_by_aoe_increase"	"1"
+            }
+        }
+        "OnSpellStart"
+        {
+            "FireEffect"
+            {
+                "EffectName"        "particles/libation_casting_blade_kill.vpcf"
+                "EffectAttachType"  "follow_origin"
+                "Target"            "CASTER"
+                "ControlPointEntities"
+                {
+                    "CASTER"    "attach_hitloc"
+                    "CASTER"    "attach_hitloc"
+                    "CASTER"    "attach_hitloc"
+                    "CASTER"    "attach_hitloc"
+                    "CASTER"    "attach_hitloc"
+                }
+            }
+            "FireEffect"
+            {
+                "EffectName"        "particles/hylonome_tentacle_tako.vpcf"
+                "EffectAttachType"  "follow_origin"
+                "Target"            "CASTER"
+                "ControlPoints"
+                {
+                    "01"    "300 0 0"
+                }
+            }
+            "FireSound"
+            {
+                "EffectName"    "Hero_ShadowDemon.ShadowPoison.Impact"
+                "Target"        "CASTER"
+            }
+            "FireSound"
+            {
+                "EffectName"    "Hero_ShadowDemon.Soul_Catcher.Cast"
+                "Target"        "CASTER"
+            }
+            "FireSound"
+            {
+                "EffectName"    "Hero_PhantomAssassin.Spatter"
+                "Target"        "CASTER"
+            }
+            "FireSound"
+            {
+                "EffectName"    "Hero_PhantomAssassin.CoupDeGrace"
+                "Target"        "CASTER"
+            }
+            "ApplyModifier"
+            {
+                "ModifierName"  "modifier_libation_active"
+                "Target"        "CASTER"
+                "Duration"      "%duration"
+            }
+            "RunScript"
+            {
+                "ScriptFile"    "abilities/nextgeneration/hero_hylonome/hylonome_libation.lua"
+                "Function"      "ScepterLatch"
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_libation_active"
+            {
+                "Passive"           "0"
+                "IsHidden"          "0"
+                "IsDebuff"          "0"
+
+                "OnCreated"
+                {
+                    "AttachEffect"
+                    {
+                        "Target"                    "CASTER"
+                        "EffectName"                "particles/other/hylonome_libation_attack_buff.vpcf"
+                        "EffectAttachType"          "start_at_customorigin"
+                        "ControlPointEntities"
+                        {
+                            "CASTER"                "attach_attack1"
+                            "CASTER"                "attach_attack1"
+                        }
+                    }
+                }
+
+                "OnAttackLanded"
+                {
+                    "ApplyModifier"
+                    {
+                        "ModifierName"  "modifier_libation_debuff"
+                        "Target"
+                        {
+                            "Center"    "TARGET"
+                            "Teams"     "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                            "Types"     "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                        }
+                    }
+                }
+            }
+            "modifier_libation_debuff"
+            {
+                "Passive"           "0"
+                "IsHidden"          "0"
+                "IsDebuff"          "1"
+                "IsPurgable"        "1"
+
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE" "%movement_slow"
+                }
+                "OnCreated"
+                {
+                    "FireSound"
+                    {
+                        "EffectName"    "Hero_Undying.SoulRip.Cast"
+                        "Target"        "TARGET"
+                    }
+                    "AttachEffect"
+                    {
+                        "EffectName"        "particles/hylonome_libation.vpcf"
+                        "EffectAttachType"  "follow_origin"
+                        "Target"            "TARGET"
+                        "ControlPointEntities"
+                        {
+                            "TARGET"    "attach_hitloc"
+                            "CASTER"    "attach_attack1"
+                        }
+                    }
+                }
+                "ThinkInterval"  "%interval"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"    "abilities/nextgeneration/hero_hylonome/hylonome_libation.lua"
+                        "Function"      "CheckDistance"
+                    }
+                }
+            }
+        }
+    }
+    //=================================================================================================================
+    // Hylonome: Phantasmal Force
+    //=================================================================================================================
+    "hylonome_ultimate"
+    {
+
+        // Overview
+        //-------------------------------------------------------------------------------------------------------------
+        // This is supposed to create an area of darkness that prevents enemies from seeing into it, as well as greatly reducing their vision inside.
+        // It's not supposed to remove shared vision, just block vision (as if it was a larger Sprout ability without the trees).
+        // No current way to block vision other than spawning trees?
+        // Might do some other cool things too.
+        //-------------------------------------------------------------------------------------------------------------
+
+        // General
+        //--------------------------------------------------------------------------------------------------------
+        "AbilityType"               "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityCastAnimation"          "ACT_DOTA_SHARPEN_WEAPON_OUT"
+        "AbilityCastPoint"              "0.7"
+        "AbilityTextureName"            "custom/hylonome_libation"
+        "AbilityCooldown"               "1"
+        "BaseClass"                 "ability_datadriven"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "test" "2"
+            "radius" "1200"
+        }
+
+        "precache"
+        {
+            "particle"      "particles/units/heroes/hero_earthshaker/earthshaker_echoslam_start_fallback_mid.vpcf"
+            "particle"      "particles/units/heroes/hero_hylonome/hylonome_ultimate_tendrils.vpcf"
+            "particle"      "particles/units/heroes/hero_hylonome/hylonome_chronosphere.vpcf"
+        }
+        "OnSpellStart"
+        {
+            "FireEffect"
+            {
+                "EffectName"            "particles/units/heroes/hero_earthshaker/earthshaker_echoslam_start_fallback_mid.vpcf"
+                "EffectAttachType"      "attach_origin"
+                "Target"                "CASTER"
+            }
+            "RunScript"
+            {
+                "ScriptFile"        "abilities/nextgeneration/hero_hylonome/hylonome_ultimate.lua"
+                "Function"          "Chronosphere"
+                "Target"            "CASTER"
+                "dummy_aura"        "modifier_hylonome_ult"
+            }
+        }
+
+        // Modifiers
+        //-------------------------------------------------------------------------------------------------------------
+        "Modifiers"
+        {
+            "modifier_hylonome_ult"
+            {
+                "IsHidden"          "0"
+                "IsDebuff"              "0"
+                "IsPurgable"            "0"
+                "Duration"              "10"
+                "OnCreated"
+                {
+                    //"AttachEffect"
+                    //{
+                    //  "EffectName"        "particles/units/heroes/hero_hylonome/hylonome_ultimate_tendrils.vpcf"
+                    //  "EffectAttachType"      "attach_origin"
+                    //  "Target"            "TARGET"
+                    //}
+                    "AttachEffect"
+                    {
+                        "EffectName"    "particles/units/heroes/hero_hylonome/hylonome_chronosphere.vpcf"
+                        "EffectAttachType"  "attach_origin"
+                        "Target"        "TARGET"
+
+                        "ControlPoints"
+                        {
+                            "01"    "%radius %radius 0"
+                        }
+                    }
+
+                }
+                "States"
+                {
+                    "MODIFIER_STATE_INVULNERABLE"       "MODIFIER_STATE_VALUE_ENABLED"
+                    "MODIFIER_STATE_NO_HEALTH_BAR"  "MODIFIER_STATE_VALUE_ENABLED"
+                    "MODIFIER_STATE_NOT_ON_MINIMAP" "MODIFIER_STATE_VALUE_ENABLED"
+                    "MODIFIER_STATE_UNSELECTABLE"       "MODIFIER_STATE_VALUE_ENABLED"
+                }
+                "OnDestroy"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"        "abilities/nextgeneration/hero_hylonome/hylonome_ultimate.lua"
+                        "Function"          "killDummy"
+                        "Target"            "TARGET"
+                    }
+                }
+            }
+        }
+    }
+}

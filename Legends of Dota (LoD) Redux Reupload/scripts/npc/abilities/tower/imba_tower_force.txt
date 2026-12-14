@@ -1,0 +1,48 @@
+"DOTAAbilities"
+{
+    "imba_tower_force"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/imba_force_tower"
+        "AbilityCastRange"                                                     "%force_aoe"
+        "AbilityCooldown"                                                      "8"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "force_aoe"
+            {
+                "value"			"800 1000 1200"
+                "affected_by_aoe_increase"	"1"
+            }
+            "force_distance" "400 500 600"
+            "force_duration" "0.2"
+            "min_creeps" "4"
+            "stun_duration" "0.6 0.8 1.0"
+        }
+        "Modifiers"
+        {
+            "modifier_imba_tower_force"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "ThinkInterval"                                        "0.5"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/tower_abilities.lua"
+                        "Function"                             "Force"
+                        "sound_force"                          "DOTA_Item.ForceStaff.Activate"
+                    }
+                }
+            }
+        }
+
+        "ReduxFlags"                                                           "stun"
+        "ReduxPerks"                                                           "enemymoving"
+        "ReduxCost"                                                            "120"
+    }
+}

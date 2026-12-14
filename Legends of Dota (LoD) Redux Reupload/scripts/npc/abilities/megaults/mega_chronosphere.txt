@@ -1,0 +1,53 @@
+"DOTAAbilities" {
+    "mega_chronosphere"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "faceless_void_chronosphere"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+
+        "MaxLevel"                      "1"
+        "RequiredLevel"                 "24"
+        "ReduxCost"                                                            "120"
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "1000" // this needs to be improved, same as radius
+        "AbilityCastPoint"              "0.1"
+
+        // Time
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "120" // this needs to be improved
+
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "275"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+			"radius" // this needs to be improved
+			{
+				"value"		"1000"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"
+			{
+				"value"			"4.75"
+			}
+			"vision_radius" // this needs to be improved, same as radius
+			{
+				"value"	"975"
+				"affected_by_aoe_increase"	"1"
+			}
+			"bonus_attack_speed"
+			{
+				"value" "0"
+			}
+        }
+    }
+}

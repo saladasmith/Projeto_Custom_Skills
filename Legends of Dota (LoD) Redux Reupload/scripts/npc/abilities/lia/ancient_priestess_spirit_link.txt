@@ -1,0 +1,38 @@
+"DOTAAbilities"
+{
+    "ancient_priestess_spirit_link"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/life_in_arena/ancient_priestess_spirit_link.lua"
+        "AbilityTextureName"                                                   "custom/ancient_priestess_spirit_link"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"                                                "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"                                                "DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "AbilityCastAnimation"                                                 "ACT_DOTA_CAST_ABILITY_2"
+        "AbilityCastRange"                                                     "1200"
+        "AbilityCastPoint"                                                     "0"
+        "AbilityCooldown"                                                      "20 18 16 14"
+        "AbilityManaCost"                                                      "60"
+        "precache"
+        {
+            "particle"                                                     "particles/units/heroes/hero_lone_druid/lone_druid_spiritlink_cast.vpcf"
+			"particle"													   "particles/econ/taunts/snapfire/snapfire_taunt_bubble.vpcf"
+        }
+        "AbilityValues"
+        {
+            "radius"				
+            {
+                "value"			"1200"
+                "affected_by_aoe_increase"	"1"
+            }
+            "distribution_factor" "0.5"
+            "distribution_tooltip" "50"
+            "max_unit" "6 8 10 12"
+            "heal_value" "4 6 8 10"
+            "duration" "25"
+        }
+        "ReduxFlags"                                                           "support | tank"
+        "ReduxPerks"                                                           "support"
+    }
+}

@@ -1,0 +1,48 @@
+"DOTAAbilities"
+{
+    "spell_lab_storm_minions"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/storm/storm_minions.lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityTextureName"                                                   "custom/spell_lab_storm_minions"
+        "AbilityCooldown"                                                      "25"
+        "AbilityManaCost"                                                      "75"
+        "AbilityCastRange"                                                     "750"
+        "AbilityCastPoint"                                                     "0.21"
+        "AbilityCastAnimation"                                                 "ACT_DOTA_CAST_ABILITY_1"
+
+        "ReduxFlags"                                                           "summon"
+        "ReduxPerks"                                                           "summon_non_ult"
+        "ReduxBans"                                                            "blink_support"
+        "ReduxCost"                                                            "20"
+
+        "AbilityValues"
+        {
+            "health" "100"
+            "mana" "300 400 500 600"
+            "damage" "45 60 75 90"
+            "duration" "45"
+        }
+        "precache"
+        {
+            "soundfile"                                                    "soundevents/spell_lab_sounds.vsndevts"
+            "particle"                                                     "particles/spell_lab/status_effect_storm_minion_summon.vpcf"
+            "particle"                                                     "particles/spell_lab/passive_effect_storm_minion_summon.vpcf"
+            "particle"                                                     "particles/spell_lab/storm_minion_summon.vpcf"
+            "particle"                                                     "particles/spell_lab/storm_missile.vpcf"
+            "model"                                                        "models/items/invoker/forge_spirit/nightlord_crypt_sentinel/nightlord_crypt_sentinel.vmdl"
+        }
+    }
+	"spell_lab_storm_minion_passive"
+    {
+    	"BaseClass"				"ability_lua"
+    	"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+      "ScriptFile"                                                           "abilities/spell_lab/storm/storm_minions.lua"
+      "AbilityTextureName"                                                   "custom/spell_lab_storm_minion_passive"
+      "AbilityValues"
+        {
+            "mana" "300 400 500 600"
+        }
+    }
+}

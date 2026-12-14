@@ -1,0 +1,133 @@
+// Abilities for drow ranger
+"DOTAAbilities"
+{
+	"drow_ranger_frost_arrows"
+	{
+		"ReduxFlags"                                                           "attack_modifier | physical"
+		"ReduxPerks"                                                           "attack_modifier | autocast_basic | ice | physical | ranger"
+	}
+
+	"drow_ranger_wave_of_silence"
+	{
+		"ReduxFlags"                                                           "silence"
+		"ReduxPerks"                                                           "enemymoving | silence | ranger | skillshot"
+	}
+
+	"drow_ranger_silence"
+	{
+		"ReduxFlags"                                                           "silence"
+		"ReduxPerks"                                                           "ranger | silence"
+	}
+
+	"drow_ranger_multishot"
+	{
+		"ReduxFlags"                                                           "physical"
+		"ReduxPerks"                                                           "ranger | physical"
+	}
+
+	"drow_ranger_marksmanship"
+	{
+		"ReduxFlags"                                                           "attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier | ranger"
+		"ReduxCost"                                                            "10"
+	}
+
+	"drow_ranger_glacier"
+	{
+		"ReduxPerks"	"ice"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastRange"				"400"
+		"AbilityCastPoint"				"0.1"
+		"AbilityCooldown"				"25 22 19 16"
+		"AbilityManaCost"				"50"
+
+		"AbilityValues"
+		{
+			"shard_width"				"180"
+			"shard_count"				"5"
+			"shard_speed"				"1200.0"
+			"shard_duration"			"8 9 10 11"
+			"shard_angle_step"			"40.0"
+			"shard_distance"			"155"
+			"turn_rate_slow"			"0"
+			"end_height"				"128"
+			"hilltop_offset"			"200"
+			"ramp_radius"				"150 200 250 300"
+			"attack_range_bonus"		"200 225 250 275"
+			"multishot_arrow_bonus"		"0"
+			"knockback_duration"		"0.1"
+			"knockback_distance"		"225"
+			"knockback_height"			"50"
+			"z_speed_override"			"800"
+			"damage_bonus"				"25 30 35 40"
+		}
+	}
+
+	"drow_ranger_trueshot" // current Innate
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support | aura | ranger"
+		"ReduxCost"                                                            "40"
+	}
+
+	"special_bonus_unique_drow_ranger_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "drow_ranger_multishot"
+	}
+	"special_bonus_unique_drow_ranger_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "drow_ranger_multishot"
+	}
+	"special_bonus_unique_drow_ranger_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "drow_ranger_marksmanship"
+	}
+	"special_bonus_unique_drow_ranger_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "drow_ranger_multishot"
+	}
+	"special_bonus_unique_drow_ranger_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "drow_ranger_frost_arrows"
+	}
+	"special_bonus_unique_drow_ranger_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "drow_ranger_multishot"
+	}
+	"special_bonus_unique_drow_ranger_gust_selfmovespeed"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "drow_ranger_wave_of_silence"
+	}
+}

@@ -1,0 +1,18 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_attack_range"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/attack_range.lua"
+        "AbilityTextureName"                                                   "custom/survival_attack_range"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "10 20 30 40"
+            "max" "1500.0"
+        }
+
+        "ReduxCost"                                                            "120"
+    }
+}

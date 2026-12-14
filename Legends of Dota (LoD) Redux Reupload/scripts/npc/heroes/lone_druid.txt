@@ -1,0 +1,206 @@
+"DOTAAbilities"
+{
+	"lone_druid_spirit_bear_fetch"
+	{
+		"ReduxFlags"					"stun | support"
+		"ReduxPerks"                    "support | neutral | enemymoving" // caster and the target can move in some cases
+
+		"MaxLevel"					"4"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCastRange"				"200 250 300 350"
+		"AbilityManaCost"				"75"
+		"AbilityValues"
+		{
+			"duration"				"2.5 2.75 3.0 3.25"
+			"drag_distance"			"200"
+			"break_distance"		"425 625 825 925"
+			"damage"				"300 325 350 375"
+			"self_slow"				"0"
+			"AbilityCooldown"		"30 25 20 15"
+			"tick_rate"			"0.5"
+		}
+	}
+
+	"lone_druid_true_form_battle_cry"
+	{
+		"ReduxPerks"                                                           "rage"
+
+		"AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityCooldown"				"45.0 40.0 35.0"
+		"AbilityValues"
+		{
+			"bonus_damage"
+			{
+				"value" "70 100 130"
+			}
+			"bonus_armor"
+			{
+				"value" "10 15 20"
+			}
+			"cry_duration"
+			{
+				"value" "5 6 7"
+			}
+			"range"
+			{
+				"value" "1000 1500 2000"
+			}
+		}
+	}
+
+	"lone_druid_spirit_bear_entangle"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"ReduxFlags"                    "attack_modifier | bash | doNotRandom"
+		"ReduxPerks"                    "attack_modifier | bash | nature"
+	}
+
+	"lone_druid_entangle"
+	{
+		"ReduxFlags"                    "stun"
+		"ReduxPerks"                    "nature"
+		"ReduxCost"                     "40" // high value low winrate
+	}
+
+	//"lone_druid_entangling_claws"
+	//{
+		//"ReduxFlags"                    "stun"
+		//"ReduxPerks"                    "nature"
+	//}
+
+	"lone_druid_spirit_bear_demolish" // Spirit Bear's innate
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxFlags"                    "attack_modifier | doNotRandom"
+		"ReduxPerks"                    "attack_modifier"
+		"ReduxCost"                     "10"
+	}
+
+	"lone_druid_spirit_bear_return"
+	{
+		"MaxLevel"                                                             "1"
+		"ReduxFlags"                                                           "noHero | doNotRandom"
+		"ReduxPerks"                                                           "channeled | teleport"
+	}
+
+	"lone_druid_spirit_bear"
+	{
+		"ReduxFlags"                                                           "doNotRandom | summon | wtfAutoBan"
+		"ReduxPerks"                                                           "self_damage | summon_non_ult"
+		"ReduxBans"                                                            "arc_warden_tempest_double | meepo_divided_we_stand"
+	}
+
+	"lone_druid_savage_roar"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "rage | enemymoving"
+	}
+
+	// "lone_druid_rabid"
+	// {
+		// "ReduxFlags"                                                           "mobility"
+		// "ReduxPerks"                                                           "mobility | rage"
+	// }
+
+	"lone_druid_spirit_link"
+	{
+		"ReduxFlags"                                                           "lifesteal | upgradeable"
+	}
+
+	"lone_druid_true_form"
+	{
+		"ReduxFlags"                                                           "tank | doNotRandom"
+		"ReduxPerks"                                                           "nature | transformation"
+	}
+
+	//=================================================================================================================
+	// Bear Necessities (Facet)
+	//=================================================================================================================
+	"lone_druid_bear_necessities"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE" // it requires True Form
+		"AbilityTextureName"            "custom/npc_dota_hero_lone_druid_perk"
+
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxCost"                                                            "120"
+
+		"AbilityValues"
+		{
+			"item_slots"				"3 4 5 6"
+			"bonus_stat_percent"		"45 55 65 75"
+		}
+	}
+
+	"special_bonus_unique_lone_druid_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"
+		{
+			"1"		"lone_druid_entangle"
+			"2"		"lone_druid_spirit_bear_entangle"
+		}
+	}
+
+	"special_bonus_unique_lone_druid_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lone_druid_true_form"
+	}
+	"special_bonus_unique_lone_druid_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lone_druid_savage_roar"
+	}
+	"special_bonus_unique_lone_druid_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lone_druid_true_form"
+	}
+	"special_bonus_unique_lone_druid_savage_roar_aoe"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lone_druid_savage_roar"
+	}
+	"special_bonus_unique_lone_druid_spirit_bear_return_cd"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lone_druid_spirit_bear_return"
+	}
+	"special_bonus_unique_lone_druid_spirit_bear_demolish"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lone_druid_spirit_bear_demolish"
+	}
+	"special_bonus_unique_lone_druid_spirit_bear_damage_against_entangled"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lone_druid_spirit_bear_demolish"
+	}
+}

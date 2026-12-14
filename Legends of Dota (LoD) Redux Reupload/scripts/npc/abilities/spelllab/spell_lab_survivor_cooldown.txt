@@ -1,0 +1,36 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_cooldown"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/cooldown.lua"
+        "AbilityTextureName"                                                   "custom/survival_cooldown"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "1 2 3 4"
+            "battle_thirst" "45.0"
+            "max" "50.0"
+        }
+
+        "ReduxFlags"                                                           "cooldown"
+        "ReduxCost"                                                            "120"
+    }
+
+    "spell_lab_survivor_cooldown_op"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/cooldown.lua"
+        "AbilityTextureName"                                                   "custom/survival_cooldown_op"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "4.0 5.0 6.0 7.0"
+        }
+
+        "ReduxFlags"                                                           "cooldown"
+        "ReduxCost"                                                            "150"
+    }
+}

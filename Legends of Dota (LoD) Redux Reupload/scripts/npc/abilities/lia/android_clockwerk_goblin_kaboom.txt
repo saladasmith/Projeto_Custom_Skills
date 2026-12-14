@@ -1,0 +1,43 @@
+"DOTAAbilities" {
+	"android_clockwerk_goblin_kaboom" {
+		"BaseClass"                                           "ability_lua"
+		"ScriptFile"                                          "abilities/techies_suicide_old.lua"
+		"AbilityTextureName"                                  "custom/golem_explosion"
+		"AbilityBehavior"                                     "DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitTargetTeam"                               "DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"                               "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_BUILDING"
+		"AbilityUnitDamageType"                               "DAMAGE_TYPE_MAGICAL"
+		"MaxLevel"                                            "3"
+		"AbilityCastRange"                                    "150"
+		"AbilityCastPoint"                                    "0.0"
+		"AbilityCooldown"                                     "0"
+		"AbilityManaCost"                                     "0"
+
+		"precache"
+		{
+			//"particle"                                          "particles/units/heroes/hero_techies/techies_suicide.vpcf"
+			"particle"                                          "particles/units/heroes/hero_techies/techies_blast_off.vpcf"
+		}
+
+		"AbilityValues"
+		{
+			"small_radius_damage"                               "40 70 100" // full damage
+			"big_radius_damage"                                 "20 35 50" // partial damage - not in tooltip
+
+			"small_radius" // full damage radius;
+			{
+				"value"                                           "200"
+				"affected_by_aoe_increase"                        "1"
+			}
+			"big_radius" // half damage radius;
+			{
+				"value"                                           "400"
+				"affected_by_aoe_increase"                        "1"
+			}
+
+			"building_dmg_reduction"                            "25"
+			"vision_radius"                                     "200"
+			"vision_duration"                                   "1.0"
+		}
+	}
+}

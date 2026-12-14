@@ -1,0 +1,66 @@
+"DOTAAbilities" {
+    "armageddon"
+    {
+		"BaseClass"                                                            "ability_lua"
+		"ScriptFile"                                                           "abilities/mega_ultimates/armageddon.lua"
+		"AbilityTextureName"                                                   "invoker_chaos_meteor"
+		"AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"                                                    "SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"                                                 "SPELL_DISPELLABLE_YES"
+
+		"RequiredLevel"                                                        "24"
+		"MaxLevel"                                                             "1"
+
+		"AbilityCastPoint"                                                     "0"
+		"AbilityCooldown"                                                      "150"
+		"AbilityManaCost"                                                      "1000"
+
+		"ReduxCost"                                                            "120"
+
+        "precache"
+        {
+            "particle"                                                     "particles/units/heroes/hero_invoker/invoker_chaos_meteor.vpcf"
+        }
+
+        "AbilityValues"
+        {
+			"meteors_per_second" "25"
+			"duration" "10"
+			"area_of_effect"
+			{
+				"value"		"275"
+				"affected_by_aoe_increase"	"1"
+			}
+			"travel_distance"
+			{
+				"value"					"1900"
+			}
+			"travel_speed"				"300"
+			"damage_interval"
+			{
+				"value"					"0.5"
+				"CalculateSpellDamageTooltip"	"0"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_NONE"
+			}
+			"vision_distance"
+			{
+				"value"			"500"
+				"affected_by_aoe_increase"	"1"
+			}
+			"end_vision_duration"		"3.0"
+			"main_damage"
+			{
+				"value"					"200"
+			}
+			"burn_duration"				"4.0"
+			"burn_dps"
+			{
+				"value"					"50"
+				"CalculateSpellDamageTooltip"	"1"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_MAGICAL"
+			}
+        }
+    }
+}

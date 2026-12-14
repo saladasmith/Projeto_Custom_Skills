@@ -1,0 +1,37 @@
+"DOTAAbilities"
+{
+    "imba_tower_multihit" // Combo Tower
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/imba_tower_multihit"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "bonus_attacks" "1 2 3"
+            "delay" "0.15"
+        }
+        "Modifiers"
+        {
+            "modifier_imba_tower_multihit"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "OnAttackStart"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/tower_abilities.lua"
+                        "Function"                             "Multihit"
+                    }
+                }
+            }
+        }
+
+        "ReduxFlags"                                                           "attack_modifier"
+        "ReduxPerks"                                                           "attack_modifier"
+        "ReduxCost"                                                            "120"
+    }
+}

@@ -1,0 +1,112 @@
+"DOTAAbilities"
+{
+    "garden_red_flower_base"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityCastRange"                                                     "300"
+        "AbilityCooldown"                                                      "5.0"
+        "AbilityChannelTime"                                                   "1.0"
+        "AbilityTextureName"                                                   "custom/cherub_flower_red"
+        "AnimationPlaybackRate"                                                "0.2"
+        "AOERadius"                                                            "%range"
+
+        "ReduxFlags"                                                           "summon"
+        "ReduxPerks"                                                           "trap | channeled | nature | summon_non_ult | self_damage"
+
+        "precache"
+        {
+            //"model"                                                            "models/items/furion/treant/father_treant/father_treant.vmdl" // white
+            "model"                                                            "models/items/furion/treant/primeval_treant/primeval_treant.vmdl" // red
+            //"model"                                                            "models/items/furion/treant_flower_1.vmdl" // purple
+            //"model"                                                            "models/items/furion/treant/furion_treant_nelum_red/furion_treant_nelum_red.vmdl" // pink
+            //"model"                                                            "models/items/furion/treant/shroomling_treant/shroomling_treant.vmdl" // blue
+            //"model"                                                            "models/items/furion/treant/eternalseasons_treant/eternalseasons_treant.vmdl" // yellow
+        }
+
+        "AbilityValues"
+        {
+            "range" "400"
+            "red_flower_damage" "40 65 90 115"
+            "flower_health" "250 400 550 700"
+        }
+
+        "OnSpellStart"
+        {
+            "ApplyModifier"
+            {
+                "ModifierName"                                         "modifier_garden_channel"
+                "Target"                                               "CASTER"
+            }
+            "FireEffect"
+            {
+                "EffectName"                                           "particles/units/heroes/hero_enchantress/enchantress_death_enchant_flower.vpcf"
+                "EffectAttachType"                                     "start_at_customorigin"
+                "TargetPoint"                                          "POINT"
+            }
+        }
+        "OnChannelInterrupted"
+        {
+            "RemoveModifier"
+            {
+                "ModifierName"                                         "modifier_garden_channel"
+                "Target"                                               "CASTER"
+            }
+        }
+        "OnChannelSucceeded"
+        {
+            "RunScript"
+            {
+                "ScriptFile"                                           "abilities/cherub_flower_garden.lua"
+                "Function"                                             "PlantRedBase"
+                "Target"                                               "POINT"
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_garden_channel"
+            {
+                "Duration"                                             "1.0"
+                "ThinkInterval"                                        "0.1"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/cherub_flower_garden.lua"
+                        "Function"                             "GardenCheck"
+                    }
+                }
+            }
+            "modifier_red_flower"
+            {
+                "IsHidden"                                             "1"
+                "IsPurgeable"                                          "0"
+                "States"
+                {
+                    "MODIFIER_STATE_ROOTED"                        "MODIFIER_STATE_VALUE_ENABLED"
+                }
+                "OnCreated"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/cherub_flower_garden.lua"
+                        "Function"                             "PlantSetHealth"
+                    }
+                    "FireSound"
+                    {
+                        "EffectName"                           "Hero_Enchantress.EnchantCast"
+                        "Target"                               "TARGET"
+                    }
+                }
+                "OnDeath"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/cherub_flower_garden.lua"
+                        "Function"                             "OnDestroyRed"
+                    }
+                }
+            }
+        }
+    }
+}

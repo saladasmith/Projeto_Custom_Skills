@@ -1,0 +1,46 @@
+"DOTAAbilities"
+{
+    "crater"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/crater.lua"
+        "AbilityTextureName"                                                   "invoker_sun_strike"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityUnitTargetTeam"                                                "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"                                                "DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+
+        "AbilityCastRange"                                                      "25000"
+        "AbilityCastPoint"                                                      "0.1"
+        "AbilityCooldown"                                                       "20"
+        "AbilityManaCost"                                                       "100 110 120 130"
+
+        "AbilityValues"
+        {
+            "projectile_speed" "10000"
+            "crater_radius"		
+			{
+				"value"	"450"
+				"affected_by_aoe_increase"	"1"
+			}
+            "crater_damage"
+            {
+              "value"	"120 180 240 300"
+              "DamageTypeTooltip"	"DAMAGE_TYPE_MAGICAL"
+            }
+            "crater_duration" "3.5 4 4.5 5"
+            "marker_speed" "1000"
+        }
+
+        "precache"
+        {
+            "particle"                                                         "particles/crater_marker.vpcf"
+            "particle"                                                         "particles/units/heroes/hero_ogre_magi/ogre_magi_ignite.vpcf"
+            "particle"                                                         "particles/crater_strike.vpcf"
+            "particle"                                                         "particles/crater_area.vpcf"
+        }
+
+        "ReduxPerks"                                                           "explosive | fire | scientific | skillshot"
+    }
+
+}

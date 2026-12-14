@@ -1,0 +1,72 @@
+"DOTAAbilities" {
+	"angel_arena_hola_heal" {
+		"BaseClass" "ability_datadriven"
+		"AbilityBehavior" "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"SpellImmunityType" "SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityUnitDamageType" "DAMAGE_TYPE_MAGICAL"
+		"AbilityType" "ABILITY_TYPE_ULTIMATE"
+		"AbilityTextureName" "custom/angel_arena_hola_heal"
+
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "rage | support"
+
+		"precache"
+		{
+			"particle" "particles/units/heroes/hero_earthshaker/earthshaker_echoslam_start_c.vpcf"
+		}
+
+		"AbilityCastPoint" "0.3"
+		"AbilityCooldown" "60.0"
+		"AbilityManaCost" "200 300 400"
+
+		"AbilityValues"
+        {
+            "radius"				
+			{
+				"value"	"700"
+				"affected_by_aoe_increase"	"1"
+			}
+            "heal" "300 450 600"
+            "damage" "300 450 600"
+            "heal_percent" "10.0 15.0 20.0"
+        }
+
+		"OnSpellStart" {
+			"FireSound" {
+				"EffectName" "Hero_EarthShaker.EchoSlam"
+				"Target" "CASTER"
+			}
+
+			"FireEffect" {
+				"EffectName" "particles/econ/items/earthshaker/egteam_set/hero_earthshaker_egset/earthshaker_echoslam_start_f_egset.vpcf"
+				"EffectAttachType" "follow_origin"
+				"Target" "CASTER"
+				"Radius" "%radius"
+			}
+
+			"RunScript" {
+				"ScriptFile"	"abilities/angel_arena_reborn/hola_heal.lua"
+				"Function"		"HealPercent"
+			}
+
+			"ActOnTargets" {
+				"Target" {
+					"Center" "CASTER"
+					"Radius" "%radius"
+					"Teams" "DOTA_UNIT_TARGET_TEAM_ENEMY"
+					"Types" "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+				}
+
+				"Action" {
+					"Damage" {
+						"Target" {
+							"Center" "TARGET"
+						}
+						"Type" "DAMAGE_TYPE_MAGICAL"
+						"Damage" "%damage"
+					}
+				}
+			}
+		}
+	}
+}

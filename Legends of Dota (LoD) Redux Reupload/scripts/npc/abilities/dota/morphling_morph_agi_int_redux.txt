@@ -1,0 +1,34 @@
+"DOTAAbilities" {
+  "morph_agi_int_redux"
+  {
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "BaseClass"           "ability_lua"
+    "ScriptFile"          "abilities\morphling_morph_agi_int.lua"
+    "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_TOGGLE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE"
+    "AbilityTextureName"      "custom/morph_agi_int_redux"
+    "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_3"
+
+    "ReduxCost"                "20"
+    "ReduxFlags"                                                           "dota_custom"
+    
+    // Time   
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCooldown"       "0.0"
+
+    "precache"
+    {
+      "particle"      "particles/morphling_morph_int.vpcf"
+    }
+    
+    // Special
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+        {
+            "mana_per_second" "10 10 10 10"
+            "points_per_tick" "1"
+            "stats_per_second" "0.5 0.25 0.125 0.0625"
+            "bonus_int" "3 5 7 9"
+        }
+  }
+}

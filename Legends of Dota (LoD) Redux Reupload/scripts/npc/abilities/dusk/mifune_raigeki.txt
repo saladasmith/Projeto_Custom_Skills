@@ -1,0 +1,54 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// MIFUNE: Raigeki
+	//=====================================================================================================
+	"mifune_raigeki"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/dusk/mifune_raigeki"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityCastAnimation"			"ACT_DOTA_ATTACK"
+		"AnimationPlaybackRate"			"0.9"
+		"AbilityTextureName"			"custom/mifune_raigeki"
+
+		"ReduxPerks"					"blades | lightning | skillshot"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1000"
+		"AbilityCastPoint"				"0.3"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"6"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"65 75 85 95"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "initial_damage" "80 120 160 200"
+            "explosion_damage" "60 90 120 150"
+            "delay" "1.25"
+            "range" "1250"
+            "slow" "-40 -45 -50 -55"
+            "slow_duration" "2.0 2.5 3.0 3.5"
+        }
+		
+		"precache"
+		{
+			"particle" "particles/test_particle/channel_field_1.vpcf"
+			"particle" "particles/units/heroes/hero_magnataur/magnataur_shockwave.vpcf"
+			"particle" "particles/units/heroes/hero_mifune/mifune_shockwave.vpcf"
+		}
+
+	}
+}

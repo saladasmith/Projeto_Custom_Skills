@@ -1,0 +1,27 @@
+"DOTAAbilities" {
+	"grow_beard"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_lua"
+		"ScriptFile"					"abilities/overflow/grow_beard/ability.lua"
+		"AbilityTextureName"			"custom/grow_beard"
+		"AbilityCooldown"               "15.0"
+		"AbilityManaCost"               "0"
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_DONT_CANCEL_MOVEMENT"
+
+		"ReduxFlags"                    ""
+		"ReduxPerks"                    "gold"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "grow_time" "5"
+            "gold" "7 8 9 10"
+            "speed" "0"
+            "block" "2 3 4 5"
+            "max" "15"
+        }
+	}
+}

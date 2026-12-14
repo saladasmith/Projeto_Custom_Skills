@@ -1,0 +1,158 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Necrolyte: Death Seeker (shard ability )
+	//=================================================================================================================
+	"necrolyte_death_seeker"
+	{
+		"MaxLevel"						"4"
+		"AbilityCooldown"				"19 17 15 13"
+
+		"AbilityValues"
+		{
+			"projectile_multiplier"
+			{
+				"value" "175 200 225 250"
+			}
+			"ethereal_duration"
+			{
+				"value" "2.5"
+			}
+			"magic_resistance_reduction"
+			{
+				"value" "25 30 35 40"
+			}
+		}
+
+		"ReduxFlags"                                                           "doNotRandom | support"
+		"ReduxPerks"                                                           "support | undead"
+	}
+
+	//=================================================================================================================
+	// Necrolyte: Death Pulse
+	//=================================================================================================================
+	"necrolyte_death_pulse"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support | undead"
+	}
+
+	//=================================================================================================================
+	// Ability: Necrolyte's Heartstopper Aura
+	//=================================================================================================================
+	"necrolyte_heartstopper_aura"
+	{
+		"ReduxFlags"                                                           "upgradeable"
+		"ReduxPerks"                                                           "aura | undead"
+	}
+
+	//=================================================================================================================
+	// Ability: Necrolyte's Sadist (current Innate)
+	//=================================================================================================================
+	"necrolyte_sadist"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxFlags"                                                           "mana"
+		"ReduxPerks"                                                           "undead"
+	}
+
+	//=================================================================================================================
+	// Ability: Ghost Shroud
+	//=================================================================================================================
+	"necrolyte_ghost_shroud"
+	{
+		"ReduxPerks"                                                           "undead"
+	}
+
+	//=================================================================================================================
+	// Necrophos: Reaper's Scythe
+	//=================================================================================================================
+	"necrolyte_reapers_scythe"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "blades | undead"
+		"ReduxCost"                                                            "10" // because of scaling per kill
+	}
+
+	"special_bonus_unique_necrophos"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "necrolyte_death_pulse"
+	}
+
+	"special_bonus_unique_necrophos_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "necrolyte_heartstopper_aura"
+	}
+
+	"special_bonus_unique_necrophos_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "necrolyte_ghost_shroud"
+	}
+
+	"special_bonus_unique_necrophos_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "necrolyte_death_pulse"
+	}
+
+	"special_bonus_unique_necrophos_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "necrolyte_heartstopper_aura"
+	}
+
+	"special_bonus_unique_necrophos_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "necrolyte_ghost_shroud"
+	}
+
+	"special_bonus_unique_necrophos_heartstopper_regen_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "necrolyte_sadist"
+	}
+
+	"special_bonus_unique_necrophos_sadist_heal_bonus"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "necrolyte_ghost_shroud"
+	}
+
+	"special_bonus_unique_necrophos_reaper_scythe_damage_per_health"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "necrolyte_reapers_scythe"
+	}	
+}

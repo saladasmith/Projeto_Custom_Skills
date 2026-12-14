@@ -1,0 +1,29 @@
+"DOTAAbilities"
+{
+    "imba_tower_spell_shield"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/tower_spellshield"
+        "AbilityCastRange"                                                     "%aura_radius"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "ScriptFile"                                                           "abilities/dota_imba/tower_abilities"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "magic_resistance" "30 40 50"
+            "aura_radius"
+            {
+                "value"			"1200"
+                "affected_by_aoe_increase"	"1"
+            }
+            "aura_stickyness" "0.5"
+            "bonus_mr_per_protective" "3"
+        }
+
+        "ReduxFlags"                                                           "support | tank"
+        "ReduxPerks"                                                           "aura | support"
+        "ReduxCost"                                                            "120"
+    }
+}

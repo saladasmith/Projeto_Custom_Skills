@@ -1,0 +1,102 @@
+"DOTAAbilities"
+{
+    "imba_tower_death_pulse"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/imba_tower_death_pulse"
+        "AbilityCastRange"                                                     "%area_of_effect"
+        "AbilityCooldown"                                                      "6"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "IsBreakable"                                                          "1"
+
+        "ReduxFlags"                                                           "support"
+        "ReduxPerks"                                                           "support | undead"
+        "ReduxCost"                                                            "120"
+
+        "precache"
+        {
+            "particle"                                                     "particles/units/heroes/hero_necrolyte/necrolyte_pulse_enemy.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "area_of_effect"
+            {	
+                "value"	"900"
+                "affected_by_aoe_increase"	"1"
+            }
+            "healdamage" "100 200 300"
+            "projectile_speed" "400"
+        }
+
+        "OnProjectileHitUnit"
+        {
+            "DeleteOnHit"    "1"
+            
+            "RunScript"
+            {
+                "ScriptFile"    "abilities/tower_abilities.lua"
+                "Function"        "DeathPulseHit"
+            }
+        }
+
+        "Modifiers"
+        {
+            "modifier_imba_tower_death_pulse"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "ThinkInterval"                                        "0.5"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/tower_abilities.lua"
+                        "Function"                             "DeathPulse"
+                    }
+                }
+            }
+            "modifier_imba_tower_death_pulse_cast"
+            {
+                "IsHidden"  "1"
+                "OnCreated"
+                {
+                    "FireSound"
+                    {
+                        "EffectName"    "Hero_Necrolyte.DeathPulse"
+                        "Target"         "TARGET"
+                    }
+                    "ActOnTargets"
+                    {
+                        "Target"
+                        {
+                            "Center"    "TARGET"
+                            "Radius"    "%area_of_effect"
+                            "Teams"     "DOTA_UNIT_TARGET_TEAM_BOTH"
+                            "Types"     "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                        }
+                        "Action"
+                        {
+                            "TrackingProjectile"
+                            {
+                                "Target"            "TARGET"
+                                "EffectName"        "particles/units/heroes/hero_necrolyte/necrolyte_pulse_enemy.vpcf"
+                                "Dodgeable"         "0"
+                                "ProvidesVision"    "0"
+                                "MoveSpeed"         "%projectile_speed"
+                                "SourceAttachment"  "DOTA_PROJECTILE_ATTACHMENT_HITLOCATION"
+                            }
+                        }
+                    }
+                    "RemoveModifier"
+                    {
+                        "ModifierName"    "modifier_imba_tower_death_pulse_cast"
+                        "Target"         "TARGET"
+                    }
+                }
+            }
+        }
+    }
+}

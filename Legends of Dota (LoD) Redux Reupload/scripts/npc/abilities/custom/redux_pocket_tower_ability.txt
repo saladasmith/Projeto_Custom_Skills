@@ -1,0 +1,24 @@
+"DOTAAbilities"
+{
+    "redux_pocket_tower_ability"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/pocket_tower.lua"
+        "AbilityTextureName"                                                   "custom/item_pocket_tower"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityCastRange"                                                      "600"
+        "AbilityCastPoint"                                                      "0.0"
+        "AbilityCooldown"                                                       "300 150 60"
+
+        "precache"
+        {
+            "particle"      "particles/dev/library/base_dust_hit_detail.vpcf"
+        }
+
+        "ReduxFlags"                                                           "summon | wtfAutoBan"
+        "ReduxPerks"                                                           "neutral | summon_non_ult"
+        "ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+        "ReduxCost"                                                            "120"
+    }
+}

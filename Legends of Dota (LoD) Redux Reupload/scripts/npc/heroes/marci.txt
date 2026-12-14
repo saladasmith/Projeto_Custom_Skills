@@ -1,0 +1,161 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Dispose
+	//=================================================================================================================
+	"marci_grapple"
+	{
+		"ReduxFlags"	"support"
+		"ReduxPerks"	"support | enemymoving"
+	}
+
+	//=================================================================================================================
+	// Unleash
+	//=================================================================================================================
+	"marci_unleash"
+	{
+		"ReduxFlags"	"mobility | upgradeable"
+		"ReduxPerks"	"mobility | rage"
+		"ReduxCost"		"30"
+	}
+
+	//=================================================================================================================
+	// Rebound
+	//=================================================================================================================
+	"marci_companion_run"
+	{
+		"ReduxFlags"	"stun | support | mobility"
+		"ReduxPerks"	"support | mobility"
+	}
+
+	//=================================================================================================================
+	// Sidekick (old ability)
+	//=================================================================================================================
+	"marci_guardian"
+	{
+		"ReduxFlags"	"attack_modifier | semi_passive | support"
+		"ReduxPerks"	"attack_modifier | support"
+	}
+
+	//=================================================================================================================
+	// Bodyguard
+	//=================================================================================================================
+	"marci_bodyguard"
+	{
+		"ReduxFlags"	"attack_modifier | semi_passive | support"
+		"ReduxPerks"	"attack_modifier | support"
+		"ReduxCost"		"20"
+	}
+
+	//=================================================================================================================
+	// Special Delivery (current Innate)
+	//=================================================================================================================
+	"marci_special_delivery"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+
+		"MaxLevel"						"1"
+		"Innate"						"1"
+
+		"ReduxFlags"	"doNotRandom | support"
+		"ReduxPerks"	"support"
+	}
+
+	// talents
+	"special_bonus_unique_marci_grapple_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"marci_grapple"
+	}
+	"special_bonus_unique_marci_unleash_speed"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"marci_unleash"
+	}
+	"special_bonus_unique_marci_grapple_stun_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"marci_companion_run"
+	}
+	"special_bonus_unique_marci_guardian_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"
+		{
+			"1"		"marci_guardian"
+			"2"		"marci_bodyguard"
+		}
+	}
+	"special_bonus_unique_marci_guardian_lifesteal"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		//"BaseClass"						"special_bonus_base" // uncomment when they remove AbilityValues
+
+		"TalentRequiredAbility"
+		{
+			"1"		"marci_guardian"
+			"2"		"marci_bodyguard"
+		}
+	}
+	"special_bonus_unique_marci_guardian_strong_dispel"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"marci_bodyguard"
+	}
+	"special_bonus_unique_marci_unleash_extend_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"marci_unleash"
+	}
+	"special_bonus_unique_marci_dispose_slow"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"marci_grapple"
+	}
+	"special_bonus_unique_marci_rebound_radius"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"marci_companion_run"
+	}
+	"special_bonus_unique_marci_lunge_movespeed"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"marci_companion_run"
+	}
+	"special_bonus_unique_marci_lunge_range"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"marci_companion_run"
+	}
+}

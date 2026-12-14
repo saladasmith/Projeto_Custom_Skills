@@ -1,0 +1,38 @@
+"DOTAAbilities"
+{
+    "dark_ranger_black_arrow"
+    {
+        "BaseClass"                              "ability_lua"
+        "ScriptFile"                             "abilities/life_in_arena/blackarrow.lua"
+        "AbilityTextureName"                     "custom/dark_ranger_black_arrow"
+        "AbilityBehavior"                        "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK"
+        "AbilityUnitTargetTeam"                  "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"                  "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"                 "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "AbilityUnitDamageType"                  "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"                      "SPELL_IMMUNITY_ENEMIES_YES"
+
+        "ReduxFlags"                             "attack_modifier | illusion"
+        "ReduxPerks"                             "attack_modifier | illusion | ranger | autocast_basic"
+
+        "AbilityCastRange"                       "630"
+        "AbilityManaCost"                        "8"
+        "AbilityCooldown"                        "0.0"
+
+        "precache"
+        {
+            "particle"                           "particles/units/heroes/hero_vengeful/vengeful_magic_missle.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "damage"                             "15 25 35 45"
+            "duration"                           "3"
+            "lifetime"                           "9 12 15 18"
+            "trigger_essence_aura"               "1"
+
+            "outgoing_damage"                    "150"
+            "incoming_damage"                    "150"
+        }
+    }
+}

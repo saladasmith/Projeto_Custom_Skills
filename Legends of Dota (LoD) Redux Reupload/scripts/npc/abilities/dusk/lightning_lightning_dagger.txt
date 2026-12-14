@@ -1,0 +1,56 @@
+"DOTAAbilities" {
+	"lightning_lightning_dagger" // bouncing lua
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_lua"
+		"ScriptFile"			"abilities/dusk/lightning_lightning_dagger"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
+		"AnimationPlaybackRate"			"2.5"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityTextureName"			"custom/lightning_lightning_dagger"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.1"
+		"AbilityCastRange"				"800"
+		"AbilityCooldown"				"2.5"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"70 95 120 145" // this is pure dmg
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "1.2 1.4 1.6 1.8"
+            "slow" "100" // this slow doesnt decay
+            "bounces" "5 7 9 11"
+            "bounce_radius"
+            {
+                "value"			"500"
+                "affected_by_aoe_increase"	"1"
+            }
+        }
+
+		// Data driven
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"particle"							"particles/units/heroes/hero_lightning/lightning_dagger_arcana.vpcf"
+			"particle"							"particles/units/heroes/hero_lightning/lightning_dagger_mark_main.vpcf"
+			"particle" 							"particles/units/heroes/hero_stormspirit/stormspirit_overload_discharge.vpcf"
+			"particle"							"particles/units/heroes/hero_zuus/zuus_arc_lightning_impact.vpcf"
+		}
+
+		"ReduxPerks"	"blades | dagger | lightning"
+	}
+}

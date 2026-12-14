@@ -1,0 +1,244 @@
+// Abilities for brewmaster
+"DOTAAbilities"
+{
+	"brewmaster_thunder_clap"
+	{
+		"ReduxPerks"                                                           "lightning | earth"
+	}
+
+	"brewmaster_drunken_haze"
+	{
+		"ReduxPerks"                                                           "poison"
+	}
+
+	"brewmaster_cinder_brew"
+	{
+		"ReduxPerks"                                                           "fire | skillshot"
+	}
+
+	"brewmaster_drunken_brawler"
+	{
+		"ReduxFlags"                                                           "crit | attack_modifier | semi_passive | tank"
+		"ReduxPerks"                                                           "attack_modifier"
+		"ReduxCost"                                                            "20"
+	}
+
+	"brewmaster_primal_split"
+	{
+		"ReduxFlags"                                                           "summon"
+		"ReduxPerks"                                                           "earth | fire | lightning | transformation | nature"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // invulnerability and lag
+	}
+
+	"brewmaster_belligerent"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_brewmaster_perk"
+
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "rage"
+	}
+
+	"brewmaster_liquid_courage"
+	{
+		"ReduxFlags"                    "mobility | tank"
+		"ReduxPerks"                   	"rage | mobility"
+	}
+
+	"brewmaster_primal_companion" // requires Primal Split and Drunken Brawler to work
+	{
+		"ReduxFlags"                                                           "summon | doNotRandom"
+		"ReduxPerks"                                                           "summon_non_ult | earth | fire | lightning | nature"
+
+		"MaxLevel"						"4"
+		"AbilityCooldown"				"20 19 18 17"
+		"AbilityManaCost"				"50"
+		"AbilityValues"
+		{
+			"cooldown_on_death"				"70 55 40 25"
+			"cooldown_on_take_damage"		"3"
+		}
+	}
+
+	"brewmaster_earth_hurl_boulder"
+	{
+		"MaxLevel"                                                             "4"
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "earth"
+		"ReduxCost"                                                            "80"
+	}
+
+	"brewmaster_earth_spell_immunity"
+	{
+		"MaxLevel"                                                             "1"
+		"ReduxFlags"                                                           "tank | doNotRandom"
+		"ReduxPerks"                                                           "earth"
+		"ReduxCost"                                                            "120"
+	}
+
+	"brewmaster_earth_pulverize"
+	{
+		"MaxLevel"                                                             "4"
+		"ReduxFlags"                                                           "attack_modifier | doNotRandom"
+		"ReduxPerks"                                                           "attack_modifier | earth"
+		"ReduxCost"                                                            "30"
+	}
+
+	"brewmaster_storm_dispel_magic"
+	{
+		"ReduxFlags"                                                           "doNotRandom | support"
+		"ReduxPerks"                                                           "lightning | support"
+		"ReduxCost"                                                            "80"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"damage"
+			{
+				"value" "1000 1250 1500 1750"
+			}
+			"radius"
+			{
+				"value" "600 750 900 1050"
+			}
+		}
+	}
+
+	"brewmaster_storm_cyclone"
+	{
+		"MaxLevel"                                                             "4"
+		"ReduxFlags"                                                           "stun | doNotRandom"
+		"ReduxPerks"                                                           "nature"
+		"ReduxBans"                                                            "tinker_rearm | dazzle_bad_juju_redux | arc_warden_tempest_double | meepo_divided_we_stand" // trolling
+		"ReduxCost"                                                            "120"
+	}
+
+	"brewmaster_storm_wind_walk"
+	{
+		"MaxLevel"                                                             "4"
+		"ReduxFlags"                                                           "mobility | invis | doNotRandom"
+		"ReduxPerks"                                                           "mobility | invis"
+		"ReduxCost"                                                            "40"
+	}
+
+	"brewmaster_void_astral_pulse"
+	{
+		"MaxLevel"                                                             "4"
+		"ReduxFlags"                                                           "disarm_break"
+
+		"AbilityCooldown"			"12 11 10 9"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"							"500"
+				"affected_by_aoe_increase"		"1"
+			}
+			"duration"
+			{
+				"value" "2.5 2.75 3.0 3.25"
+			}
+			"slow"
+			{
+				"value" "20 30 40 50"
+			}
+		}
+	}
+
+	"brewmaster_fire_pull"
+	{
+		"MaxLevel"                                                             "4"
+
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "fire | support | enemymoving"
+	}
+
+	"brewmaster_fire_phase"
+	{
+		"ReduxPerks"                                                           "fire"
+		"ReduxCost"                                                            "40"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"status_resistance"				"30 35 40 45"
+		}
+	}
+
+	"brewmaster_fire_permanent_immolation"
+	{
+		"MaxLevel"                                                             "4"
+		"ReduxPerks"                                                           "fire | aura"
+		"ReduxCost"                                                            "80"
+		"ReduxBans"                                                            "batrider_sticky_napalm"
+	}
+
+	// talents
+	"special_bonus_unique_brewmaster"
+	{
+		"AbilityType"                                                          "ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"                                                            "special_bonus_base"
+
+		"TalentRequiredAbility"                                                "brewmaster_primal_split"
+	}
+
+	"special_bonus_unique_brewmaster_2"
+	{
+		"AbilityType"                                                          "ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"                                                            "special_bonus_base"
+
+		"TalentRequiredAbility"                                                "brewmaster_primal_split"
+	}
+
+	"special_bonus_unique_brewmaster_4"
+	{
+		"AbilityType"                                                          "ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"                                                            "special_bonus_base"
+
+		"TalentRequiredAbility"                                                "brewmaster_cinder_brew"
+	}
+
+	"special_bonus_unique_brewmaster_5"
+	{
+		"AbilityType"                                                          "ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"                                                            "special_bonus_base"
+
+		"TalentRequiredAbility"                                                "brewmaster_cinder_brew"
+	}
+
+	"special_bonus_unique_brewmaster_brewed_up_duration"
+	{
+		"AbilityType"                                                          "ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"                                                            "special_bonus_base"
+
+		"TalentRequiredAbility"                                                "brewmaster_drunken_brawler"
+	}
+
+	"special_bonus_unique_brewmaster_primal_split_cooldown"
+	{
+		"AbilityType"                                                          "ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"                                                            "special_bonus_base"
+
+		"TalentRequiredAbility"                                                "brewmaster_primal_split"
+	}
+
+	"special_bonus_unique_brewmaster_drunken_brawler_stance_bonus"
+	{
+		"AbilityType"                                                          "ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"                                                            "special_bonus_base"
+
+		"TalentRequiredAbility"                                                "brewmaster_drunken_brawler"
+	}
+}

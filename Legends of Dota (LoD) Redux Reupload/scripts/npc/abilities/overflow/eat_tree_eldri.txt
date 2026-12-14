@@ -1,0 +1,34 @@
+"DOTAAbilities" {
+    "eat_tree_eldri"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"                     "ability_lua"
+		"ScriptFile"                    "abilities/overflow/eat_tree_eldri/ability.lua"
+		"AbilityTextureName"            "custom/eat_tree_eldri"
+		"AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_CUSTOM"
+		"AbilityUnitTargetType"         "DOTA_UNIT_TARGET_TREE"
+		"AbilityCastPoint"              "0.3"
+		"AbilityCooldown"               "3"
+		"AbilityManaCost"               "0" // mana cost is dynamic in lua
+		"AbilityCastRange"              "250"
+
+		"ReduxPerks"                                                           "nature"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "75 80 85"
+            "bonus" "3 4 5"
+            "regen" "0.05 0.1 0.15"
+            "mana_cost_per_stack" "12"
+        }
+		"precache"
+		{
+			"particle"                  "particles/eldri_power.vpcf"
+		}
+	}
+}

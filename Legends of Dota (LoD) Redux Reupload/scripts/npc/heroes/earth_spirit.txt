@@ -1,0 +1,146 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Boulder Smash
+	//=================================================================================================================
+	"earth_spirit_boulder_smash"
+	{
+		"ReduxFlags"		"doNotRandom | support"
+		"ReduxPerks"		"earth | skillshot | enemymoving | support"
+	}
+
+	//=================================================================================================================
+	// Rolling Boulder
+	//=================================================================================================================
+	"earth_spirit_rolling_boulder"
+	{
+		"ReduxFlags"		"stun | mobility | wtfAutoBan"
+		"ReduxPerks"		"earth | skillshot | mobility"
+		"ReduxBans"			"dazzle_bad_juju_redux" // invulnerability
+	}
+
+	//=================================================================================================================
+	// Geomagnetic Grip
+	//=================================================================================================================
+	"earth_spirit_geomagnetic_grip"
+	{
+		"ReduxFlags"		"silence | support"
+		"ReduxPerks"		"earth | silence | skillshot | support"
+	}
+
+	//=================================================================================================================
+	// Stone Remnant (current Innate)
+	//=================================================================================================================
+	"earth_spirit_stone_caller"
+	{
+		"ReduxFlags"		"doNotRandom"
+		"ReduxPerks"		"earth"
+	}
+
+	//=================================================================================================================
+	// Enchant Remnant (current Scepter ability)
+	//=================================================================================================================
+	"earth_spirit_petrify"
+	{
+		"ReduxFlags"                    "stun | doNotRandom | support | upgradeable | wtfAutoBan"
+		"ReduxPerks"					"earth | support | transformation"
+		"ReduxBans"                     "tinker_rearm | dazzle_bad_juju_redux | arc_warden_tempest_double | meepo_divided_we_stand" // invulnerability and trolling
+		"ReduxCost"                     "20"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastRange"				"175"
+		"AbilityCooldown"				"45 35 25 15"
+
+		"AbilityValues"
+		{
+			"duration"		"2.4"
+			"damage"
+			{
+				"value"			"450"
+				"CalculateSpellDamageTooltip" "1"
+			}
+			"aoe"
+			{
+				"value"		"450 500 550 600"
+				"affected_by_aoe_increase"	"1"
+			}
+			"ally_cast_range"	"500 600 700 800"
+		}
+	}
+
+	//=================================================================================================================
+	// Magnetize
+	//=================================================================================================================
+	"earth_spirit_magnetize"
+	{
+		"ReduxFlags"		"doNotRandom"
+		"ReduxPerks"		"earth"
+	}
+
+	// talents
+	"special_bonus_unique_earth_spirit"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "earth_spirit_rolling_boulder"
+	}
+	"special_bonus_unique_earth_spirit_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "earth_spirit_magnetize"
+	}
+	"special_bonus_unique_earth_spirit_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "earth_spirit_rolling_boulder"
+	}
+	"special_bonus_unique_earth_spirit_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "earth_spirit_geomagnetic_grip"
+	}
+	"special_bonus_unique_earth_spirit_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "earth_spirit_boulder_smash"
+	}
+	"special_bonus_unique_earth_spirit_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "earth_spirit_boulder_smash"
+	}
+	"special_bonus_unique_earth_spirit_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "earth_spirit_magnetize"
+	}
+	"special_bonus_unique_earth_spirit_rolling_boulder_stun"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "earth_spirit_rolling_boulder"
+	}
+}

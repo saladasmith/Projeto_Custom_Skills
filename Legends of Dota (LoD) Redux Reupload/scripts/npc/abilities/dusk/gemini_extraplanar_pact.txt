@@ -1,0 +1,57 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// GEMINI: Extraplanar Pact
+	// 		Drags the target into another plane to make a pact with an extraplanar being.
+	// 		When they return, they gain multiple powerful bonuses, but lose a portion of their current Health and Mana.
+	//=====================================================================================================
+	"gemini_extraplanar_pact"
+		{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_lua"
+		"ScriptFile"			"abilities/dusk/gemini_extraplanar_pact"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityTextureName"			"custom/gemini_extraplanar_pact"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"800"
+		"AbilityCastPoint"				"0.3"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"15 14 13 12"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		//"AbilityDamage"				"0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"125"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "health_regen" "40 60 80 100"
+            "mana_regen" "15 30 45 60"
+            "duration" "6"
+            "out_of_game_duration" "2.25"
+        }
+
+		"precache"
+		{
+			"particle"  "particles/units/heroes/hero_gemini/gemini_extraplanar_pact_oog.vpcf"
+			"particle"  "particles/units/heroes/hero_gemini/gemini_extraplanar_pact_unit.vpcf"
+			"soundfile"	"soundevents/hero_gemini.vsndevts"
+		}
+
+		"ReduxPerks"	"support"
+		"ReduxFlags"	""
+	}
+}

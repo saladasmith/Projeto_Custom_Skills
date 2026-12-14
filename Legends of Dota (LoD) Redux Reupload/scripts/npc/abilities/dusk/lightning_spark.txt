@@ -1,0 +1,53 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// LIGHTNING: Spark
+	//=====================================================================================================
+	"lightning_spark"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/dusk/lightning_spark"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityTextureName"			"custom/lightning_blinding_speed"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"%radius"
+		"AbilityCastPoint"				"0"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "bonus_damage" "80 120 160"
+            "radius"				
+			{
+				"value"	"800"
+				"affected_by_aoe_increase"	"1"
+			}
+            "slow" "-30 -45 -60"
+            "slow_duration" "1.1 1.3 1.6"
+        }
+		
+		"precache"
+		{
+			"particle"  "particles/units/heroes/hero_stormspirit/stormspirit_overload_discharge.vpcf"
+			"particle"	"particles/units/heroes/hero_lightning/spark.vpcf"
+		}
+
+		"ReduxPerks"	"lightning"
+		"ReduxFlags"	""
+	}
+}

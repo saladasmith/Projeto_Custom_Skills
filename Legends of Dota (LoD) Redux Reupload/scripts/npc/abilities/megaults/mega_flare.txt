@@ -1,0 +1,54 @@
+"DOTAAbilities"{
+	"mega_flare"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "skywrath_mage_mystic_flare"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        "MaxLevel"                  "1"
+        "RequiredLevel"             "24"
+        "ReduxCost"                                                            "120"
+
+        "HasScepterUpgrade"         "1"
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"              "1200"
+        "AbilityCastPoint"              "0.1"
+
+        // Time
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "20"
+
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "800"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+			"radius"
+			{
+				"value"	"700"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"				"2.0"
+			"damage"
+			{
+				"value"			"8000"
+			}
+			"damage_interval"		"0.1"
+			"scepter_radius"
+			{
+				"special_bonus_scepter"		"500"
+				"affected_by_aoe_increase"	"1"
+			}
+        }
+    }
+}

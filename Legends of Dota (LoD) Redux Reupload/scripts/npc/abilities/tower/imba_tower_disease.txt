@@ -1,0 +1,28 @@
+"DOTAAbilities"
+{
+    "imba_tower_disease"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/disease_aura"
+        "AbilityCastRange"                                                     "%aura_radius"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "ScriptFile"                                                           "abilities/dota_imba/tower_abilities"
+        "IsBreakable"                                                          "1"
+
+        "ReduxPerks"                                                           "aura | undead"
+        "ReduxCost"                                                            "120"
+
+        "AbilityValues"
+        {
+            "stat_reduction" "-10 -20 -30"
+            "aura_radius"
+			{
+				"value"			"900"
+				"affected_by_aoe_increase"	"1"
+			}
+            "aura_stickyness" "0.5"
+            "additional_sr_per_protective" "-3"
+        }
+    }
+}

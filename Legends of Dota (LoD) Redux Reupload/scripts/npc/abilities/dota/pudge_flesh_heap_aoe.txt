@@ -1,0 +1,23 @@
+"DOTAAbilities" {
+    "pudge_flesh_heap_aoe"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityTextureName"                                                   "custom/flesh_heap_aoe"
+        "ScriptFile"                                                           "abilities/pudge_flesh_heap_aoe.lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "precache"
+        {
+            "particle"                                                         "particles/units/heroes/hero_pudge/pudge_fleshheap_count.vpcf"
+        }
+        "AbilityValues"
+        {
+            "flesh_heap_value_buff_amount"                                     "1 2 3 4"
+            "flesh_heap_range"                                                 "450"
+        }
+
+        "ReduxFlags"                                                           "dota_custom"
+		"ReduxPerks"                                                           "undead"
+        "ReduxCost"                                                            "80"
+    }
+}

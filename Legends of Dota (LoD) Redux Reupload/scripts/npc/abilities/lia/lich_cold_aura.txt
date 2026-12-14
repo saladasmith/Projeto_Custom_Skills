@@ -1,0 +1,74 @@
+"DOTAAbilities"
+{
+    "lich_cold_aura"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+        "SpellImmunityType"                                                    "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_PHYSICAL"
+        "AbilityTextureName"                                                   "custom/lich_cold_aura"
+        "AbilityCastRange"                                                     "%radius"
+        //"IsBreakable"                                                          "0" // needs recoding in lua
+
+        "ReduxFlags"                                                           "tank | physical"
+        "ReduxPerks"                                                           "ice | aura | physical"
+        "ReduxCost"                                                            "120"
+
+        "AbilityValues"
+        {
+            "slow" "-15 -20 -25"
+            "damage" "3.5 4.5 5.5" // max hp percent dmg
+            "armor_bonus" "3 6 9"
+            "radius"
+			{
+				"value"			"700"
+				"affected_by_aoe_increase"	"1"
+			}
+        }
+
+        "precache"
+        {
+            "particle"                                                 "particles/status_fx/status_effect_frost_lich.vpcf"
+        }
+
+        "Modifiers"
+        {
+            "lich_cold_aura_mod"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "Aura"                                                 "lich_cold_aura_effect_mod"
+                "Aura_Radius"                                          "%radius"
+                "Aura_Teams"                                           "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                "Aura_Types"                                           "DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_HERO"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS"       "%armor_bonus"
+                }
+            }
+            "lich_cold_aura_effect_mod"
+            {
+                "IsHidden"                                             "0"
+                "StatusEffectName"                                     "particles/status_fx/status_effect_frost_lich.vpcf"
+                "StatusEffectPriority"                                 "10"
+                "ThinkInterval"                                        "0.5"
+                "OnIntervalThink"
+                {
+                    "Damage"
+                    {
+                        "Damage"                               "%damage"
+                        "MaxHealthPercentBasedDamage"          "1"
+                        "Target"                               "TARGET"
+                        "Type"                                 "DAMAGE_TYPE_PHYSICAL"
+                    }
+                }
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE" "%slow"
+                    "MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT" "%slow"
+                }
+            }
+        }
+    }
+}

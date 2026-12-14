@@ -1,0 +1,48 @@
+"DOTAAbilities" {
+	"angel_arena_tome_gods"
+    {       
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_datadriven"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityCooldown"               "70 60 50"
+        "AbilityGoldCost"            "1100 1500 1900"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityTextureName"            "custom/tome_un_3"
+
+        "ReduxCost"                     "10"
+
+        // Stats
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.0"
+        
+        "AbilityValues"
+        {
+            "str" "2 3 4"
+            "agi" "2 3 4"
+            "int" "2 3 4"
+            "gold_cost_toolip" "1100 1500 1900"
+        }
+
+        "OnSpellStart"
+        {
+            "RunScript"
+            {
+                "Target"            "CASTER"
+                "ScriptFile"        "abilities/angel_arena_reborn/tome.lua"
+                "Function"          "UpgradeStats"
+            }      
+        }
+        "OnUpgrade"
+        {
+            "RunScript"
+            {
+                "ScriptFile" "abilities/angel_arena_reborn/tome.lua"
+                "Function"  "LevelTome"
+            }
+        }
+
+    }
+}

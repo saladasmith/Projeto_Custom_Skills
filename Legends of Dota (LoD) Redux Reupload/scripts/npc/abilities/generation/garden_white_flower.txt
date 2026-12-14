@@ -1,0 +1,22 @@
+"DOTAAbilities" {
+	"garden_white_flower" {
+		"BaseClass" "ability_datadriven"
+		"AbilityBehavior" "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+		"AbilityTextureName" "custom/cherub_flower_white"
+		"MaxLevel" "3"
+		"AOERadius" "%range"
+
+		"AbilityValues"
+        {
+            "range" "900"
+            "damage" "45 55 65"
+        }
+
+		"OnSpellStart" {
+			"RunScript" {
+				"ScriptFile" "abilities/cherub_flower_garden.lua"
+				"Function" "PlantWhite"
+			}
+		}
+	}
+}

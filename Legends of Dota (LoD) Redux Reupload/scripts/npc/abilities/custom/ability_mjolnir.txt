@@ -1,0 +1,69 @@
+"DOTAAbilities"
+{
+    "ability_mjolnir" // Hammer of Sparks
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/ability_mjolnir.lua"
+        "AbilityTextureName"                                                   "custom/ability_mjolnir"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        
+        "AbilityValues"
+        {
+            "chain_chance" "25 27 29 31"
+            "chain_damage" "70 110 150 190"
+            "chain_strikes" "4 5 6 7"
+            "chain_radius"			
+			{
+				"value"	"650 750 850 950"
+				"affected_by_aoe_increase"	"1"
+			}
+        }
+        "ReduxFlags"                                                           "dota_custom"
+        "ReduxCost"                                                            "20"
+    }
+
+    "ability_mjolnir_creep"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/ability_mjolnir.lua"
+        "AbilityTextureName"                                                   "custom/ability_mjolnir"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "MaxLevel"                      "7"
+
+        "AbilityValues"
+        {
+            "chain_chance" "10 13 15 18 21 23 25"
+            "chain_damage" "10 20 40 60 80 100 120"
+            "chain_strikes" "2 2 3 3 4 4 5"
+            "chain_radius"			
+			{
+				"value"	"650"
+				"affected_by_aoe_increase"	"1"
+			}
+        }
+        "ReduxFlags"                                                           "dota_custom"
+        "ReduxCost"                                                            "0"
+    }
+
+    "ability_mjolnir_op" // Hammer of Thunder
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/ability_mjolnir.lua"
+        "AbilityTextureName"                                                   "custom/ability_mjolnir_op"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        
+        "AbilityValues"
+        {
+            "chain_chance" "25 30 35 40"
+            "chain_damage" "180 200 220 240"
+            "chain_strikes" "12"
+            "chain_radius"			
+			{
+				"value"	"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+        }
+        "ReduxFlags"                                                           "dota_custom"
+        "ReduxCost"                                                            "120"
+    }
+}

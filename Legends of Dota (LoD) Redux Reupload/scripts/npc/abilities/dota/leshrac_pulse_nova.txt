@@ -1,0 +1,36 @@
+"DOTAAbilities" {
+  "leshrac_pulse_nova_redux"
+  {
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "BaseClass"           "ability_lua"
+    "ScriptFile"          "abilities\leshrac_pulse_nova.lua"
+    "AbilityTextureName"      "leshrac_pulse_nova"
+    "AbilityBehavior"       "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_TOGGLE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+    "AbilityUnitTargetTeam"     "DOTA_UNIT_TARGET_TEAM_ENEMY"
+    "AbilityUnitTargetType"     "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+    "AbilityType"         "ABILITY_TYPE_ULTIMATE"
+    "AbilityUnitDamageType"     "DAMAGE_TYPE_MAGICAL"
+    "SpellImmunityType"       "SPELL_IMMUNITY_ENEMIES_NO"
+    "SpellDispellableType"      "SPELL_DISPELLABLE_NO"
+
+    "ReduxFlags"                                                           "upgradeable"
+    "ReduxPerks"                                                           "light | lightning"
+    "ReduxCost"                                                            "20"
+
+    // Casting
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCastPoint"        "0"
+    "AbilityCooldown"       "1.0"
+
+    // Cost
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityManaCost"       "70 90 110"
+    "AbilityValues"
+    {
+        "mana_cost_per_second" "20 40 60"
+        "radius" "450"
+        "damage" "100 140 180"
+    }
+  }
+}

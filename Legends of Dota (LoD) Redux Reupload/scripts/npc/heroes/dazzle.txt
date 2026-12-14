@@ -1,0 +1,262 @@
+// Abilities for dazzle
+"DOTAAbilities"
+{
+	"dazzle_poison_touch"
+	{
+		"ReduxFlags"                                                           "physical"
+		"ReduxPerks"                                                           "hex | physical | poison"
+	}
+
+	"dazzle_shallow_grave"
+	{
+		"ReduxFlags"                                                           "support | wtfAutoBan"
+		"ReduxPerks"                                                           "support | undead"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // invulnerability
+		"ReduxCost"                                                            "20"
+	}
+
+	"dazzle_shadow_wave"
+	{
+		"ReduxFlags"                                                           "instant_attacks | physical | support | upgradeable"
+		"ReduxPerks"                                                           "physical | support"
+	}
+
+	"dazzle_nothl_projection"
+	{
+		"ReduxFlags"                                                           "summon"
+		"ReduxPerks"                                                           "transformation | undead"
+	}
+
+	"dazzle_nothl_projection_end"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+	}
+
+	"dazzle_through_the_realm"
+	{
+		"ReduxFlags"                                                           "doNotRandom | mobility"
+		"ReduxPerks"                                                           "mobility"
+	}
+
+	"dazzle_bad_juju"
+	{
+		"ReduxFlags"                                                           "cooldown"
+		"ReduxPerks"                                                           "self_damage"
+		"ReduxCost"                                                            "50"
+		"ReduxBanCategory"                                                     "SpammableSpells"
+	}
+
+	"dazzle_good_juju"
+	{
+		"ReduxFlags"                                                           "cooldown | upgradeable"
+
+		"AbilityValues"
+		{
+			"cooldown_reduction"		"2 3 4"
+			"item_cooldown_reduction"
+			{
+				"special_bonus_scepter"		"50 55 60"
+			}
+			"scepter_mana_cost"			"250"
+			"scepter_cooldown"			"120 100 80"
+		}
+	}
+
+	"dazzle_weave"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value" "700"
+			}
+			"vision"
+			{
+				"value" "800"
+			}
+			"armor_per_second"
+			{
+				"value" "1.0 1.5 2.0"
+			}
+			"duration"
+			{
+				"value" "24"
+			}
+		}
+	}
+
+	"dazzle_rain_of_vermin"
+	{
+		"ReduxFlags"                                                           "physical | silence"
+		"ReduxPerks"                                                           "hex | physical | silence"
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"30 26 22 18"
+
+		"AbilityValues"
+		{
+			"duration"
+			{
+				"value" "7"
+			}
+			"interval"
+			{
+				"value" "0.5"
+			}
+			"radius"
+			{
+				"value" "650"
+			}
+			"hex_chance"
+			{
+				"value" "12 13 14 15"
+			}
+			"hex_duration"
+			{
+				"value" "1 1.1 1.2 1.3"
+			}
+			"damage"
+			{
+				"value" "125"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Weave (current Innate)
+	//=================================================================================================================
+	"dazzle_innate_weave"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support"
+		"ReduxCost"                                                            "40" // works for any hero
+	}
+
+	//=================================================================================================================
+	// Nothl Boon (old Facet)
+	//=================================================================================================================
+	"dazzle_nothl_boon"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"            "custom/npc_dota_hero_dazzle_perk"
+
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"duration"
+			{
+				"value"	"12 16 20 24"
+			}
+		}
+	}
+
+	// talents
+	"special_bonus_unique_dazzle_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "dazzle_poison_touch"
+	}
+
+	"special_bonus_unique_dazzle_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "dazzle_shadow_wave"
+	}
+
+	"special_bonus_unique_dazzle_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "dazzle_poison_touch"
+	}
+
+	// "special_bonus_unique_dazzle_4"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                   "dazzle_innate_weave"
+	// }
+
+	// "special_bonus_unique_dazzle_poison_touch_attack_range_bonus"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                   "dazzle_poison_touch"
+	// }
+
+	"special_bonus_unique_dazzle_shallow_grave_cooldown"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "dazzle_shallow_grave"
+	}
+
+	// "special_bonus_unique_dazzle_nothl_projection_duration"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                   "dazzle_nothl_projection"
+	// }
+
+	"special_bonus_unique_dazzle_shallow_grave_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "dazzle_shallow_grave"
+	}
+
+	"special_bonus_unique_dazzle_nothl_projection_cooldown"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "dazzle_nothl_projection"
+	}
+
+	"special_bonus_unique_dazzle_poison_touch_undispellable"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "dazzle_poison_touch"
+	}
+
+	"special_bonus_unique_dazzle_shadow_wave_cast_range"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "dazzle_shadow_wave"
+	}
+}

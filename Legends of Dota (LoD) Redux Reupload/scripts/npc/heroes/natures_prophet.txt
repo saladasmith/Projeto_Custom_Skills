@@ -1,0 +1,220 @@
+"DOTAAbilities"
+{
+	"furion_sprout"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support | nature"
+	}
+
+	"furion_teleportation"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "channeled | mobility | teleport | nature"
+		"ReduxCost"                                                            "30"
+		"ReduxBans"                                                            "nyx_assassin_burrow | nyx_assassin_burrow_redux"
+	}
+
+	"furion_force_of_nature"
+	{
+		"ReduxFlags"                                                           "summon | wtfAutoBan"
+		"ReduxPerks"                                                           "summon_non_ult | nature"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+	}
+
+	"furion_wrath_of_nature"
+	{
+		"ReduxFlags"                                                           "upgradeable | wtfAutoBan"
+		"ReduxPerks"                                                           "nature | rage"
+		"ReduxCost"                                                            "10"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // sitting in fountain
+	}
+
+	"furion_spirit_of_the_forest" // current innate
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxPerks"                                                           "nature"
+		"ReduxCost"                                                            "30"
+	}
+
+	"furion_natures_profit" // old facet
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_furion_perk"
+
+		"ReduxPerks"                                                           "gold | nature"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"tick_interval"				"1"
+			"initial_spawn_time"				"2"
+			"radius"					"750"
+			"bags_per_tick"
+			{
+				"value"						"2 3 4 5"
+				"special_bonus_unique_furion_8"									"+1"
+			}
+			"tree_duration"					"3"
+			"min_throw_range"				"200"
+			"max_throw_range"				"250"
+			"hero_level_gold_multiplier"			"2.0"
+		}
+	}
+
+	// "furion_fecundity"
+	// {
+		// "ReduxPerks"                                                           "nature"
+	// }
+
+	"furion_curse_of_the_forest" // current shard
+	{
+		"ReduxPerks"                                                           "nature"
+
+		"MaxLevel"					"4"
+
+		"AbilityValues"
+		{
+			"duration"                  "5"
+			"damage_per_second"			"12 16 20 24"
+			"slow"						"10 12 14 16"
+			"treant_damage_per_second"	"6 8 10 12"
+			"treant_slow"				"5 6 7 8"
+		}
+	}
+
+	// "furion_summon_fey"
+	// {
+		// "ReduxFlags"                                                           "summon | wtfAutoBan"
+		// "ReduxPerks"                                                           "nature | summon_non_ult"
+	// }
+
+	// "furion_hedgerow"
+	// {
+		// "ReduxPerks"                                                           "nature"
+	// }
+
+	// "furion_arboreal_might"
+	// {
+		// "ReduxPerks"                                                           "nature"
+	// }
+
+	"furion_greater_sprout"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support | nature"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastRange"				"850 900 950 1000"
+		"AbilityCooldown"				"17 15 13 11"
+		"AbilityManaCost"				"130"
+
+		"AbilityValues"
+		{
+			"vision_range"
+			{
+				"value" "500 600 700 800"
+			}
+			"duration"
+			{
+				"value" "6 6.5 7 7.5"
+			}
+		}
+	}
+
+	// Talents
+	"special_bonus_unique_furion"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "furion_force_of_nature"
+	}
+
+	"special_bonus_unique_furion_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "furion_force_of_nature"
+	}
+
+	"special_bonus_unique_furion_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "furion_teleportation"
+	}
+
+	// "special_bonus_unique_furion_4"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                   "furion_sprout"
+	// }
+
+	"special_bonus_unique_furion_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "furion_wrath_of_nature"
+	}
+
+	"special_bonus_unique_furion_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "furion_force_of_nature"
+	}
+
+	"special_bonus_unique_furion_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "furion_wrath_of_nature"
+	}
+	// "special_bonus_unique_furion_8"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"
+		// {
+			// "1" "furion_sprout"
+			// "2" "furion_natures_profit"
+		// }
+	// }
+
+	// "special_bonus_unique_furion_teleportation_barrier"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                   "furion_teleportation"
+	// }
+
+	"special_bonus_unique_furion_force_of_nature_treants"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "furion_force_of_nature"
+	}
+}

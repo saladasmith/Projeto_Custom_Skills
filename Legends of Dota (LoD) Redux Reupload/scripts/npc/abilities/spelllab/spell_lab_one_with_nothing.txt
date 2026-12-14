@@ -1,0 +1,21 @@
+"DOTAAbilities"
+{
+    "spell_lab_one_with_nothing"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/own/ability.lua"
+        "AbilityTextureName"                                                   "custom/spell_lab_one_with_nothing"
+        "AbilityCooldown"                                                      "20.0 15.0 10.0 5.0"
+        "AbilityManaCost"                                                      "0"
+        "AbilityCastRange"                                                     "0"
+        "AbilityCastPoint"                                                     "0"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_CANCEL_CHANNEL | DOTA_ABILITY_BEHAVIOR_DONT_CANCEL_MOVEMENT"
+
+        "precache"
+        {
+            "particle"                                                     "particles/spell_lab/one_with_nothing.vpcf"
+        }
+
+        "ReduxFlags"                                                           "doNotRandom | mana"
+    }
+}

@@ -1,0 +1,107 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// GEMINI: Unstable Rift
+	//=====================================================================================================
+	"gemini_unstable_rift"
+		{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_BOTH"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityTextureName"			"custom/gemini_unstable_rift"
+
+		// Precache
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"particle"			"particles/units/heroes/hero_gemini/gemini_dark_rift.vpcf"
+			"particle"			"particles/units/heroes/hero_chen/chen_teleport.vpcf"
+		}
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"75 60 45 30"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "summon_time" "3"
+            "duration" "20 40 60 80"
+        }
+
+		"OnSpellStart"
+		{
+			"RunScript"
+			{
+				"ScriptFile" "abilities/dusk/gemini_abilities.lua"
+				"Function" "unstable_rift"
+				"duration" "%duration"
+				"summon_time" "%summon_time"
+			}
+		}
+		
+		"Modifiers"
+		{
+			"gemini_unstable_rift_mod"
+			{
+				"Duration" "%duration"
+				"ThinkInterval" "0.1"
+				"OnIntervalThink"
+				{
+					"RunScript"
+					{
+						"ScriptFile" "abilities/dusk/gemini_abilities.lua"
+						"Function" "gemini_unstable_rift_transport"
+						"summon_time" "%summon_time"
+					}
+				}
+				"OnDestroy"
+				{
+					"RunScript"
+					{
+						"ScriptFile" "abilities/dusk/gemini_abilities.lua"
+						"Function" "gemini_unstable_rift_end"
+					}
+				}
+			}
+			"gemini_unstable_rift_count_mod"
+			{
+				"Duration" "0.5"
+				"IsHidden" "1"
+				"OnDestroy"
+				{
+					"RemoveModifier"
+					{
+						"ModifierName" "gemini_unstable_rift_show_mod"
+						"Target" "TARGET"
+					}
+				}
+			}
+			"gemini_unstable_rift_show_mod"
+			{
+				"IsBuff" "1"
+				"EffectName" "particles/units/heroes/hero_chen/chen_teleport.vpcf"
+			}
+		}
+
+		"ReduxPerks"	"teleport | support"
+		"ReduxFlags"	"support"
+	}
+}

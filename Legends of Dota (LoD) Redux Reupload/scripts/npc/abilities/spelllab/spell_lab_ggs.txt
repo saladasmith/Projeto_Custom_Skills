@@ -1,0 +1,54 @@
+"DOTAAbilities"
+{
+    "spell_lab_ggs"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/ggs/ggs.lua"
+        "AbilityTextureName"                                                   "custom/spell_lab_ggs"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityCooldown"                                                      "50 45 40"
+        "AbilityManaCost"                                                      "25"
+        "AbilityCastRange"                                                     "2000"
+        "AbilityCastPoint"                                                     "0.21"
+        "AbilityCastAnimation"                                                 "ACT_DOTA_CHANNEL_ABILITY_1"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+    	"AbilityChannelTime"      "30.0"
+
+        "AbilityValues"
+        {
+            "radius"
+			{
+				"value"			"250"
+				"affected_by_aoe_increase"	"1"
+			}
+            "damage" "2.2 2.8 3.6"
+            "interval" "0.25"
+            "channel_time" "30.0"
+        }
+        "precache"
+        {
+            "soundfile"                                                    "soundevents/spell_lab_sounds.vsndevts"
+            "particle"                                                     "particles/spell_lab/sky_beam.vpcf"
+            "model"                                                        "models/props_consumables/portal/ti10_portal_fx.vmdl"
+        }
+
+        "ReduxPerks"                                                           "channeled | light | scientific"
+        "ReduxCost"                                                            "100"
+    }
+	"spell_lab_ggs_passive"
+	{
+		"BaseClass"				"ability_lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"ScriptFile"                                                           "abilities/spell_lab/ggs/ggs.lua"
+		"AbilityTextureName"                                                   "custom/spell_lab_ggs"
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"			"250"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+}

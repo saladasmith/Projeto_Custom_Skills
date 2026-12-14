@@ -1,0 +1,131 @@
+// Abilities for bristleback
+"DOTAAbilities"
+{
+	"bristleback_viscous_nasal_goo"
+	{
+		"ReduxPerks"                                                           "poison"
+	}
+
+	"bristleback_quill_spray"
+	{
+		"ReduxFlags"                                                           "physical"
+		"ReduxPerks"                                                           "physical"
+	}
+
+	"bristleback_bristleback"
+	{
+		"ReduxFlags"                                                           "semi_passive | tank | upgradeable"
+		"ReduxCost"                                                            "20"
+		"ReduxBans"                                                            "nyx_assassin_burrow | nyx_assassin_burrow_redux"
+	}
+
+	"bristleback_warpath"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility | rage | semi_passive"
+		"ReduxCost"                                                            "40" // high value low winrate
+		"ReduxBans"                                                            "storm_spirit_ball_lightning"
+		"ReduxBanCategory"                                                     "ToggleSpells"
+	}
+
+	"bristleback_hairball"
+	{
+		"ReduxFlags"                                                           "doNotRandom | physical"
+		"ReduxPerks"                                                           "physical"
+
+		"MaxLevel"                      "4"
+		"AbilityCooldown"               "15 14 13 12"
+		"AbilityManaCost"               "60 55 50 45"
+		"AbilityValues"
+		{
+			"projectile_speed"		"1200"
+			"radius"
+			{
+				"value"		"700"
+				"affected_by_aoe_increase"	"1"
+			}
+			"quill_stacks"		"1"
+			"goo_stacks"		"2 3 4 5"
+		}
+	}
+
+	//=================================================================================================================
+	// Prickly (Innate)
+	//=================================================================================================================
+	"bristleback_prickly"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+	}
+
+	//=================================================================================================================
+	// Brawlers Grit (Unknown)
+	//=================================================================================================================
+	"bristleback_brawlers_grit"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_bristleback_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"AbilityValues"
+		{
+			"duration"					"8.0 9.0 10.0 11.0"
+			"max_stacks"				"4 5 6 7"
+			"status_resist_pct"
+			{
+				"value"				"5.7"
+				"hero_levelup"		"+0.3"
+			}
+			"debuff_amp_pct"
+			{
+				"value"				"2.9"
+				"hero_levelup"		"+0.1"
+			}
+		}
+	}
+
+
+	"special_bonus_unique_bristleback"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"        	"bristleback_bristleback"
+	}
+
+	"special_bonus_unique_bristleback_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "bristleback_quill_spray"
+	}
+	"special_bonus_unique_bristleback_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "bristleback_warpath"
+	}
+
+	"special_bonus_unique_bristleback_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "bristleback_viscous_nasal_goo"
+	}
+	"special_bonus_unique_bristleback_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "bristleback_bristleback"
+	}
+}

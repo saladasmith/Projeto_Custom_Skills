@@ -1,0 +1,21 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_mana_burn"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/mana_burn.lua"
+        "AbilityTextureName"                                                   "custom/survival_mana_burn"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "3 6 9 12" // mana burn
+            "damage_pct" "50.0"
+        }
+
+        "ReduxFlags"                                                           "attack_modifier"
+        "ReduxPerks"                                                           "attack_modifier"
+        "ReduxBans"                                                            "antimage_mana_break"
+        "ReduxCost"                                                            "120"
+    }
+}

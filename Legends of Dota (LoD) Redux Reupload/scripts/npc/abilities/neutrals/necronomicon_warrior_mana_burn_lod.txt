@@ -1,0 +1,24 @@
+"DOTAAbilities"
+{
+    "necronomicon_warrior_mana_burn_lod"
+    {
+        "BaseClass"                                                            "necronomicon_warrior_mana_burn"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_PHYSICAL"
+        "MaxLevel"                                                             "4"
+        "AbilityValues"
+        {
+			"burn_amount"
+			{
+				"value" "30 40 50 60"
+			}
+			"burn_damage_conversion"
+			{
+				"value" "50"
+			}
+        }
+        "ReduxFlags"                                                           "attack_modifier"
+        "ReduxPerks"                                                           "neutral | attack_modifier"
+        "ReduxCost"                                                            "20"
+    }
+}

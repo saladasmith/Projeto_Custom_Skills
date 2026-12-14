@@ -1,0 +1,52 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// LIGHTNING: Overload
+	//=====================================================================================================
+	"lightning_overload"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/dusk/lightning_overload"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityTextureName"			"custom/lightning_overload"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"325"
+		"AbilityCastPoint"				"0"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"2.00"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"40 45 50 55"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "damage" "70 110 140 170"
+            "radius"				
+			{
+				"value"	"325"
+				"affected_by_aoe_increase"	"1"
+			}
+            "move_slow" "-100"
+            "attack_slow" "-50"
+            "duration" "1.25"
+        }
+		
+		"precache"
+		{
+			"particle" "particles/units/heroes/hero_stormspirit/stormspirit_overload_discharge.vpcf"
+		}
+
+		"ReduxPerks"	"lightning"
+		"ReduxFlags"	""
+	}
+}

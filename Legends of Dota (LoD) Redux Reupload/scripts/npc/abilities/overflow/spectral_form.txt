@@ -1,0 +1,53 @@
+"DOTAAbilities" {
+	"spectral_form"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_lua"
+		"ScriptFile"					"abilities/overflow/spectral/spectral.lua"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityTextureName"			"custom/spectral_form"
+		"HasScepterUpgrade"			"1"
+
+		"ReduxPerks"                                                           "transformation | undead"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0.1"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"45.0"
+		"AbilityDuration"				"15.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"120"
+
+		"precache"
+		{
+			"particle"	"particles/items_fx/ghost.vpcf"
+			"particle"	"particles/status_fx/status_effect_ghost.vpcf"
+			"particle"	"particles/units/heroes/hero_sven/sven_gods_strength_hero_effect.vpcf"
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "health_regen" "10 20 30"
+            "mana_regen" "15 30 45"
+            "evasion" "80"
+            "magic_weak" "-60"
+            "radius_scepter"
+			{
+				"value"			"700"
+				"affected_by_aoe_increase"	"1"
+			}
+            "duration" "15"
+            "building_reduction" "40"
+        }
+	}
+}

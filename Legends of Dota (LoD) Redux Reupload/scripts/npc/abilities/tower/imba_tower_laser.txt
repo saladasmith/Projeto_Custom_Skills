@@ -1,0 +1,78 @@
+"DOTAAbilities"
+{
+    "imba_tower_laser"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/imba_tower_laser"
+        "AbilityCastRange"                                                     "%blind_aoe"
+        "AbilityCooldown"                                                      "10 9 8"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "blind_chance" "100"
+            "blind_aoe" "800 1000 1200"
+            "blind_duration" "2.0 2.5 3.0"
+            "projectile_speed" "1000"
+            "min_creeps" "4"
+        }
+
+        "precache"
+        {
+            "particle"  "particles/units/heroes/hero_tinker/tinker_laser.vpcf"
+            "particle"  "particles/units/heroes/hero_tinker/laser_cutter_sparks_k.vpcf"
+            "particle"  "particles/ambient/tower_laser_blind.vpcf"
+        }
+
+        "OnProjectileHitUnit"
+        {
+            "DeleteOnHit"                                                  "1"
+            "RunScript"
+            {
+                "ScriptFile"                                           "abilities/tower_abilities.lua"
+                "Function"                                             "LaserHit"
+                "modifier_blind"                                       "modifier_imba_tower_laser_blind"
+                "particle_blind"                                       "particles/units/heroes/hero_tinker/laser_cutter_sparks_k.vpcf"
+                "sound_impact"                                         "Hero_Tinker.LaserImpact"
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_imba_tower_laser"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "ThinkInterval"                                        "0.5"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/tower_abilities.lua"
+                        "Function"                             "Laser"
+                        "projectile_laser"                     "particles/units/heroes/hero_tinker/tinker_laser.vpcf"
+                        "sound_impact"                         "Hero_Tinker.LaserImpact"
+                    }
+                }
+            }
+            "modifier_imba_tower_laser_blind"
+            {
+                "Passive"                                              "0"
+                "IsHidden"                                             "0"
+                "IsDebuff"                                             "1"
+                "IsPurgable"                                           "1"
+                "Duration"                                             "%blind_duration"
+                "EffectName"                                           "particles/ambient/tower_laser_blind.vpcf"
+                "EffectAttachType"                                     "follow_overhead"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MISS_PERCENTAGE"            "%blind_chance"
+                }
+            }
+        }
+
+        "ReduxPerks"                                                           "scientific"
+        "ReduxCost"                                                            "120"
+    }
+}

@@ -1,0 +1,17 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_agi_survival"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/agi_survival.lua"
+        "AbilityTextureName"                                                   "custom/agi_survival"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "2 4 6 8"
+        }
+
+        "ReduxCost"                                                            "120"
+    }
+}

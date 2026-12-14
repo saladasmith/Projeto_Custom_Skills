@@ -1,0 +1,145 @@
+// Abilities for batrider
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Batrider: Sticky Napalm
+	//=================================================================================================================
+	"batrider_sticky_napalm"
+	{
+		"ReduxPerks"                    "fire | scientific"
+		"ReduxCost"                     "40" // high value low winrate
+	}
+
+	//=================================================================================================================
+	// Batrider: Smoldering Resin (current Innate)
+	//=================================================================================================================
+	"batrider_smoldering_resin"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxFlags"                    "attack_modifier"
+		"ReduxPerks"                    "attack_modifier | fire"
+	}
+
+	//=================================================================================================================
+	// Batrider: Stoked (old Facet)
+	//=================================================================================================================
+	"batrider_stoked"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_batrider_perk"
+
+		"MaxLevel"                                                             "4"
+
+		"ReduxFlags"                                                           "doNotRandom | mobility"
+		"ReduxPerks"                                                           "enemymoving | mobility | scientific"
+
+		"AbilityValues"
+		{
+			"duration"					"7.0"
+			"movement_speed_pct"		"4 8 12 16"
+			"spell_amplification"		"4 8 12 16"
+		}
+	}
+
+	//=================================================================================================================
+	// Batrider: Flamebreak
+	//=================================================================================================================
+	"batrider_flamebreak"
+	{
+		"ReduxPerks"                    "fire | skillshot | enemymoving | explosive"
+	}
+
+	//=================================================================================================================
+	// Batrider: Firefly
+	//=================================================================================================================
+	"batrider_firefly"
+	{
+		"ReduxFlags"                "mobility"
+		"ReduxPerks"                "mobility | fire"
+	}
+
+	//=================================================================================================================
+	// Batrider: Flaming Lasso
+	//=================================================================================================================
+	"batrider_flaming_lasso"
+	{
+		"ReduxFlags"                                                           "upgradeable | stun"
+		"ReduxPerks"                                                           "fire | enemymoving"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // long bkb piercing stun
+		"ReduxCost"                                                            "0"
+	}
+
+	// Talents
+	"special_bonus_unique_batrider_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"batrider_flaming_lasso"
+	}
+
+	"special_bonus_unique_batrider_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"batrider_flamebreak"
+	}
+
+	"special_bonus_unique_batrider_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"batrider_firefly"
+	}
+
+	"special_bonus_unique_batrider_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"batrider_firefly"
+	}
+
+	"special_bonus_unique_batrider_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"batrider_flamebreak"
+	}
+
+	"special_bonus_unique_batrider_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"batrider_sticky_napalm"
+	}
+
+	"special_bonus_unique_batrider_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"batrider_sticky_napalm"
+	}
+
+	"special_bonus_unique_batrider_smoldering_resin_ticks"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"batrider_smoldering_resin"
+	}
+}

@@ -1,0 +1,157 @@
+// Abilities for lich
+"DOTAAbilities"
+{
+	"lich_frost_nova"
+	{
+		"ReduxPerks"                                                           "ice"
+	}
+
+	"lich_frost_shield"
+	{
+		"ReduxFlags"                                                           "support | tank"
+		"ReduxPerks"                                                           "ice | support"
+	}
+
+	"lich_sinister_gaze"
+	{
+		"ReduxFlags"                                                           "stun | upgradeable"
+		"ReduxPerks"                                                           "channeled | drain | enemymoving | undead"
+	}
+
+	"lich_chain_frost"
+	{
+		"ReduxPerks"                                                           "ice"
+		"ReduxCost"                                                            "30"
+	}
+
+	"lich_ice_spire"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "ice"
+
+		"MaxLevel"						"4"
+		"AbilityCooldown"				"25 22 19 16"
+		"AbilityValues"
+		{
+			"bonus_movespeed"			"-25 -35 -45 -55"
+			"aura_radius"
+			{
+				"value"						"550 600 650 700"
+				"affected_by_aoe_increase"	"1"
+			}
+			"max_hero_attacks"			"4"
+			"max_creep_attacks"			"8"
+			"duration"					"15.0"
+			"slow_duration"				"0.5"
+		}
+	}
+
+	//=================================================================================================================
+	// Sacrifice (current Innate)
+	//=================================================================================================================
+	"lich_death_charge"
+	{
+		"ReduxFlags"                                                           "doNotRandom | mana"
+		"ReduxPerks"                                                           "drain | ice | undead"
+		//"ReduxCost"                                                            "10"
+	}
+
+	"lich_frost_armor"
+	{
+		"ReduxFlags"                                                           "support | tank"
+		"ReduxPerks"                                                           "support | ice"
+
+		"AbilityValues"
+		{
+			"armor_bonus"			"4 7 10 13"
+			"slow_duration"			"2.0 2.5 3.0 3.5"
+			"slow_movement_speed"	"-16 -24 -32 -40"
+			"slow_attack_speed"		"-16 -24 -32 -40"
+		}
+	}
+
+	// "lich_dark_sorcery"
+	// {
+		// "ReduxFlags"                                                           "mana"
+		// "ReduxPerks"                                                           "drain | self_damage | undead"
+	// }
+
+	// "lich_frost_aura"
+	// {
+		// "ReduxFlags"                                                           "support"
+		// "ReduxPerks"                                                           "support | ice | aura"
+	// }
+
+	"special_bonus_unique_lich_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lich_frost_shield"
+	}
+	"special_bonus_unique_lich_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lich_sinister_gaze"
+	}
+	"special_bonus_unique_lich_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lich_frost_nova"
+	}
+	"special_bonus_unique_lich_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lich_frost_shield"
+	}
+	"special_bonus_unique_lich_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lich_chain_frost"
+	}
+	"special_bonus_unique_lich_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lich_frost_nova"
+	}
+	"special_bonus_unique_lich_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lich_chain_frost"
+	}
+	"special_bonus_unique_lich_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lich_frost_shield"
+	}
+	"special_bonus_unique_lich_jump_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lich_chain_frost"
+	}
+}

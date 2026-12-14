@@ -1,0 +1,274 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Kunkka: Tidal Wave( shard ability )
+	//=================================================================================================================
+	"kunkka_tidal_wave"
+	{
+		"MaxLevel"                      "4"
+
+		"AbilityCooldown"               "12 11 10 9"
+		"AbilityManaCost"				"75"
+
+		"AbilityValues"
+		{
+			"speed"		"700"
+			"radius"
+			{
+				"value"		"750 800 850 900"
+				"affected_by_aoe_increase"	"1"
+			}
+			"damage"		"180 220 260 300"
+			"duration"		"1.0 1.25 1.5 1.75"
+			"wave_distance_tooltip"		"1800"
+			"knockback_distance"		"600"
+		}
+
+		"ReduxPerks"	"skillshot | enemymoving | water"
+	}
+
+	//=================================================================================================================
+	// Kunkka: Torrent
+	//=================================================================================================================
+	"kunkka_torrent"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "water | skillshot"
+		"ReduxBans"                                                            "batrider_sticky_napalm"
+	}
+
+	//=================================================================================================================
+	// Kunkka: Torrent Storm ( scepter ability )
+	//=================================================================================================================
+	"kunkka_torrent_storm"
+	{
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"75 70 65 60"
+
+		"AbilityValues"
+		{
+			"torrent_interval"
+			{
+				"value"				"0.25 0.22 0.19 0.16"
+				"RequiresScepter"	"1"
+			}
+			"torrent_duration"
+			{
+				"value"				"4.0 4.5 5.0 5.5"
+				"RequiresScepter"	"1"
+			}
+			"torrent_min_distance"
+			{
+				"value"				"115"
+				"RequiresScepter"	"1"
+			}
+			"torrent_max_distance"
+			{
+				"value"				"1100"
+				"RequiresScepter"	"1"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+
+		"ReduxFlags"                                                           "stun | upgradeable"
+		"ReduxPerks"                                                           "water"
+		"ReduxBans"                                                            "batrider_sticky_napalm"
+	}
+
+	//=================================================================================================================
+	// Kunkka: Tidebringer
+	//=================================================================================================================
+	"kunkka_tidebringer"
+	{
+		"ReduxFlags"                                                           "aoe_attack | attack_modifier | physical"
+		"ReduxPerks"                                                           "attack_modifier | autocast_basic | blades | physical | water"
+		"ReduxCost"                                                            "40"
+	}
+
+	//=================================================================================================================
+	// Kunkka: X Marks the Spot
+	//=================================================================================================================
+	"kunkka_x_marks_the_spot"
+	{
+		"ReduxFlags"                                                           "mobility | stun | support"
+		"ReduxPerks"                                                           "mobility | enemymoving | support"
+	}
+
+	//=================================================================================================================
+	// Kunkka: Return
+	//=================================================================================================================
+	"kunkka_return"
+	{
+		"ReduxFlags"                                                           "mobility | stun | support | doNotRandom"
+		"ReduxPerks"                                                           "mobility | enemymoving | support"
+	}
+
+	//=================================================================================================================
+	// Kunkka: Ghostship
+	//=================================================================================================================
+	"kunkka_ghostship"
+	{
+		"ReduxFlags"                                                           "stun | upgradeable"
+		"ReduxPerks"                                                           "skillshot | water | undead"
+		"ReduxCost"                                                            "10"
+	}
+
+	//=================================================================================================================
+	// Kunkka: Admiral's Rum (Innate but shown in UI)
+	//=================================================================================================================
+	"kunkka_admirals_rum"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"ReduxFlags"                                                           "tank | wtfAutoBan"
+		"ReduxPerks"                                                           "water"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"damage_threshold"			"65"
+			"ghostship_absorb"
+			{
+				"value"					"18 22 26 30"
+				"special_bonus_unique_kunkka_rum" "+8"
+			}
+			"buff_duration"
+			{
+				"value"					"5"
+				"special_bonus_unique_kunkka_rum_duration" "+1"
+			}
+			"movespeed_bonus"
+			{
+				"value"					"7.75"
+				"hero_levelup"			"+0.25"
+			}
+			"AbilityCooldown"
+			{
+				"value"							"50.5"
+				"hero_levelup"					"-0.5"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_kunkka_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "kunkka_tidebringer"
+	}
+
+	//=================================================================================================================
+	// Ability: Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_kunkka_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "kunkka_admirals_rum"
+	}
+
+	//=================================================================================================================
+	// Ability: Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_kunkka_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "kunkka_tidebringer"
+	}
+
+	//=================================================================================================================
+	// Ability: Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_kunkka_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "kunkka_torrent"
+	}
+
+	//=================================================================================================================
+	// Ability: Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_kunkka_tidebringer_slow"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "kunkka_tidebringer"
+	}
+
+	//=================================================================================================================
+	// Ability: Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_kunkka_torrent_cooldown"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "kunkka_torrent"
+	}
+
+	//=================================================================================================================
+	// Ability: Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_kunkka_rum"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"kunkka_admirals_rum"
+	}
+
+	"special_bonus_unique_kunkka_rum_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"kunkka_admirals_rum"
+	}
+
+	"special_bonus_unique_kunkka_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "kunkka_tidebringer"
+	}
+
+	"special_bonus_unique_kunkka_tidebringer_charges"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "kunkka_tidebringer"
+	}
+
+	"special_bonus_unique_kunkka_tidebringer_armor_pierce"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "kunkka_tidebringer"
+	}
+}

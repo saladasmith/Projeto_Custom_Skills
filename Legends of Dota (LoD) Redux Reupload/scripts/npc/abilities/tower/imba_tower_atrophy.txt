@@ -1,0 +1,29 @@
+"DOTAAbilities"
+{
+    "imba_tower_atrophy"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/tower_atrophy"
+        "AbilityCastRange"                                                     "%aura_radius"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "ScriptFile"                                                           "abilities/dota_imba/tower_abilities"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "damage_reduction" "-25 -35 -45"
+            "aura_radius"
+			{
+				"value"			"900"
+				"affected_by_aoe_increase"	"1"
+			}
+            "additional_dr_per_protective" "-2"
+        }
+
+        "ReduxFlags"                                                           "tank"
+        "ReduxPerks"                                                           "aura"
+        "ReduxCost"                                                            "120"
+        "ReduxBans"                                                            "abyssal_underlord_atrophy_aura"
+    }
+}

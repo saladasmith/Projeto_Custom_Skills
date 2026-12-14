@@ -1,0 +1,46 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// PARAGON: Tranquility Seal
+	//=====================================================================================================
+	"paragon_tranquility_seal"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_lua"
+		"ScriptFile"			"abilities/dusk/paragon_tranquility_seal"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_BOTH"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_YES"
+		"AbilityTextureName"			"custom/paragon_tranquility_seal"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"300 600 900 1200"
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"50.0 40.0 30.0 20.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"75"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "4"
+            "range" "300 600 900 1200"
+        }
+
+		"precache"
+		{
+			"particle"			"particles/units/heroes/hero_paragon/tranquil_seal_rune.vpcf"
+		}
+
+		"ReduxFlags"	"support"
+		"ReduxPerks"	"support"
+	}
+}

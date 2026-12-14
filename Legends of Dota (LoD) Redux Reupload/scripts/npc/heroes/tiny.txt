@@ -1,0 +1,167 @@
+// Abilities for tiny
+"DOTAAbilities"
+{
+	"tiny_avalanche"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "earth | skillshot"
+		"ReduxCost"                                                            "30"
+	}
+
+	"tiny_toss"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "earth | enemymoving"
+	}
+
+	"tiny_tree_grab"
+	{
+		"ReduxFlags"                                                           "physical"
+		"ReduxPerks"                                                           "physical | nature"
+	}
+
+	"tiny_grow"
+	{
+		"ReduxFlags"                                                           "tank"
+		"ReduxPerks"                                                           "earth | nature"
+	}
+
+	"tiny_tree_channel"
+	{
+		//"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+
+		"MaxLevel"						"4"
+
+		"ReduxFlags"					"aoe_attack | instant_attacks"
+		"ReduxPerks"					"nature | channeled"
+
+		"AbilityChannelTime"			"2.5 2.75 3.0 3.25"
+		"AbilityCooldown"				"17 16 15 14"
+		"AbilityManaCost"				"200"
+		"AbilityValues"
+		{
+			"speed"		"1000.0"
+			"range"		"1200"
+			"splash_radius"
+			{
+				"value"		"400"
+				"affected_by_aoe_increase"	"1"
+			}
+			"tree_grab_radius"
+			{
+				"value"		"700"
+				"affected_by_aoe_increase"	"1"
+			}
+			"interval"		"0.5 0.45 0.4 0.35"
+		}
+	}
+
+	//=================================================================================================================
+	// Craggy Exterior (old Innate)
+	//=================================================================================================================
+	"tiny_craggy_exterior"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		//"AbilityTextureName"                                                   "custom/npc_dota_hero_tiny_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "tank"
+		"ReduxPerks"                                                           "earth"
+
+		"AbilityValues"
+		{
+			"debuff_duration"						"5"
+			"damage"								"0"
+			"max_stacks"							"10"
+			"damage_reduction_per_stack"					"2 3 4 5"
+		}
+	}
+
+	//=================================================================================================================
+	// Rocksteady (turns AS bonuses to damage)
+	//=================================================================================================================
+	"tiny_rocksteady"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_tiny_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "earth"
+
+		"AbilityValues"
+		{
+			"max_attack_speed"			"100 120 140 160"
+			"attack_speed_to_damage"	"60 75 90 105"
+		}
+	}
+
+	//=================================================================================================================
+	// Insurmountable (current Innate)
+	//=================================================================================================================
+	"tiny_insurmountable"
+	{
+		"ReduxPerks"                                                           "earth"
+	}
+
+	"special_bonus_unique_tiny"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "tiny_avalanche"
+	}
+	"special_bonus_unique_tiny_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "tiny_toss"
+	}
+	"special_bonus_unique_tiny_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "tiny_avalanche"
+	}
+	"special_bonus_unique_tiny_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "tiny_avalanche"
+	}
+	"special_bonus_unique_tiny_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "tiny_toss"
+	}
+	"special_bonus_unique_tiny_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "tiny_grow"
+	}
+	"special_bonus_unique_tiny_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "tiny_tree_grab"
+	}
+}

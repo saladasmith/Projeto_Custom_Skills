@@ -1,0 +1,497 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Invoker: Mastermind (old Innate)
+	//=================================================================================================================
+	"invoker_mastermind"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"            "custom/npc_dota_hero_invoker_perk"
+
+		"Innate"                        "0"
+
+		"ReduxFlags"                    "doNotRandom"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"xp_on_deny_percent"		"50 100 150 200"
+		}
+	}
+
+	//=================================================================================================================
+	// Invoker: Cold Snap (AD)
+	//=================================================================================================================
+	"invoker_cold_snap_ad"
+	{
+		"ReduxFlags"                    "stun"
+		"ReduxPerks"                    "ice"
+
+		"AbilityTextureName"            "invoker_cold_snap_ad_png"
+		"AbilityCastRange"				"1000"
+
+		"AbilityManaCost"				"90"
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"					"20"
+				"special_bonus_unique_invoker_9"	"-6"
+			}
+			"duration"
+			{
+				"value"				"3.5 4.3 5.1 6.0"
+			}
+			"freeze_duration"		"0.4"
+			"freeze_cooldown"		"0.8 0.73 0.66 0.59" // buffed
+			"freeze_damage"			"16 32 48 64" // buffed
+			"damage_trigger"		"10.0"
+		}
+	}
+
+	//=================================================================================================================
+	// Invoker: Ghost Walk (AD)
+	//=================================================================================================================
+	"invoker_ghost_walk_ad"
+	{
+		"ReduxFlags"                    "invis | mobility"
+		"ReduxPerks"                    "invis | mobility | ice"
+
+		"AbilityTextureName"            "invoker_ghost_walk_ad_png"
+		"MaxLevel"						"4"
+		"AbilityManaCost"				"200 160 120 80"
+
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"					"32" // same as non-AD Ghost Walk
+			}
+			"duration"				"60" // same as non-AD Ghost Walk
+			"area_of_effect"
+			{
+				"value"			"450" // same as non-AD Ghost Walk
+				"affected_by_aoe_increase"	"1"
+			}
+			"enemy_slow"	"-20 -30 -40 -50"
+			"self_slow"		"-15 -5 5 15"
+			"aura_fade_time"		"2.0"
+		}
+	}
+
+	//=================================================================================================================
+	// Invoker: Tornado (AD)
+	//=================================================================================================================
+	"invoker_tornado_ad"
+	{
+		"ReduxFlags"                    "stun"
+		"ReduxPerks"                    "nature | skillshot"
+
+		"AbilityTextureName"            "invoker_tornado_ad_png"
+		"AbilityCastRange"				"2000"
+
+		"AbilityManaCost"				"140"
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"					"27 25 23 21"	// buffed
+				"special_bonus_unique_invoker_3" "-5"
+			}
+			"travel_distance"		"1500 2000 2500 3000" // rescaled
+			"travel_speed"			"1000"
+			"area_of_effect"
+			{
+				"value"		"200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"vision_distance"
+			{
+				"value"			"200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"end_vision_duration"	"1.75"
+			"lift_duration"
+			{
+				"value"				"1.2 1.7 2.2 2.7" // buffed
+			}
+			"base_damage"			"50" // same as non-AD Tornado
+			"quas_damage"			"0 0 0 0"
+			"wex_damage"			"90 180 270 360" // buffed
+		}
+	}
+
+	//=================================================================================================================
+	// Invoker: EMP (AD)
+	//=================================================================================================================
+	"invoker_emp_ad"
+	{
+		"ReduxFlags"					"mana"
+		"ReduxPerks"					"drain" // skillshot
+
+		"AbilityTextureName"            "invoker_emp_ad_png"
+		"AbilityCastRange"				"950"
+
+		"AbilityCooldown"				"27 25 23 21" // buffed
+		"AbilityManaCost"				"125"
+
+		"AbilityValues"
+		{
+			"delay"
+			{
+				"value"					"2.9"
+			}
+			"area_of_effect"
+			{
+				"value"			"675"
+				"affected_by_aoe_increase"	"1"
+			}
+			"mana_burned"
+			{
+				"value"			"100 250 400 550"
+			}
+			"damage_per_mana_pct"
+			{
+				"value"			"60"
+				"special_bonus_shard"	"+50%"
+			}
+
+			"shard_drag_speed"
+			{
+				"value"					"125" // same as non-AD EMP
+			}
+			"self_mana_restore_pct"			"25"
+		}
+	}
+
+	//=================================================================================================================
+	// Invoker: Alacrity (AD)
+	//=================================================================================================================
+	"invoker_alacrity_ad"
+	{
+		"ReduxFlags"					"support"
+		"ReduxPerks"                    "support"
+
+		"AbilityTextureName"            "invoker_alacrity_ad_png"
+		"AbilityCastRange"				"650"
+
+		"AbilityCooldown"				"15" // same as non-AD Alacrity
+		"AbilityManaCost"				"75" // same as non-AD Alacrity
+		"AbilityValues"
+		{
+			"bonus_attack_speed"
+			{
+				"value"					"25 45 65 85" // buffed
+				"special_bonus_unique_invoker_5"	"+25"
+			}
+			"bonus_damage"
+			{
+				"value"					"25 45 65 85" // buffed
+				"special_bonus_unique_invoker_5"	"+25"
+			}
+			"duration"					"9"
+		}
+	}
+
+	//=================================================================================================================
+	// Invoker: Sun Strike (AD)
+	//=================================================================================================================
+	"invoker_sun_strike_ad"
+	{
+		"ReduxFlags"					"upgradeable | wtfAutoBan"
+		"ReduxPerks"                    "fire | light | skillshot"
+		"ReduxBans"                     "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // sitting in fountain
+
+		"AbilityTextureName"            "invoker_sun_strike_ad_png"
+		"MaxLevel"						"4"
+		"AbilityCastRange"				"0"
+
+		"AbilityManaCost"				"175"
+		"AbilityCooldown"				"25 23 21 19"
+
+		"AbilityValues"
+		{
+			"delay"						"1.7"
+
+			"area_of_effect"
+			{
+				"value"		"175"
+				"affected_by_aoe_increase"	"1"
+			}
+
+			"damage"					"200 300 400 500" // buffed
+			"vision_distance"			"400"
+			"vision_duration"			"4.0"
+			"cataclysm_count"
+			{
+				"special_bonus_scepter"	"+2"
+			}
+			"cataclysm_cooldown"
+			{
+				"value"					"90"
+			}
+			"cataclysm_min_range"
+			{
+				"value"					"90"
+			}
+			"cataclysm_max_range"
+			{
+				"value"					"180"
+			}
+			"cataclysm_damage_pct"
+			{
+				"value"					"75"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Invoker: Forge Spirit (AD)
+	//=================================================================================================================
+	"invoker_forge_spirit_ad"
+	{
+		"ReduxFlags"					"summon"
+		"ReduxPerks"                    "fire | ice | summon_non_ult"
+		"ReduxBans"                     "arc_warden_tempest_double | meepo_divided_we_stand" // lag and sitting in fountain
+		"ReduxCost"                     "30" // falls off lategame otherwise at least 40
+
+		"AbilityTextureName"            "invoker_forge_spirit_ad_png"
+		"AbilityCooldown"				"27 25 23 21"
+
+		"AbilityValues"
+		{
+			"spirit_damage"		"30 50 70 90"
+			"spirit_mana"		"150 250 350 450"
+			"spirit_armor"		"1 3 5 7"
+			"spirit_attack_range"	"360 470 580 690"
+			"spirit_hp"			"400 500 600 700" // nerfed
+			"spirit_duration"	"30 35 40 45" // nerfed
+			"armor_per_attack"	"0.9 1.1 1.3 1.5"
+
+			"extra_spirit_count_quas"
+			{
+				"value" 				"0"
+			}
+			"extra_spirit_count_exort"
+			{
+				"value" 				"0"
+			}
+			"spirit_count_ad"
+			{
+				"value"					"1 2 2 3"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Invoker: Chaos Meteor (AD)
+	//=================================================================================================================
+	"invoker_chaos_meteor_ad"
+	{
+		"ReduxPerks"                    "fire | skillshot"
+
+		"AbilityTextureName"            "invoker_chaos_meteor_ad_png"
+		"AbilityCastRange"				"700"
+		"AbilityManaCost"				"200"
+
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"					"50 45 40 35" // buffed
+			}
+			"land_time"					"1.3"
+			"area_of_effect"
+			{
+				"value"		"275"
+				"affected_by_aoe_increase"	"1"
+			}
+			"travel_distance"
+			{
+				"value"					"615 880 1145 1410"
+			}
+			"travel_speed"				"300"
+			"damage_interval"
+			{
+				"value"					"0.5"
+				"CalculateSpellDamageTooltip"	"0"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_NONE"
+			}
+			"vision_distance"
+			{
+				"value"			"500"
+				"affected_by_aoe_increase"	"1"
+			}
+			"end_vision_duration"		"3.0"
+			"main_damage"
+			{
+				"value"					"80 120 160 200" // buffed
+			}
+			"burn_duration"				"3.0"
+			"burn_dps"
+			{
+				"value"					"15 25 35 45" // buffed
+				"CalculateSpellDamageTooltip"	"1"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_MAGICAL"
+			}
+			"meteor_count"
+			{
+				"value"					"1"
+				"special_bonus_unique_invoker_additional_chaos_meteors"	"+2"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Invoker: Ice Wall
+	//=================================================================================================================
+	"invoker_ice_wall_ad"
+	{
+		"ReduxPerks"                    "ice"
+
+		"AbilityTextureName"            "invoker_ice_wall_ad_png"
+		"AbilityCooldown"				"23 21 19 17" // buffed
+		"AbilityManaCost"				"125"
+
+		"AbilityValues"
+		{
+			"duration"				"4.0 6.0 8.0 10.0" // rescaled
+
+			"slow"					"-20 -80 -140 -200"
+			"slow_duration"			"2.0"
+			"damage_per_second"
+			{
+				"value"				"30 45 60 75"
+				"special_bonus_unique_invoker_ice_wall_dps" "+50"
+			}
+			"tick_interval"			"0.5"
+			"wall_place_distance"	"200"
+
+			"wall_total_length"
+			{
+				"value"						"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"wall_width"
+			{
+				"value"					"105"
+				"affected_by_aoe_increase"	"1"
+			}
+			"vector_cast_range"
+			{
+				"value"				"0"
+			}
+
+			"glacier_formation_delay"			"1.3"
+			"glacier_formation_speed"			"600"
+		}
+	}
+
+	//=================================================================================================================
+	// Invoker: Deafening Blast (AD)
+	//=================================================================================================================
+	"invoker_deafening_blast_ad"
+	{
+		"ReduxFlags"                    "disarm_break"
+		"ReduxPerks"                    "enemymoving | skillshot"
+
+		"AbilityTextureName"            "invoker_deafening_blast_ad_png"
+		"AbilityCastRange"				"1000"
+
+		"AbilityCooldown"				"36 34 32 30" // buffed
+		"AbilityManaCost"				"250"
+
+		"AbilityValues"
+		{
+			"travel_distance"
+			{
+				"value"			"1000"
+				"affected_by_aoe_increase"	"1"
+			}
+			"travel_speed"			"1100"
+			"radius_start"
+			{
+				"value"		"175"
+				"affected_by_aoe_increase"	"1"
+			}
+			"radius_end"
+			{
+				"value"		"225"
+				"affected_by_aoe_increase"	"1"
+			}
+			"end_vision_duration"	"1.75"
+			"damage"				"70 150 230 310" // buffed, similar to non-AD Deafening Blast
+			"knockback_duration"	"1.1 1.3 1.5 1.7" // buffed, similar to non-AD Deafening Blast
+			"disarm_duration"		"1.5 2.5 3.5 4.5" // nerfed, similar to non-AD Deafening Blast
+			"radial_count"
+			{
+				"value"					"1"
+				"special_bonus_unique_invoker_2"	"+11"
+			}
+		}
+	}
+
+	"special_bonus_unique_invoker_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "invoker_deafening_blast_ad"
+	}
+
+	"special_bonus_unique_invoker_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "invoker_tornado_ad"
+	}
+
+	"special_bonus_unique_invoker_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "invoker_alacrity_ad"
+	}
+
+	"special_bonus_unique_invoker_9"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "invoker_cold_snap_ad"
+	}
+
+	"special_bonus_unique_invoker_ice_wall_dps"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "invoker_ice_wall_ad"
+	}
+
+	"special_bonus_unique_invoker_additional_chaos_meteors"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "invoker_chaos_meteor_ad"
+	}
+	"special_bonus_unique_invoker_forged_spirit_armor_reduction"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "invoker_forge_spirit_ad"
+	}
+}
+

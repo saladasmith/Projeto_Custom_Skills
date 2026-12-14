@@ -1,0 +1,36 @@
+"DOTAAbilities"
+{
+    "zhanhun_op"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityTextureName"                                                   "custom/zhanhun_op"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		
+        "ReduxFlags"                                                           "cooldown"
+        "ReduxCost"                                                            "120"
+        "ReduxBans"                                                            "zhanhun"
+
+        "Modifiers"
+        {
+            "modifier_zhanhun"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "OnAbilityExecuted"
+                {
+                    "RunScript"
+                    {
+                        "Target"                               "CASTER"
+                        "ScriptFile"                           "scripts/vscripts/abilities/oneshotonekill/speed_ninja.lua"
+                        "Function"                             "zhanhun"
+                        "reduce"                               "%reduce_per"
+                    }
+                }
+            }
+        }
+        "AbilityValues"
+        {
+            "reduce_per" "2 3 4 5"
+        }
+    }
+}

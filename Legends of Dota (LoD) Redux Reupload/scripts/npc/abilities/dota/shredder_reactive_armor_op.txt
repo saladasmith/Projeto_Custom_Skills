@@ -1,0 +1,80 @@
+"DOTAAbilities"
+{
+    "shredder_reactive_armor_op"
+    {
+        "BaseClass"                     "shredder_reactive_armor"
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"                                                   "custom/shredder_reactive_armor_op"
+		"IsBreakable"					"1"
+
+        "AbilityValues"
+		{
+			"bonus_armor"						"0.4 0.5 0.6 0.7"
+			"bonus_hp_regen"
+			{
+				"value"																	"0.4 0.5 0.6 0.7"
+				"special_bonus_unique_timbersaw_reactive_armor_regen_per_stack"			"+0.25"
+			}
+			"stack_limit" // we simulate unlimited stacks
+			{
+				"value"			"9999"
+				"special_bonus_unique_timbersaw_2"			"+6"
+			}
+			"stack_duration" // this needs to be improved
+			{
+				"value"				"18 20 22 24"
+			}
+			"stacks_per_hero_attack"
+			{
+				"value"				"4"
+				"special_bonus_unique_timbersaw_2"		"+1"
+			}
+			"AbilityManaCost"
+			{
+				"special_bonus_scepter"			"+200"
+			}
+			"AbilityCooldown"
+			{
+				"special_bonus_scepter"  		"45"
+			}
+			"initial_shield"
+			{
+				"special_bonus_scepter"  		"150"
+			}
+			"shield_per_sec"
+			{
+				"special_bonus_scepter"  		"100"
+			}
+			"shield_per_sec_per_enemy"
+			{
+				"special_bonus_scepter"  		"75"
+			}
+			"max_shield"
+			{
+				"special_bonus_scepter"			"800"
+			}
+			"duration"
+			{
+				"special_bonus_scepter"	"8"
+			}
+			"radius"
+			{
+				"special_bonus_scepter"	"450"
+				"affected_by_aoe_increase"	"1"
+			}
+			"explosion_radius"
+			{
+				"special_bonus_scepter"	"450"
+				"affected_by_aoe_increase"	"1"
+			}
+			"base_explosion"
+			{
+				"special_bonus_scepter"	"200"
+			}
+		}
+        "ReduxCost"                                                            "120"
+        "ReduxBans"                                                            "shredder_reactive_armor"
+        "ReduxFlags"                                                           "tank"
+    }
+}

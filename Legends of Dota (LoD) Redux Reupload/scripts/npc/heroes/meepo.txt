@@ -1,0 +1,185 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Meepo: Earthbind
+	//=================================================================================================================
+	"meepo_earthbind"
+	{
+		"ReduxPerks"	"earth | skillshot"
+	}
+
+	//=================================================================================================================
+	// Meepo: Poof
+	//=================================================================================================================
+	"meepo_poof"
+	{
+		"ReduxFlags"  	"mobility"
+		"ReduxPerks" 	"earth | mobility | teleport"
+	}
+
+	//=================================================================================================================
+	// Meepo: Ransack
+	//=================================================================================================================
+	"meepo_ransack"
+	{
+		"ReduxFlags"                    "attack_modifier"
+		"ReduxPerks"                    "attack_modifier | earth"
+	}
+
+	//=================================================================================================================
+	// Meepo: Divided We Stand
+	//=================================================================================================================
+	"meepo_divided_we_stand"
+	{
+		"ReduxFlags"		"doNotRandom | semi_passive"
+		"ReduxCost"			"500"
+		"ReduxBans"			"arc_warden_tempest_double | spell_lab_symbiotic"
+	}
+
+	//=================================================================================================================
+	// Meepo: MegaMeepo (old Scepter)
+	//=================================================================================================================
+	"meepo_megameepo"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+
+		"MaxLevel"						"4"
+
+		"ReduxFlags"                    "doNotRandom | tank"
+
+		"AbilityCooldown"				"90 85 80 75"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"			"600"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"						"20"
+			"model_scale"					"0"
+			"damage_distribution_duration"	"6"
+			"end_knockback_duration"		"0.3"
+			"end_knockback_distance"		"400"
+			"end_knockback_height"			"0"
+			"stats_pct"						"40 45 50 55"
+			"poof_damage_factor"			"50 60 70 80"
+		}
+	}
+	//=================================================================================================================
+	// Meepo: MegaMeepo Fling (old scepter sub-ability)
+	//=================================================================================================================
+	"meepo_megameepo_fling"
+	{
+		"MaxLevel"						"4"
+
+		"ReduxFlags"                                                           "doNotRandom"
+
+		"AbilityCastRange"				"900"
+
+		"AbilityValues"
+		{
+			"fling_damage"					"75 150 225 300" // rescaled
+			"fling_radius"
+			{
+				"value"				"300"
+				"affected_by_aoe_increase"	"1"
+			}
+			"fling_movespeed"				"900"
+			"fling_slow_duration"			"3"
+			"movement_slow"					"-60"
+		}
+	}
+
+	//=================================================================================================================
+	// Meepo: Dig (current scepter)
+	//=================================================================================================================
+	"meepo_petrify"
+	{
+		"ReduxFlags"                    "wtfAutoBan"
+		"ReduxPerks"					"earth"
+		"ReduxBans"                     "tinker_rearm | dazzle_bad_juju_redux" // invulnerability
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"40 35 30 25"
+		"AbilityManaCost"				"125 100 75 50"
+
+		"AbilityValues"
+		{
+			"duration"					"4"
+			"hp_restore"				"25 35 45 55"
+		}
+	}
+
+	//=================================================================================================================
+	// Meepo: Pack Rat (old Facet)
+	//=================================================================================================================
+	"meepo_pack_rat"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_meepo_perk"
+
+		"ReduxFlags"                                                           "doNotRandom"
+	}
+
+	//=================================================================================================================
+	// Meepo: Fling (sub-ability of Divided We Stand)
+	//=================================================================================================================
+	"meepo_fling_release"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+	}
+
+	//=================================================================================================================
+	// Meepo: Geomancy (current Innate)
+	//=================================================================================================================
+	"meepo_geomancy"
+	{
+		"ReduxPerks"                                                           "doNotRandom | earth | nature | water"
+	}
+
+	// Talents
+	"special_bonus_unique_meepo_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "meepo_poof"
+	}
+	"special_bonus_unique_meepo_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "meepo_earthbind"
+	}
+	"special_bonus_unique_meepo_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "meepo_earthbind"
+	}
+	"special_bonus_unique_meepo_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "meepo_ransack"
+	}
+	"special_bonus_unique_meepo_poof_cast_point"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "meepo_poof"
+	}
+}

@@ -1,0 +1,181 @@
+"DOTAAbilities" {
+	"lightning_lightning_dagger2" // non-bouncing mark datadriven
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityTextureName"			"custom/lightning_lightning_dagger"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.0 0.0 0.0 0.0"
+		"AbilityCastRange"				"900 1000 1100 1200"
+		"AbilityCooldown"				"4.5"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"30"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"60 110 160 210"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration"                  "3" // mark duration and base slow duration
+            "base_slow"                 "-50"
+            "mark_slow"                 "-250"
+            "mark_slow_duration"        "2"
+        }
+
+		// Data driven
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"particle"							"particles/econ/items/phantom_assassin/phantom_assassin_arcana_elder_smith/phantom_assassin_stifling_dagger_arcana.vpcf"
+			"particle"							"particles/units/heroes/hero_lightning/lightning_dagger_mark_main.vpcf"
+			"particle" 							"particles/units/heroes/hero_stormspirit/stormspirit_overload_discharge.vpcf"
+		}
+
+		"OnSpellStart"
+		{
+			"TrackingProjectile"
+			{
+				"Target"		   "TARGET"
+				"EffectName"	   "particles/econ/items/phantom_assassin/phantom_assassin_arcana_elder_smith/phantom_assassin_stifling_dagger_arcana.vpcf"
+				"Dodgeable"		"1"
+				"ProvidesVision"   "1"
+				"VisionRadius"	 "300"
+				"MoveSpeed"		"1800"
+				"SourceAttachment"  "DOTA_PROJECTILE_ATTACHMENT_ATTACK_1"
+			}
+
+			"FireSound"
+			{
+				"EffectName"		"Hero_PhantomAssassin.Dagger.Cast"
+				"Target"			"CASTER"
+			}
+
+			"RunScript"
+			{
+				"ScriptFile"	"abilities/dusk/lightning_abilities.lua"
+				"Function"		"blinding_speed_increase_stack"
+			}
+		}
+
+		"OnProjectileHitUnit"
+		{
+			"DeleteOnHit"						"1"
+
+			"Damage"
+			{
+				"Target"
+				{
+					"Center"  	"TARGET"
+					"Teams" 	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+					"Types" 	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+				}
+				"Type"			"DAMAGE_TYPE_PURE"
+				"Damage"		"%AbilityDamage"
+			}
+
+			"ApplyModifier"
+			{
+				"ModifierName"	"modifier_lightning_dagger_slow_datadriven"
+				"Target"
+				{
+					"Center"  	"TARGET"
+					"Teams" 	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+					"Types" 	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+				}
+			}
+
+			"ApplyModifier"
+			{
+				"ModifierName"	"modifier_lightning_dagger_mark"
+				"Target"
+				{
+					"Center"  	"TARGET"
+					"Teams" 	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+					"Types" 	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+				}
+			}
+
+			"FireSound"
+			{
+				"EffectName"		"Hero_PhantomAssassin.Dagger.Target"
+				"Target"			"TARGET"
+			}
+		}
+
+		"Modifiers"
+		{
+			"modifier_lightning_dagger_slow_datadriven"
+			{
+				"IsDebuff"	"1"
+				"Duration"	"%duration"
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE"		"%base_slow"
+				}
+			}
+
+			"modifier_lightning_dagger_mark_slow"
+			{
+				"IsDebuff"	"1"
+				"Duration"	"%mark_slow_duration"
+
+				"OnCreated"
+				{
+					"FireEffect"
+					{
+						"Target"				"TARGET"
+						"EffectName"			"particles/units/heroes/hero_stormspirit/stormspirit_overload_discharge.vpcf"
+						"EffectAttachType"		"start_at_origin"
+					}
+					"FireSound"
+					{
+						"Target"				"TARGET"
+						"EffectName"			"Hero_StormSpirit.Overload"
+					}
+				}
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE"		"%mark_slow"
+				}
+			}
+
+			"modifier_lightning_dagger_mark"
+			{
+				"Passive"			"0"
+				"IsHidden"			"0"
+				"IsDebuff"			"1"
+				"Duration"			"%duration"
+
+				"EffectName"		"particles/units/heroes/hero_lightning/lightning_dagger_mark_main.vpcf"
+				"EffectAttachType"	"follow_overhead"
+
+				"OnAttacked"
+				// "%attack_damage" is set to the damage value after mitigation
+				{
+					"RunScript"
+					{
+						"ScriptFile"	"abilities/dusk/lightning_abilities.lua"
+						"Function"		"lightningDaggerMarkOnAttack"
+					}
+				}
+			}
+		}
+
+		"ReduxPerks"	"blades | lightning | dagger"
+	}
+}

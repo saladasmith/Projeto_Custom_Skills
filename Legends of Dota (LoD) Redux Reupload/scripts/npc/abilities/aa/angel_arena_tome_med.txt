@@ -1,0 +1,38 @@
+"DOTAAbilities" {
+	"angel_arena_tome_med"
+    {       
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "ability_datadriven"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityCooldown"               "70 60 50 40"
+        "AbilityGoldCost"            "500 400 300 200"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityTextureName"            "custom/tome_med"
+
+        "ReduxCost"                     "10"
+
+        // Stats
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.0"
+        
+        "AbilityValues"
+        {
+            "health" "40"
+            "mana" "20"
+            "gold_cost_toolip" "500 400 300 200"
+        }
+
+        "OnSpellStart"
+        {
+            "RunScript"
+            {
+                "Target"            "CASTER"
+                "ScriptFile"        "abilities/angel_arena_reborn/tome.lua"
+                "Function"          "MedicalTractat"
+            }       
+        }
+
+    }
+}

@@ -1,0 +1,89 @@
+"DOTAAbilities"
+{
+    "necrolyte_sadist_lod"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/necrolyte_sadist_lod"
+        "SpellDispellableType"                                                 "SPELL_DISPELLABLE_NO"
+
+        "AbilityValues"
+        {
+            "mana_regen" "4 8 12 16"
+            "health_regen" "4 6 8 10"
+            "hero_multiplier" "10"
+            "regen_duration" "8"
+        }
+        "Modifiers"
+        {
+            "modifier_imba_sadist"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "IsBuff"                                               "1"
+                "IsPurgable"                                           "0"
+                "OnCreated"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "lib/util_imba.lua"
+                        "Function"                             "IllusionPassiveRemover"
+                        "modifier"                             "modifier_imba_sadist"
+                    }
+                }
+                "OnKill"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/dota imba/hero_necrolyte.lua"
+                        "Function"                             "SadistKill"
+                        "regen_modifier"                       "modifier_imba_sadist_regen"
+                    }
+                }
+            }
+            "modifier_imba_sadist_stack"
+            {
+                "Passive"                                              "0"
+                "IsHidden"                                             "0"
+                "IsBuff"                                               "1"
+                "IsPurgable"                                           "0"
+                "Duration"                                             "%regen_duration"
+            }
+            "modifier_imba_sadist_regen"
+            {
+                "Passive"                                              "0"
+                "IsHidden"                                             "1"
+                "IsBuff"                                               "1"
+                "IsPurgable"                                           "0"
+                "Duration"                                             "%regen_duration"
+                "Attributes"                                           "MODIFIER_ATTRIBUTE_MULTIPLE"
+                "OnCreated"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/dota imba/hero_necrolyte.lua"
+                        "Function"                             "ApplySadist"
+                        "stack_modifier"                       "modifier_imba_sadist_stack"
+                    }
+                }
+                "OnDestroy"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/dota imba/hero_necrolyte.lua"
+                        "Function"                             "RemoveSadist"
+                        "stack_modifier"                       "modifier_imba_sadist_stack"
+                    }
+                }
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MANA_REGEN_CONSTANT"        "%mana_regen"
+                    "MODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT"      "%health_regen"
+                }
+            }
+        }
+
+        "ReduxFlags"                                                           "dota_custom | doNotRandom"
+        "ReduxPerks"                                                           "undead"
+    }
+}

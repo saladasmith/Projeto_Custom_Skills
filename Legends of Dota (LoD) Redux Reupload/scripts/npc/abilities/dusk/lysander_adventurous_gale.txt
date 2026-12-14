@@ -1,0 +1,56 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// LYSANDER: Adventurous Gale
+	//=====================================================================================================
+	"lysander_adventurous_gale"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_lua"
+		"ScriptFile"			"abilities/dusk/lysander_adventurous_gale"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+		"AbilityCastAnimation"			"ACT_DOTA_TELEPORT_END"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AnimationPlaybackRate"			"0.6"
+		"AbilityTextureName"			"custom/lysander_adventurous_gale"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1200"
+		"AbilityCastPoint"				"0.4"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"60 48 36 24"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"75"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "distance" "1200"
+            "slow" "-50 -75 -100 -140"
+            "radius"
+            {
+                "value"			"155"
+                "affected_by_aoe_increase"	"1"
+            }
+            "damage" "60 120 180 240"
+            "duration" "6"
+            "lingering_movespeed" "16"
+        }
+
+		"precache"
+		{
+			"particle"					"particles/units/heroes/hero_lysander/mystical_wave.vpcf"
+		}
+
+		"ReduxFlags"	"support"
+		"ReduxPerks"	"water | support"
+	}
+}

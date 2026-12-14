@@ -1,0 +1,71 @@
+"DOTAAbilities"{
+	"mega_call_down"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                            "gyrocopter_call_down"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+
+        "MaxLevel"                  "1"
+        "RequiredLevel"             "24"
+        "ReduxCost"                                                            "120"
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.3"
+
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "250"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+			"AbilityCastRange" // this needs to be global
+			{
+				"value"		"0"
+			}
+			"AbilityCooldown"
+			{
+				"value"	"60"
+				"special_bonus_unique_gyrocopter_5"				"-40"
+			}
+			"slow_duration"				"4"
+			"slow"						"50"
+			"damage" // this needs to be improved
+			{
+				"value"					"900"
+			}
+			"radius" // this needs to be improved
+			{
+				"value"			"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"tracking_strike_radius"
+			{
+				"value"						"0"
+				"affected_by_aoe_increase"	"1"
+			}
+			"missile_delay_tooltip"		"2"
+			"strike_delay"
+			{
+				"value"						"1.0"
+			}
+			"total_strikes"							"3"
+			"strike_separation"			"500"
+			"tracking_strike_delay"
+			{
+				"value"				"0"
+			}
+			"tracking_missile_damage"
+			{
+				"value"				"0"
+			}
+        }
+    }
+}

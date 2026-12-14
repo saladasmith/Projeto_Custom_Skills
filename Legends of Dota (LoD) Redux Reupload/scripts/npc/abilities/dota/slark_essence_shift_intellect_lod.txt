@@ -1,0 +1,100 @@
+"DOTAAbilities"
+{
+    "slark_essence_shift_intellect_lod"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "SpellImmunityType"                                                    "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"                                                 "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"                                                   "custom/slark_essence_shift_intellect_lod"
+
+        "ReduxFlags"                                                           "attack_modifier | dota_custom"
+        "ReduxPerks"                                                           "attack_modifier | drain"
+        //"ReduxBans"                                                            "silencer_glaives_of_wisdom"
+        "ReduxCost"                                                            "20"
+
+        "AbilityValues"
+        {
+            "ranged_chance" "80"
+            "int_gain" "3"
+            "stat_loss" "-1"
+            "duration" "15 35 55 75"
+        }
+        "Modifiers"
+        {
+            "modifier_slark_essence_shift_intellect_datadriven"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "IsPurgable"                                           "0"
+                "OnAttackLanded"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/slark_essence_shift_intellect_lod.lua"
+                        "Function"                             "modifier_slark_essence_shift_intellect_datadriven_on_attack_landed"
+                        "StatLoss"                             "%stat_loss"
+                    }
+                }
+            }
+            "modifier_slark_essence_shift_intellect_datadriven_buff_counter"
+            {
+                "Duration"                                             "%duration"
+                "Passive"                                              "0"
+                "IsHidden"                                             "0"
+                "IsPurgable"                                           "0"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS"      "%int_gain"
+                }
+            }
+            "modifier_slark_essence_shift_intellect_datadriven_debuff_counter"
+            {
+                "Duration"                                             "%duration"
+                "Passive"                                              "0"
+                "IsHidden"                                             "0"
+                "IsBuff"                                               "0"
+                "IsDebuff"                                             "1"
+                "IsPurgable"                                           "0"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_STATS_STRENGTH_BONUS"       "%stat_loss"
+                    "MODIFIER_PROPERTY_STATS_AGILITY_BONUS"        "%stat_loss"
+                    "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS"      "%stat_loss"
+                }
+            }
+            "modifier_slark_essence_shift_intellect_datadriven_buff"
+            {
+                "Duration"                                             "%duration"
+                "Passive"                                              "0"
+                "IsHidden"                                             "1"
+                "Attributes"                                           "MODIFIER_ATTRIBUTE_MULTIPLE"
+                "IsPurgable"                                           "0"
+                "OnDestroy"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/slark_essence_shift_intellect_lod.lua"
+                        "Function"                             "modifier_slark_essence_shift_intellect_datadriven_buff_on_destroy"
+                    }
+                }
+            }
+            "modifier_slark_essence_shift_intellect_datadriven_debuff"
+            {
+                "Duration"                                             "%duration"
+                "Passive"                                              "0"
+                "IsHidden"                                             "1"
+                "Attributes"                                           "MODIFIER_ATTRIBUTE_MULTIPLE"
+                "IsPurgable"                                           "0"
+                "OnDestroy"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/slark_essence_shift_intellect_lod.lua"
+                        "Function"                             "modifier_slark_essence_shift_intellect_datadriven_debuff_on_destroy"
+                    }
+                }
+            }
+        }
+    }
+}

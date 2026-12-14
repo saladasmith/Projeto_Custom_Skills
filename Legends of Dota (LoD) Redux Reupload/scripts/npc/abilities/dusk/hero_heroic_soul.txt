@@ -1,0 +1,47 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// HERO: Heroic Soul
+	//=====================================================================================================
+	"hero_heroic_soul"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_lua"
+		"ScriptFile"			"abilities/dusk/hero_heroic_soul"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE"
+		"AbilityTextureName"			"custom/hero_heroic_soul"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"20 18 16 14"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"80"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "bonus_damage" "15 30 45 60"
+            "bonus_movespeed" "40"
+            "duration" "3 4 5 6"
+            "damage_reduction" "60"
+            "damage_reduction_duration" "0.5 1.0 1.5 2.0"
+        }
+
+		"precache"
+		{
+			"particle"			"particles/units/heroes/hero_sven/sven_spell_gods_strength.vpcf"
+			"particle"			"particles/status_fx/status_effect_gods_strength.vpcf"
+		}
+
+		"ReduxPerks"	"mobility"
+		"ReduxFlags"	""
+	}
+}

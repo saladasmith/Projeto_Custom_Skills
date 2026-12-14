@@ -1,0 +1,34 @@
+"DOTAAbilities"
+{
+    "basic_willpower_bonus"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/basic_willpower_bonus.lua"
+        "AbilityTextureName"                                                   "custom/basic_willpower_bonus"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "IsBreakable"                                                          "1"
+        
+        "AbilityValues"
+        {
+            "willpower_bonus"                                                  "10 15 20 25"
+        }
+        "ReduxFlags"                                                           "dota_custom | stun"
+        "ReduxCost"                                                            "40"
+    }
+
+    "basic_willpower_bonus_op"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/basic_willpower_bonus.lua"
+        "AbilityTextureName"                                                   "custom/basic_willpower_bonus_op"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "IsBreakable"                                                          "1"
+        
+        "AbilityValues"
+        {
+            "willpower_bonus"                                                  "25 35 45 55"
+        }
+        "ReduxFlags"                                                           "dota_custom | stun"
+        "ReduxCost"                                                            "120"
+    }
+}

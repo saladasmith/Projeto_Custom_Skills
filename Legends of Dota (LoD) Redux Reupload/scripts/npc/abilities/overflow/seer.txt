@@ -1,0 +1,32 @@
+"DOTAAbilities" {
+	"seer"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_lua"
+		"ScriptFile"					"abilities/overflow/seer/seer.lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"HasScepterUpgrade" "1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.1"
+		"AbilityTextureName"			"custom/seer"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityChannelTime"      "20.0"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"60.0 40.0 20.0"
+		"AbilityDuration"				"10.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"80"
+
+		"precache"
+		{
+			"particle"	"particles/units/heroes/hero_dark_seer/dark_seer_loadout.vpcf"
+		}
+	}
+}

@@ -1,0 +1,189 @@
+// Abilities for chaos knight
+"DOTAAbilities"
+{
+	"chaos_knight_chaos_bolt"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxCost"                                                            "20"
+	}
+
+	"chaos_knight_reality_rift"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "enemymoving | mobility"
+	}
+
+	"chaos_knight_chaos_strike"
+	{
+		"ReduxFlags"                                                           "attack_modifier | crit"
+		"ReduxPerks"                                                           "attack_modifier"
+		"ReduxCost"                                                            "10"
+	}
+
+	"chaos_knight_phantasm"
+	{
+		"ReduxFlags"                                                           "illusion | upgradeable | wtfAutoBan"
+		"ReduxPerks"                                                           "illusion"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+		"ReduxCost"                                                            "10"
+	}
+
+	//=================================================================================================================
+	// Chaos Knight: Ahead, Armageddon (current Innate) - bugged, disappears sometimes after use (maybe only bugged for CK?), requires Phantasm
+	//=================================================================================================================
+	"chaos_knight_armageddon"
+	{
+		"ReduxFlags"                                                           "doNotRandom | mobility | semi_passive"
+		"ReduxPerks"                                                           "mobility"
+	}
+
+	//=================================================================================================================
+	// Chaos Knight: Heel, Armageddon (sub-ability of Ahead, Armageddon and Armageddon's Flank) - bugged, disappears sometimes after use (maybe only CK?)
+	//=================================================================================================================
+	"chaos_knight_armageddons_flank_end"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+	}
+
+	//=================================================================================================================
+	// Chaos Knight: Armageddon's Flank (unknown) - like Ahead, Armageddon but doesnt require Phantasm
+	//=================================================================================================================
+	"chaos_knight_armageddons_flank"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility"
+
+		"Innate"                                                               "0"
+	}
+
+	//=================================================================================================================
+	// Chaos Knight: Phantasmagoria (old Facet)
+	//=================================================================================================================
+	"chaos_knight_phantasmagoria"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_chaos_knight_perk"
+
+		"ReduxFlags"                                                           "illusion"
+		"ReduxPerks"                                                           "illusion"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"aura_radius"
+			{
+				"value"		"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"damage_reduction_pct"	"20 30 40 50"
+		}
+	}
+
+	//=================================================================================================================
+	// Chaos Knight: Reins of Chaos (old Innate)
+	//=================================================================================================================
+	"chaos_knight_reins_of_chaos"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_chaos_knight_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "illusion"
+		"ReduxPerks"                                                           "illusion"
+
+		"AbilityValues"
+		{
+			"bonus_illusion_chance"		"50 55 60 65"
+			"bonus_illusion_count"		"1"
+		}
+	}
+
+	//=================================================================================================================
+	// Chaos Knight: Fundamental Forging (old Innate)
+	//=================================================================================================================
+	//"chaos_knight_fundamental_forging"
+	//{
+		//"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		//"AbilityTextureName"                                                   "custom/npc_dota_hero_chaos_knight_perk"
+
+		//"Innate"                                                               "0"
+
+		//"ReduxFlags"                                                           "doNotRandom"
+	//}
+
+	// talents
+	"special_bonus_unique_chaos_knight"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chaos_knight_reality_rift"
+	}
+
+	"special_bonus_unique_chaos_knight_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chaos_knight_reality_rift"
+	}
+
+	"special_bonus_unique_chaos_knight_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chaos_knight_chaos_bolt"
+	}
+
+	// "special_bonus_unique_chaos_knight_4"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                   "chaos_knight_phantasm"
+	// }
+
+	"special_bonus_unique_chaos_knight_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chaos_knight_chaos_strike"
+	}
+
+	"special_bonus_unique_chaos_knight_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chaos_knight_chaos_strike"
+	}
+
+	"special_bonus_unique_chaos_knight_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chaos_knight_phantasm"
+	}
+
+	"special_bonus_unique_chaos_knight_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chaos_knight_chaos_bolt"
+	}
+}

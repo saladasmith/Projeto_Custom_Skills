@@ -1,0 +1,128 @@
+// Abilities for Disruptor
+"DOTAAbilities"
+{
+	"disruptor_thunder_strike"
+	{
+		"ReduxPerks"                                                           "lightning"
+	}
+
+	"disruptor_glimpse"
+	{
+		"ReduxPerks"                                                           "enemymoving | lightning"
+		"ReduxCost"                                                            "10"
+	}
+
+	"disruptor_kinetic_field"
+	{
+		"ReduxPerks"                                                           "lightning"
+	}
+
+	"disruptor_kinetic_fence"
+	{
+		"ReduxPerks"                                                           "lightning"
+	}
+
+	"disruptor_static_storm"
+	{
+		"ReduxFlags"                                                           "upgradeable | silence"
+		"ReduxPerks"                                                           "lightning | silence"
+	}
+
+	//=================================================================================================================
+	// Electromagnetic Repulsion (current Innate)
+	//=================================================================================================================
+	"disruptor_electromagnetic_repulsion"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"ReduxFlags"                                                           "semi_passive"
+		"ReduxPerks"                                                           "enemymoving | explosive | lightning"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"damage_threshold"			"250"
+			"effect_radius"
+			{
+				"value"			"400 450 500 550"
+				"affected_by_aoe_increase"	"1"
+			}
+			"knockback_duration"		".2"
+			"damage_reset_interval"		"7"
+			"distance_per_int"			"0"
+			"damage_per_int"			"1.5 1.6 1.7 1.8"
+		}
+	}
+
+	"special_bonus_unique_disruptor"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "disruptor_static_storm"
+	}
+	"special_bonus_unique_disruptor_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "disruptor_glimpse"
+	}
+	"special_bonus_unique_disruptor_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"
+		{
+			"1"                                                                   "disruptor_kinetic_field"
+			"2"                                                                   "disruptor_kinetic_fence"
+		}
+	}
+	"special_bonus_unique_disruptor_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "disruptor_electromagnetic_repulsion"
+	}
+	"special_bonus_unique_disruptor_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "disruptor_static_storm"
+	}
+	"special_bonus_unique_disruptor_9"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "disruptor_glimpse"
+	}
+	"special_bonus_unique_disruptor_consecutive_strike_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "disruptor_thunder_strike"
+	}
+
+	"special_bonus_unique_disruptor_thunder_strike_strikes"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "disruptor_thunder_strike"
+	}
+
+}

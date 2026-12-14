@@ -1,0 +1,19 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_move_speed"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/move_speed.lua"
+        "AbilityTextureName"                                                   "custom/survival_move_speed"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "4.0 6.0 8.0 10.0"
+        }
+
+        "ReduxFlags"                                                           "mobility"
+        "ReduxPerks"                                                           "mobility"
+        "ReduxCost"                                                            "60"
+    }
+}

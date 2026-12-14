@@ -1,0 +1,20 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_critical"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/critical.lua"
+        "AbilityTextureName"                                                   "custom/survival_critical"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "10.0 15.0 20.0 25.0" // crit damage
+            "chance" "25.0"
+        }
+
+        "ReduxFlags"                                                           "crit | attack_modifier"
+        "ReduxPerks"                                                           "attack_modifier"
+        "ReduxCost"                                                            "120"
+    }
+}

@@ -1,0 +1,76 @@
+"DOTAAbilities"
+{
+    "akron_explosion"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "AbilityTextureName"                                                   "custom/golem_explosion"
+        "AbilityCooldown"                                                      "14"
+        "AbilityCastRange"                                                     "0"
+        "AbilityManaCost"                                                      "70 80 90 100"
+        "AoERadius"                                                            "%radius"
+        "AbilityCastPoint"                                                     "0.2"
+
+        "precache"
+        {
+            "particle"                                                     "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "radius"				
+			{
+				"value"			"400"
+				"affected_by_aoe_increase"	"1"
+			}
+            "hp_prc_dmg" "14 16 18 20"
+            "burn_damage" "20 40 60 80"
+            "duration" "5"
+        }
+        "OnSpellStart"
+        {
+            "RunScript"
+            {
+                "ScriptFile"                                           "abilities/life_in_arena/Explosion.lua"
+                "Function"                                             "Explosion"
+            }
+            "FireSound"
+            {
+                "EffectName"                                           "Hero_EarthShaker.EchoSlam"
+                "Target"                                               "CASTER"
+            }
+            "AttachEffect"
+            {
+                "EffectName"                                           "particles/units/heroes/hero_techies/techies_suicide.vpcf"
+                "EffectAttachType"                                     "attach_origin"
+                "Target"                                               "CASTER"
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_akron_explosion_burn"
+            {
+                "Passive"                                              "0"
+                "IsHidden"                                             "0"
+                "IsDebuff"                                             "1"
+                "EffectName"                                           "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff.vpcf"
+                "EffectAttachType"                                     "follow_origin"
+                "Duration"                                             "%duration"
+                "ThinkInterval"                                        "1"
+                "OnIntervalThink"
+                {
+                    "Damage"
+                    {
+                        "Target"                               "TARGET"
+                        "Type"                                 "DAMAGE_TYPE_MAGICAL"
+                        "Damage"                               "%burn_damage"
+                    }
+                }
+            }
+        }
+        "ReduxFlags"                                                           "tank"
+        "ReduxPerks"                                                           "self_damage | explosive"
+        "ReduxBans"                                                            "spell_lab_symbiotic | spectre_dispersion"
+    }
+}

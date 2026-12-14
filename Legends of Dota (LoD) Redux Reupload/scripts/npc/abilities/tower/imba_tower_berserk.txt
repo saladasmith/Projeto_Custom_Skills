@@ -1,0 +1,51 @@
+"DOTAAbilities"
+{
+    "imba_tower_berserk"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/imba_tower_berserk"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "stack_as" "4 6 8"
+            "stack_dmg" "2 4 6"
+            "hp_per_stack" "4"
+        }
+        "Modifiers"
+        {
+            "modifier_imba_tower_berserk"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "ThinkInterval"                                        "0.5"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/tower_abilities.lua"
+                        "Function"                             "Berserk"
+                        "modifier_berserk"                     "modifier_imba_tower_berserk_buff"
+                    }
+                }
+            }
+            "modifier_imba_tower_berserk_buff"
+            {
+                "Passive"                                              "0"
+                "IsHidden"                                             "0"
+                "IsBuff"                                               "1"
+                "IsPurgable"                                           "0"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT" "%stack_as"
+                    "MODIFIER_PROPERTY_BASEATTACK_BONUSDAMAGE"     "%stack_dmg"
+                }
+            }
+        }
+
+        "ReduxPerks"                                                           "rage"
+        "ReduxCost"                                                            "120"
+    }
+}

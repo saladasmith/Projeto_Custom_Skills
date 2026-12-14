@@ -1,0 +1,51 @@
+"DOTAAbilities"
+{
+    "angel_arena_razor_power" // Holy Book
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetFlags"                                               "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "SpellImmunityType"                                                    "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityTextureName"                                                   "custom/angel_arena_razor_power"
+
+        "AbilityValues"
+        {
+            "radius"				
+			{
+				"value"	"275 375 475"
+				"affected_by_aoe_increase"	"1"
+			}
+            "damage_percent" "40 50 60"
+        }
+        "Modifiers"
+        {
+            "modifier_passive_razor_power"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "IsPurgable"                                           "0"
+
+                "OnAttackLanded"
+                {
+                    "RunScript"
+                    {
+                        "Target"
+                        {
+                            "Center"                       "TARGET"
+                            "Flags"                        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+                        }
+                        "ScriptFile"                           "abilities/angel_arena_reborn/holy_book.lua"
+                        "Function"                             "HolyBook_attack"
+                        "Radius"                               "%radius"
+                        "Damage"                               "%attack_damage"
+                    }
+                }
+            }
+        }
+
+        "ReduxFlags"                                                           "aoe_attack | attack_modifier | physical"
+        "ReduxPerks"                                                           "attack_modifier | light | physical"
+        "ReduxCost"                                                            "30"
+    }
+}

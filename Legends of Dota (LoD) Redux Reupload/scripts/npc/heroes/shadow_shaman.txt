@@ -1,0 +1,192 @@
+"DOTAAbilities"
+{
+	"shadow_shaman_voodoo_hands"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"ReduxFlags"                                                           "attack_modifier | silence"
+		"ReduxPerks"                                                           "attack_modifier | hex | silence"
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"15 13 11 9"
+
+		"AbilityValues"
+		{
+			"voodoo_duration"			"1.0 1.3 1.6 1.9"
+			"movespeed"					"100"		// if changing this, update shadow_shaman_voodoo movespeed
+		}
+	}
+
+	"shadow_shaman_mass_serpent_ward"
+	{
+		"ReduxFlags"                                                           "summon | wtfAutoBan"
+		"ReduxPerks"                                                           "summon_ult"
+		"ReduxCost"                                                            "20"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+	}
+
+	"shadow_shaman_voodoo"
+	{
+		"ReduxFlags"                                                           "stun | silence"
+		"ReduxPerks"                                                           "hex | silence"
+	}
+
+	"shadow_shaman_shackles"
+	{
+		"ReduxFlags"                                                           "stun | upgradeable"
+		"ReduxPerks"                                                           "lightning | channeled | drain"
+		"ReduxBans"                                                            "batrider_sticky_napalm"
+	}
+
+	"shadow_shaman_ether_shock"
+	{
+		"ReduxPerks"                                                           "lightning"
+	}
+
+	"shadow_shaman_serpentine"
+	{
+		"ReduxFlags"                                                           "summon | doNotRandom | wtfAutoBan"
+		"ReduxPerks"                                                           "summon_non_ult"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"35 30 25 20"
+		"AbilityManaCost"				"100"
+
+		"AbilityValues"
+		{
+			"count"
+			{
+				"value" "8"
+			}
+			"length"
+			{
+				"value" "925"
+			}
+		}
+	}
+
+	"shadow_shaman_urnaconda"
+	{
+		"ReduxFlags"                                                           "summon | doNotRandom | wtfAutoBan"
+		"ReduxPerks"                                                           "summon_non_ult"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+	}
+
+	//=================================================================================================================
+	// Shadow Shaman: Fowl Play (Innate but shown in UI)
+	//=================================================================================================================
+	"shadow_shaman_fowl_play"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"ReduxFlags"                                                           "upgradeable | wtfAutoBan"
+		"ReduxPerks"                                                           "hex | illusion | transformation"
+		"ReduxBans"                                                            "tinker_rearm" // invulnerability
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"hex_duration"				"3.0"
+			"movespeed_bonus_pct"		"0"	// if changing this, change ally_chicken_movement_speed_bonus_pct
+
+			"damage_reduction_duration"
+			{
+				"value"					"1 1.25 1.5 1.75"
+				"special_bonus_shard"	"+.5"
+			}
+			"damage_reduction_pct"		"100"
+
+			"allow_items"
+			{
+				"special_bonus_shard"	"1"
+			}
+
+			"invuln_duration"
+			{
+				"special_bonus_shard"	".1"
+			}
+
+			"invuln_vision_radius"
+			{
+				"special_bonus_shard"	"1000"
+			}
+
+			"ally_chicken_images_take_damage_percent"
+			{
+				"special_bonus_shard"	"200"
+			}
+
+			"ally_chicken_images_count"
+			{
+				"special_bonus_shard"	"3"
+			}
+
+			"ally_voodoo_duration"
+			{
+				"special_bonus_shard"	"3"
+			}
+		}
+	}
+
+	"special_bonus_unique_shadow_shaman_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_shaman_mass_serpent_ward"
+	}
+	"special_bonus_unique_shadow_shaman_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_shaman_shackles"
+	}
+	"special_bonus_unique_shadow_shaman_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_shaman_ether_shock"
+	}
+	"special_bonus_unique_shadow_shaman_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_shaman_mass_serpent_ward"
+	}
+
+	"special_bonus_unique_shadow_shaman_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_shaman_shackles"
+	}
+	"special_bonus_unique_shadow_shaman_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_shaman_voodoo"
+	}
+	"special_bonus_unique_shadow_shaman_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_shaman_mass_serpent_ward"
+	}
+}

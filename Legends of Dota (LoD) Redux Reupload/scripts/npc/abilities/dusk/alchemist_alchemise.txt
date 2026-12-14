@@ -1,0 +1,57 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// ALCHEMIST: Alchemise
+	//=====================================================================================================
+	"alchemist_alchemise"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES | DOTA_UNIT_TARGET_FLAG_NOT_ANCIENTS"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityTextureName"			"custom/alchemist_alchemise"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"450"
+		"AbilityCastPoint"				"0.3"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"30 28 26 24"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "transmute_gold" "80 120 160 200"
+        }
+		
+		"precache"
+		{
+			"particle" "particles/units/heroes/hero_alchemist/alchemist_lasthit_coins.vpcf"
+			"particle" "particles/units/heroes/hero_alchemist/alchemist_lasthit_msg_gold.vpcf"
+		}
+			
+		"OnSpellStart"
+		{
+			"RunScript"
+			{
+				"ScriptFile" "abilities/dusk/alchemist_abilities.lua"
+				"Function" "alchemist_alchemise_transmute_target"
+				"gold" "%transmute_gold"
+			}
+		}
+
+		"ReduxPerks"	"gold"
+		"ReduxFlags"	"wtfAutoBan"
+	}
+}

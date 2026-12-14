@@ -1,0 +1,37 @@
+"DOTAAbilities"
+{
+    "imba_tower_essence_drain"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "slark_essence_shift"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityCastRange"                                                     "%aura_radius"
+        "ScriptFile"                                                           "abilities/dota_imba/tower_abilities"
+        "SpellDispellableType"                                                 "SPELL_DISPELLABLE_YES"
+        "IsBreakable"                                                          "1"
+
+        "ReduxFlags"                                                           "attack_modifier"
+        "ReduxPerks"                                                           "attack_modifier | aura | drain"
+        "ReduxCost"                                                            "120"
+
+        "AbilityValues"
+        {
+            "all_attributes_drain_per_stack" "1"
+            "all_attributes_gain_per_stack" "1 2 3"
+            "aura_radius"
+            {
+                "value"			"1200"
+                "affected_by_aoe_increase"	"1"
+            }
+            "aura_stickyness" "0.5"
+            "duration" "15"
+            "duration_per_protective" "10"
+        }
+
+        "precache"
+        {
+            "particle"                                                         "particles/econ/items/slark/slark_ti6_blade/slark_ti6_blade_essence_shift.vpcf"
+        }
+    }
+}

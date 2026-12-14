@@ -1,0 +1,68 @@
+"DOTAAbilities"
+{
+    "angel_arena_berserk" // Savage Rage
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_PURE"
+        "AbilityTextureName"                                                   "custom/angel_arena_berserk"
+        "SpellDispellableType"                                                 "SPELL_DISPELLABLE_YES"
+
+        "precache"
+        {
+            "particle"          "particles/status_fx/status_effect_life_stealer_rage.vpcf"
+        }
+
+        "AbilityCooldown"                                                      "30.0"
+        "AbilityCastPoint"                                                     "0.0"
+        "AbilityManaCost"                                                      "30"
+
+        "AbilityValues"
+        {
+            "duration"                                                         "30.0"
+            "bonus_attack_speed"                                               "60 75 90 105"
+            "bonus_damage"                                                     "20 18 16 14" // extra damage the caster takes
+            "damage_pct"                                                       "0.6 1.2 1.8 2.4" // current hp dmg the enemy takes
+        }
+        "OnSpellStart"
+        {
+            "FireSound"
+            {
+                "Target"                                               "CASTER"
+                "EffectName"                                           "Hero_LifeStealer.Rage"
+            }
+            "ApplyModifier"
+            {
+                "Target"                                               "CASTER"
+                "ModifierName"                                         "modifier_berserk"
+                "Duration"                                             "%duration"
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_berserk"
+            {
+                "IsBuff"                                               "1"
+                "IsPurgable"                                           "1"
+
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT" "%bonus_attack_speed"
+                    "MODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE" "%bonus_damage"
+                }
+                "OnAttackLanded"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/angel_arena_reborn/berserk.lua"
+                        "Function"                             "OnAttack"
+                        "Damage"                               "%damage_pct"
+                    }
+                }
+                "StatusEffectName"                             "particles/status_fx/status_effect_life_stealer_rage.vpcf"
+                "StatusEffectPriority"                         "10" 
+            } 
+        }
+        "ReduxPerks"                                                           "rage"
+    }
+}

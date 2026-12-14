@@ -1,0 +1,39 @@
+"DOTAAbilities" {
+	"beast_ninja_sight"
+	{
+		"BaseClass"	"ability_datadriven"
+		"AbilityTextureName"	"custom/sight"
+		"AbilityBehavior"	"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+		"AbilityUnitTargetType"	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetTeam"	"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+
+		"AbilityCastPoint"	"0"
+		"AbilityCooldown"	"40 35 30"
+		"AbilityManaCost"	"75"
+		"AbilityCastRange"	"1200"
+
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "nature | support"
+
+		"OnSpellStart"
+		{
+			"RunScript"
+			{
+				"Target"	"TARGET"
+				"ScriptFile"	"abilities/oneshotonekill/beast_ninja.lua"
+				"Function"	"sight"
+			}
+		}
+
+		"AbilityValues"
+        {
+            "true_sight_range"
+			{
+				"value"			"1200 1400 1600"
+				"affected_by_aoe_increase"	"1"
+			}
+            "duration" "30 35 40"
+        }
+	}
+}

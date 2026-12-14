@@ -1,0 +1,81 @@
+"DOTAAbilities"
+{
+    "shards_of_truesight_lod_OP"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"                                                   "custom/shards_of_truesight_lod_OP"
+        "SpellDispellableType"                                                 "SPELL_DISPELLABLE_NO"
+
+        "ReduxFlags"                                                           "support | mobility"
+        "ReduxPerks"                                                           "support | mobility"
+        "ReduxCost"                                                            "120"
+
+        "AbilityCooldown"                                                      "12"
+        "AbilityManaCost"                                                      "50 35 20 5"
+        "AbilityCastRange"                                                     "%radius"
+
+        "precache"
+        {
+            "particle"                                                     "particles/true_sight/true_sight_debuff.vpcf"
+        }
+        "AbilityValues"
+        {
+            "ms_boost" "50 100 150 200"
+            "duration" "6 7 8 9"
+            "radius" "2000 4000 6000 8000"
+        }
+        "OnSpellStart"
+        {
+            "ApplyModifier"
+            {
+                "ModifierName"                                         "modifier_shard_truesight_aura_op"
+                "Target"                                               "CASTER"
+                "Duration"                                             "%duration"
+            }
+            "FireEffect"
+            {
+                "EffectName"                                           "particles/true_sight/dust_of_gem.vpcf"
+                "EffectAttachType"                                     "attach_origin"
+                "ControlPoints"
+                {
+                    "01"                                           "%radius %radius %radius"
+                }
+            }
+            "FireSound"
+            {
+                "EffectName"                                           "DOTA_Item.DustOfAppearance.Activate"
+                "Target"                                               "CASTER"
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_shard_truesight_aura_op"
+            {
+                "IsHidden"                                             "0"
+                "IsPurgable"                                           "0"
+                "EffectName"                                           "particles/true_sight/true_sight_debuff.vpcf"
+                "EffectAttachType"                                     "follow_overhead"
+                "Aura"                                                 "modifier_shard_truesight_aura_debuff_op"
+                "Aura_Radius"                                          "%radius"
+                "Aura_Teams"                                           "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                "Aura_Types"                                           "DOTA_UNIT_TARGET_ALL"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT"   "%ms_boost"
+                    "MODIFIER_PROPERTY_TOOLTIP"                    "%radius"
+                }
+            }
+            "modifier_shard_truesight_aura_debuff_op"
+            {
+                "IsDebuff"                                             "1"
+                "IsPurgable"                                           "0"
+                "Priority"                                             "MODIFIER_PRIORITY_HIGH"
+                "States"
+                {
+                    "MODIFIER_STATE_INVISIBLE"                     "MODIFIER_STATE_VALUE_DISABLED"
+                }
+            }
+        }
+    }
+}

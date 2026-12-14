@@ -1,0 +1,140 @@
+// Arcane Art
+"DOTAAbilities" {
+	"aabs_nightshadow"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/angel_arena_blackstar/nightshadow.lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"            "custom/nightshadow"
+		"AbilityCooldown"				"0"
+
+		"ReduxCost"                     "20"
+		"ReduxFlags"                    "attack_modifier | cooldown"
+		"ReduxPerks"                    "attack_modifier"
+
+		"precache"
+		{
+			"particle" "particles/items_fx/electrical_arc_01_system.vpcf"
+		}
+
+		"AbilityValues"
+        {
+            "proc_chance" "20 25 35 40"
+            "cooldown_reduction" "1"
+        }
+	}
+
+	"aabs_nightshadow_op"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/angel_arena_blackstar/nightshadow.lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"            "custom/nightshadow_op"
+		"AbilityCooldown"				"0.0"
+
+		"ReduxFlags"                    "attack_modifier | cooldown"
+		"ReduxPerks"                    "attack_modifier"
+		"ReduxCost"                     "120"
+		"ReduxBans"                     "aabs_nightshadow"
+
+		"precache"
+		{
+			"particle" "particles/items_fx/electrical_arc_01_system.vpcf"
+		}
+
+		"AbilityValues"
+        {
+            "proc_chance" "75"
+            "cooldown_reduction" "1.0 1.5 2.0 2.5"
+        }
+	}
+
+	"aabs_thunder_musket"
+	{
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/angel_arena_blackstar/thunder_musket.lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"			"custom/thunder_musket"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityCooldown"				"3"
+
+		"ReduxFlags"                    "attack_modifier"
+		"ReduxPerks"                    "attack_modifier | lightning"
+		"ReduxCost"                     "10"
+
+		"AbilityValues"
+        {
+            "thunderstruck_cooldown" "3"
+            "thunderstruck_bonus_attack_range" "250"
+            "thunderstruck_magical_damage" "80 130 180 230"
+        }
+
+		"precache"
+		{
+			"particle" "particles/econ/items/antimage/antimage_weapon_basher_ti5/antimage_manavoid_lightning_ti_5.vpcf"
+		}
+	}
+
+	"genos_survival_of_the_fittest"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_datadriven"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "AbilityUnitTargetTeam"		"DOTA_UNIT_TARGET_TEAM_NONE"
+		"AbilityTextureName"			"custom\genos_survival_of_the_fittest"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "regen" "0.5 1.0 1.5 2.0"
+            "speed" "0"
+        }
+
+		"precache"
+		{
+			"particle"    "particles/units/heroes/hero_abaddon/abaddon_frost_slow.vpcf"
+			"particle"    "particles/blood_impact/blood_advisor_pierce_spray_c.vpcf"
+			"particle"    "particles/econ/items/legion/legion_fallen/legion_fallen_ambient.vpcf"
+			"particle"	"particles/econ/items/legion/legion_fallen/legion_fallen_press_owner_r2_c.vpcf"
+			"particle"	"particles/units/heroes/hero_omniknight/omniknight_guardian_angel_wings_buff.vpcf"
+			"soundfile"   "soundevents/soundevents_conquest.vsndevts"
+		}
+
+		// Data driven
+		//-------------------------------------------------------------------------------------------------------------
+
+		"OnOwnerSpawned"
+		{
+			"RunScript"
+			{
+				"ScriptFile"	"abilities/resurgence/hero_genos/darwin.lua"
+				"Function"	"Extinction"
+			}
+		}
+
+		"Modifiers"
+		{
+			"modifier_darwin"
+			{
+
+				"Passive"	"1"
+				"IsHidden"	"1"
+
+				"ThinkInterval"	"1"
+				"OnIntervalThink"
+				{
+
+					"RunScript"
+					{
+						"ScriptFile"	"abilities/resurgence/hero_genos/darwin.lua"
+						"Function"	"UpdateDarwin"
+					}
+
+				}
+
+			}
+		}
+	}
+}

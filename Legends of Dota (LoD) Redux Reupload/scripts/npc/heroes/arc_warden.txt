@@ -1,0 +1,147 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Arc Warden: Rune Forge
+	//=================================================================================================================
+	"arc_warden_scepter"
+	{
+		"ReduxFlags"                    "support"
+		"ReduxPerks"                    "support"
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"60 50 40 30"
+
+		"AbilityValues"
+		{
+			"tooltip_scepter_cooldown"
+			{
+				"value" "60 50 40 30"
+			}
+			"tooltip_scepter_manacost"
+			{
+				"value" "100"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Arc Warden: Flux
+	//=================================================================================================================
+	"arc_warden_flux"
+	{
+		"ReduxPerks"                                                           "lightning"
+	}
+
+	//=================================================================================================================
+	// Arc Warden: Magnetic Field
+	//=================================================================================================================
+	"arc_warden_magnetic_field"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support | lightning"
+	}
+
+	//=================================================================================================================
+	// Arc Warden: Spark Wraith
+	//=================================================================================================================
+	"arc_warden_spark_wraith"
+	{
+		//"ReduxFlags"                                                           ""
+		"ReduxPerks"                                                           "lightning | trap | skillshot"
+	}
+
+	//=================================================================================================================
+	// Arc warden: Tempest Double
+	//=================================================================================================================
+	"arc_warden_tempest_double"
+	{
+		"ReduxFlags"                                                           "summon"
+		"ReduxPerks"                                                           "lightning"
+		"ReduxCost"                                                            "120"
+		"ReduxBans"                                                            "imba_omniknight_purification | tinker_rearm | meepo_divided_we_stand"
+	}
+
+	//=================================================================================================================
+	// Arc warden: Tempest Recall
+	//=================================================================================================================
+	// "arc_warden_tempest_recall"
+	// {
+		// "ReduxFlags"                                                           "doNotRandom"
+		// "ReduxPerks"                                                           "lightning"
+	// }
+
+	//=================================================================================================================
+	// Arc Warden: Runic Infusion (Innate)
+	//=================================================================================================================
+	"arc_warden_runic_infusion"
+	{
+		"AbilityBehavior"                                  "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxFlags"                                       "doNotRandom"
+	}
+
+	// talents
+	"special_bonus_unique_arc_warden"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "arc_warden_spark_wraith"
+	}
+
+	"special_bonus_unique_arc_warden_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "arc_warden_magnetic_field"
+	}
+
+	"special_bonus_unique_arc_warden_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "arc_warden_flux"
+	}
+
+	"special_bonus_unique_arc_warden_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "arc_warden_flux"
+	}
+
+	"special_bonus_unique_arc_warden_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "arc_warden_spark_wraith"
+	}
+
+	// "special_bonus_unique_arc_warden_8"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                   "arc_warden_runic_infusion"
+	// }
+
+	"special_bonus_unique_arc_warden_9"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "arc_warden_magnetic_field"
+	}
+}

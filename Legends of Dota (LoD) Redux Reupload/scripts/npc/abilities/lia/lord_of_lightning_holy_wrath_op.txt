@@ -1,0 +1,71 @@
+"DOTAAbilities"
+{
+    "lord_of_lightning_holy_wrath_OP"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityTextureName"                                                   "custom/lord_of_lightning_holy_wrath_OP"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityCastRange"                                                     "%radius"
+        "AbilityCooldown"                                                      "0.0"
+
+        "ReduxFlags"                                                           "tank"
+        "ReduxPerks"                                                           "light | lightning | rage"
+        "ReduxBans"                                                            "lord_of_lightning_holy_wrath"
+        "ReduxCost"                                                            "120"
+
+        "AbilityValues"
+        {
+            "chance_dmg" "25 30 35 40"
+            "radius"
+			{
+				"value"			"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+            "damage_per_int" "0.6 0.8 1.0 1.2"
+            "radius_dop_dmg"
+			{
+				"value"			"300"
+				"affected_by_aoe_increase"	"1"
+			}
+        }
+
+        "precache"
+        {
+            "particle"                                                     "particles/units/heroes/hero_zuus/zuus_lightning_bolt.vpcf"
+        }
+
+        "Modifiers"
+        {
+            "modifier_lord_of_lightning_holy_wrath"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "0"
+                "Aura"                                                 "modifier_lord_of_lightning_holy_wrath_aura"
+                "Aura_Radius"                                          "%radius"
+                "Aura_Teams"                                           "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+                "Aura_Types"                                           "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+            }
+            "modifier_lord_of_lightning_holy_wrath_aura"
+            {
+                "IsHidden"                                             "1"
+                "OnAttacked"
+                {
+                    "Random"
+                    {
+                        "Chance"                               "%chance_dmg"
+                        "PseudoRandom"                         "DOTA_PSEUDO_RANDOM_FACELESS_BASH"
+                        "OnSuccess"
+                        {
+                            "RunScript"
+                            {
+                                "ScriptFile"           "abilities/life_in_arena/holy_wrath.lua"
+                                "Function"             "damageTo"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

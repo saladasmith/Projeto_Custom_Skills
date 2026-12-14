@@ -1,0 +1,30 @@
+"DOTAAbilities"
+{
+    "imba_tower_vicious"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/imba_tower_vicious" // "custom/tower_vicious"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityCastRange"                                                     "%aura_radius"
+        "ScriptFile"                                                           "abilities/dota_imba/tower_abilities"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "crit_chance" "20 25 30"
+            "crit_damage" "150 200 250"
+            "aura_radius"
+            {
+                "value"			"1200"
+                "affected_by_aoe_increase"	"1"
+            }
+            "aura_stickyness" "0.5"
+            "crit_chance_per_protective" "3"
+        }
+
+        "ReduxFlags"                                                           "attack_modifier | crit"
+        "ReduxPerks"                                                           "attack_modifier"
+        "ReduxCost"                                                            "120"
+    }
+}

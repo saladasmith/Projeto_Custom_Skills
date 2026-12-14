@@ -1,0 +1,32 @@
+"DOTAAbilities"
+{
+    "spell_lab_missile_storm"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/storm/missile_storm.lua"
+        "AbilityTextureName"                                                   "custom/spell_lab_missile_storm"
+        "AbilityCooldown"                                                      "16 15 14 13"
+        "AbilityManaCost"                                                      "100 110 120 130"
+        "AbilityCastRange"                                                     "900"
+        "AbilityCastPoint"                                                     "0.1"
+        "AbilityCastAnimation"                                                 "ACT_DOTA_CAST_ABILITY_1"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+
+        "AbilityValues"
+        {
+            "damage" "100 150 200 250"
+            "duration" "1.0 1.2 1.4 1.6"
+        }
+        "precache"
+        {
+            "soundfile"                                                    "soundevents/spell_lab_sounds.vsndevts"
+            "particle"                                                     "particles/spell_lab/storm_missile.vpcf"
+        }
+
+        "ReduxFlags"                                                           "stun"
+        "ReduxPerks"                                                           "lightning"
+        "ReduxBans"                                                            "blink_support"
+        "ReduxCost"                                                            "80"
+		     
+    }
+}

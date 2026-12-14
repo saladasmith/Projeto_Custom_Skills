@@ -1,0 +1,25 @@
+"DOTAAbilities"
+{
+    "ebf_clinkz_trickshot_passive"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/epic_boss_fight/ebf_clinkz_trickshot.lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityTextureName"                                                   "custom/ebf_clinkz_trickshot_passive"
+
+        "HasScepterUpgrade"                                                    "1"
+
+        "AbilityCooldown"                                                      "2 1.5 1"
+
+        "AbilityValues"
+        {
+            "double_interval" "2.0 1.5 1.0"
+            "targets_scepter" "2"
+        }
+
+        "ReduxFlags"                                                           "aoe_attack | instant_attacks | upgradeable"
+        "ReduxPerks"                                                           "ranger"
+        "ReduxCost"                                                            "120"
+    }
+}

@@ -1,0 +1,28 @@
+"DOTAAbilities"
+{
+    "ebf_clinkz_trickshot"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/epic_boss_fight/ebf_clinkz_trickshot.lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+        "AbilityTextureName"                                                   "custom/ebf_clinkz_trickshot"
+        "HasScepterUpgrade"                                                    "1"
+        "AbilityCooldown"                                                      "40.0 37.0 34.0 31.0"
+        "AbilityCastPoint"                                                     "0.0"
+        "AbilityManaCost"                                                      "150"
+        "AbilityValues"
+        {
+            "duration" "6.0"
+            "double_interval" "1.7 1.4 1.1 0.8"
+            "targets_scepter" "3"
+        }
+        "precache"
+        {
+            "particle"                                                     "particles/units/heroes/hero_clinkz/clinkz_strafe_fire.vpcf"
+        }
+
+        "ReduxFlags"                                                           "aoe_attack | instant_attacks | upgradeable"
+        "ReduxPerks"                                                           "ranger"
+        "ReduxCost"                                                            "20"
+    }
+}

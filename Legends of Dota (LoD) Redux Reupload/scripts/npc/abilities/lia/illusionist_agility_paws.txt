@@ -1,0 +1,57 @@
+"DOTAAbilities"
+{
+    "illusionist_agility_paws"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/illusionist_agility_paws"
+
+        "AbilityValues"
+        {
+            "bonus_agility" "1 2 3 4"
+            "prt_bonus" "20"
+            "max_bonus" "200"
+        }
+        "Modifiers"
+        {
+            "modifier_illusionist_agility_paws_i"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "0"
+                "IsPurgable"                                           "0"
+            }
+            "modifier_illusionist_agility_paws"
+            {
+                "IsHidden"                                             "1"
+                "IsPurgable"                                           "0"
+                "OnDestroy"
+                {
+                    "Random"
+                    {
+                        "Chance"                               "%prt_bonus"
+                        "PseudoRandom"                         "DOTA_PSEUDO_RANDOM_FACELESS_BASH"
+                        "OnSuccess"
+                        {
+                            "RunScript"
+                            {
+                                "ScriptFile"           "abilities/life_in_arena/illusionist_agility_paws.lua"
+                                "Function"             "stay_agi"
+                            }
+                        }
+                        "OnFailure"
+                        {
+                            "RunScript"
+                            {
+                                "ScriptFile"           "abilities/life_in_arena/illusionist_agility_paws.lua"
+                                "Function"             "remove_agi"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        "ReduxFlags"                                                           "illusion"
+        "ReduxPerks"                                                           "illusion"
+        "ReduxCost"                                                            "20"
+    }
+}

@@ -1,0 +1,18 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_health_regen"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/health_regen.lua"
+        "AbilityTextureName"                                                   "custom/survivor_health_regen"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "1.0 2.0 3.0 4.0"
+        }
+
+        "ReduxFlags"                                                           "tank"
+        "ReduxCost"                                                            "120"
+    }
+}

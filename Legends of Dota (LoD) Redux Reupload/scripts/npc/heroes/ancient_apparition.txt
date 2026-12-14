@@ -1,0 +1,174 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Ancient Apparition: Cold Feet
+	//=================================================================================================================
+	"ancient_apparition_cold_feet"
+	{
+		"ReduxFlags"                     "stun"
+		"ReduxPerks"                     "ice"
+	}
+
+	//=================================================================================================================
+	// Ancient Apparition: Ice Vortex
+	//=================================================================================================================
+	"ancient_apparition_ice_vortex"
+	{
+		"ReduxFlags"                   	"support"
+		"ReduxPerks"                    "support | ice"
+	}
+
+	//=================================================================================================================
+	// Ancient Apparition: Chilling Touch
+	//=================================================================================================================
+	"ancient_apparition_chilling_touch"
+	{
+		"ReduxFlags"                    "attack_modifier | upgradeable"
+		"ReduxPerks"                    "attack_modifier | ice | autocast_basic"
+	}
+
+	//=================================================================================================================
+	// Ancient Apparition: Ice Blast
+	//=================================================================================================================
+	"ancient_apparition_ice_blast"
+	{
+		"ReduxFlags"                    "wtfAutoBan"
+		"ReduxPerks"                    "ice | skillshot"
+		"ReduxCost"                     "30"
+		"ReduxBans"                     "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // sitting in fountain
+	}
+
+	//=================================================================================================================
+	// Ancient Apparition: Ice Age
+	//=================================================================================================================
+	"ancient_apparition_ice_age"
+	{
+		"ReduxFlags"                   	"support"
+		"ReduxPerks"                    "support | ice"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastRange"				"1000"
+		"AbilityCooldown"				"30 28 26 24"
+		"AbilityDuration"				"4.0"
+		"AbilityManaCost"				"150"
+		"AbilityValues"
+		{
+			"damage"			"25 30 35 40"
+			"duration"			"5"
+			"health_degen"		"100"
+			"radius"			"800"
+		}
+	}
+
+	//=================================================================================================================
+	// Ancient Apparition: Bone Chill (current Innate)
+	//=================================================================================================================
+	"ancient_apparition_bone_chill"
+	{
+		"ReduxFlags"		"doNotRandom"
+		"ReduxPerks"		"ice | undead"
+		"ReduxBans"			"lina_slow_burn"
+		"ReduxCost"			"40" // works with all magic spell dmg instances + scales per hero lvl
+	}
+
+	// talents
+	"special_bonus_unique_ancient_apparition_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"ancient_apparition_cold_feet"
+	}
+
+	"special_bonus_unique_ancient_apparition_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"ancient_apparition_chilling_touch"
+	}
+
+	"special_bonus_unique_ancient_apparition_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"ancient_apparition_cold_feet"
+	}
+
+	"special_bonus_unique_ancient_apparition_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"ancient_apparition_ice_blast"
+	}
+
+	"special_bonus_unique_ancient_apparition_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"ancient_apparition_chilling_touch"
+	}
+
+	// "special_bonus_unique_ancient_apparition_8"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"			"ancient_apparition_death_rime"
+	// }
+
+	"special_bonus_unique_ancient_apparition_ice_vortex_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"ancient_apparition_ice_blast"
+	}
+
+	// "special_bonus_unique_ancient_apparition_cold_feet_dps"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                   "ancient_apparition_cold_feet"
+	// }
+
+	"special_bonus_unique_ancient_apparition_cold_feet_distance"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "ancient_apparition_cold_feet"
+	}
+
+	"special_bonus_unique_ancient_apparition_bone_chill"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "ancient_apparition_bone_chill"
+	}
+
+	// "special_bonus_unique_ancient_apparition_vortex_slow"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                   "ancient_apparition_ice_vortex"
+	// }
+}

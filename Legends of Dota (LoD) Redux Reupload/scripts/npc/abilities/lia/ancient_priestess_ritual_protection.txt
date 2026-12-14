@@ -1,0 +1,34 @@
+"DOTAAbilities"
+{
+    "ancient_priestess_ritual_protection"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/life_in_arena/ancient_priestess_ritual_protection.lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+        "AbilityTextureName"                                                   "custom/ancient_priestess_ritual_protection"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityCastPoint"                                                     "0"
+        "AbilityCooldown"                                                      "55 50 45"
+        "AbilityManaCost"                                                      "100"
+
+        "precache"
+        {
+            "particle"                                                     "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm.vpcf"
+			"particle"													   "particles/units/heroes/hero_dazzle/dazzle_lucky_charm.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "damage_absorb" "300 600 900"
+            "radius"				
+            {
+                "value"			"1200"
+                "affected_by_aoe_increase"	"1"
+            }
+            "duration" "20"
+        }
+
+        "ReduxFlags"                                                           "support"
+        "ReduxPerks"                                                           "support | light"
+    }
+}

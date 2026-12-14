@@ -1,0 +1,76 @@
+"DOTAAbilities" {
+	"angel_arena_cripple" {
+		"BaseClass"                                                             "ability_datadriven"
+		"AbilityBehavior"                                                       "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"                                                 "DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"                                                 "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+		"AbilityUnitDamageType"                                                 "DAMAGE_TYPE_MAGICAL"
+		"AbilityTextureName"                                                    "custom/angel_arena_cripple"
+		"SpellDispellableType"                                                  "SPELL_DISPELLABLE_YES"
+
+		"precache"
+		{
+			"particle" "particles/units/heroes/hero_bane/bane_enfeeble.vpcf"
+		}
+
+		"AbilityCastRange" "850"
+		"AbilityCastPoint" "0.3"
+		"AbilityCooldown" "15.0 14.0 13.0 12.0"
+		"AbilityManaCost" "90 100 110 120"
+
+		"AbilityValues"
+        {
+            "duration"                                                          "8.0"
+            "damage"                                                            "15 30 45 60"
+            "attack_reduce"                                                     "-30 -60 -90 -120" // flat attack damage reduction
+            "slow_percent"                                                      "-20 -25 -30 -35"
+        }
+
+		"OnSpellStart" {
+			"FireSound" {
+				"EffectName" "Hero_Bane.Enfeeble.Cast"
+				"Target" "TARGET"
+			}
+
+			"ApplyModifier" {
+				"ModifierName" "modifier_cripple"
+				"Target" "TARGET"
+				"Duration" "%duration"
+			}
+		}
+
+		"Modifiers" {
+			"modifier_cripple" {
+				"IsDebuff" "1"
+				"IsPurgable" "1"
+
+				"EffectName" "particles/units/heroes/hero_bane/bane_enfeeble.vpcf"
+				"EffectAttachType" "follow_overhead"
+
+				"OnCreated"
+				{
+					"Damage" {
+						"Target" "TARGET"
+						"Type" "DAMAGE_TYPE_MAGICAL"
+						"Damage" "%damage"
+					}
+				}
+
+				"ThinkInterval" "1.0"
+
+				"OnIntervalThink" {
+					"Damage" {
+						"Target" "TARGET"
+						"Type" "DAMAGE_TYPE_MAGICAL"
+						"Damage" "%damage"
+					}
+				}
+
+				"Properties" {
+					"MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE" "%slow_percent"
+					"MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE" "%attack_reduce"
+				}
+			}
+		}
+	}
+}

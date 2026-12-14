@@ -1,0 +1,144 @@
+// Abilities for death prophet
+"DOTAAbilities"
+{
+	"death_prophet_carrion_swarm"
+	{
+		"ReduxPerks"                                                           "skillshot | undead"
+	}
+
+	"death_prophet_silence"
+	{
+		"ReduxFlags"                                                           "silence"
+		"ReduxPerks"                                                           "silence | skillshot | undead"
+	}
+
+	"death_prophet_spirit_siphon"
+	{
+		"ReduxPerks"                                                           "drain | undead"
+	}
+
+	"death_prophet_exorcism"
+	{
+		"ReduxFlags"                                                           "physical | summon | upgradeable"
+		"ReduxPerks"                                                           "physical | undead"
+	}
+
+	//=================================================================================================================
+	// Witchcraft (Innate)
+	//=================================================================================================================
+	"death_prophet_witchcraft"
+	{
+		"AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxFlags"                                                           "cooldown | mobility"
+		"ReduxPerks"                                                           "mobility | undead"
+		"ReduxCost"                                                            "30"
+	}
+
+	//=================================================================================================================
+	// Mourning Ritual (old Facet)
+	//=================================================================================================================
+	"death_prophet_mourning_ritual"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_death_prophet_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "tank | doNotRandom"
+		"ReduxPerks"                                                           "undead"
+
+		"AbilityValues"
+		{
+			"delay_pct"					"15 25 35 45"
+			"delay_time"				"5"
+			"damage_interval"			"1"
+		}
+	}
+
+	//=================================================================================================================
+	// Spirit Collector (old Facet)
+	//=================================================================================================================
+	"death_prophet_spirit_collector"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_death_prophet_perk"
+
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "undead"
+	}
+
+	// talents
+	"special_bonus_unique_death_prophet"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "death_prophet_exorcism"
+	}
+
+	"special_bonus_unique_death_prophet_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "death_prophet_witchcraft"
+	}
+
+	// "special_bonus_unique_death_prophet_3"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                "death_prophet_spirit_siphon"
+	// }
+
+	"special_bonus_unique_death_prophet_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "death_prophet_exorcism"
+	}
+
+	"special_bonus_unique_death_prophet_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "death_prophet_spirit_siphon"
+	}
+
+	"special_bonus_unique_death_prophet_silence_aoe"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "death_prophet_silence"
+	}
+
+	// "special_bonus_unique_death_prophet_exorcism_duration_on_kill"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                "death_prophet_exorcism"
+	// }
+
+	"special_bonus_unique_death_prophet_crypt_swarm_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                "death_prophet_carrion_swarm"
+	}
+}

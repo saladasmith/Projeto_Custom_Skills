@@ -1,0 +1,146 @@
+"DOTAAbilities"
+{
+    "undying_decay_int"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "AbilityUnitTargetType"                                                "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+        "SpellImmunityType"                                                    "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"                                                 "SPELL_DISPELLABLE_NO"
+        "HasScepterUpgrade"                                                    "1"
+        "AbilityCastRange"                                                     "900"
+        "AbilityCastPoint"                                                     "0.3"
+        "AbilityTextureName"                                                   "custom/undying_decay_int"
+        "AOERadius"                                                            "%radius"
+        "AbilityCooldown"                                                      "10.0 8.0 6.0 4.0"
+        "AbilityManaCost"                                                      "85 90 95 100"
+
+        "AbilityValues"
+        {
+            "decay_damage" "120 180 220 280"
+            "int_steal" "9"
+            "int_steal_enemy" "-9"
+            "decay_duration" "60"
+            "int_steal_scepter" "18"
+            "int_steal_enemy_scepter" "-18"
+            "stat_scale_up" "2"
+            "radius"				
+			{
+				"value"	"325"
+				"affected_by_aoe_increase"	"1"
+			}
+        }
+
+        "precache"
+        {
+            "particle"                                                     "particles/undying_decay_fakeprojectile_glow_int.vpcf"
+            "particle"                                                     "particles/undying_decay_intelligence_buff.vpcf"
+        }
+
+        "OnSpellStart"
+        {
+            "FireSound"
+            {
+                "EffectName"                                           "Hero_Undying.Decay.Cast"
+                "Target"                                               "CASTER"
+            }
+            "RunScript"
+            {
+                "ScriptFile"                                           "abilities/undying_decay"
+                "Function"                                             "ApplyParticles"
+                "Target"                                               "POINT"
+                "particleRadius"                                       "particles/units/heroes/hero_undying/undying_decay.vpcf"
+            }
+            "ActOnTargets"
+            {
+                "Target"
+                {
+                    "Center"                                       "POINT"
+                    "Radius"                                       "%radius"
+                    "Teams"                                        "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                    "Types"                                        "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                }
+                "Action"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/undying_decay"
+                        "Function"                             "ScepterCheck"
+                        "Target"                               "POINT"
+                        "modifierAlly"                         "modifier_decay_bonus_intelligence_buff"
+                        "modifierEnemy"                        "modifier_decay_bonus_intelligence_steal"
+                        "modifierCounter"                      "modifier_decay_bonus_int_counter"
+                        "particleLink"                         "particles/undying_decay_fakeprojectile_glow_int.vpcf"
+                        "stacks"                               "%int_steal"
+                        "scepterstacks"                        "%int_steal_scepter"
+                    }
+                }
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_decay_bonus_intelligence_buff"
+            {
+                "Attributes"                                           "MODIFIER_ATTRIBUTE_MULTIPLE"
+                "IsHidden"                                             "1"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS"      "%int_steal"
+                }
+                "OnDestroy"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/undying_decay"
+                        "Function"                             "DecreaseModelSize"
+                        "modifierCounter"                      "modifier_decay_bonus_int_counter"
+                        "stacks"                               "%int_steal"
+                    }
+                }
+            }
+            "modifier_decay_bonus_intelligence_steal"
+            {
+                "Attributes"                                           "MODIFIER_ATTRIBUTE_MULTIPLE"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS"      "%int_steal_enemy"
+                }
+            }
+            "modifier_decay_bonus_intelligence_buff_scepter"
+            {
+                "Attributes"                                           "MODIFIER_ATTRIBUTE_MULTIPLE"
+                "IsHidden"                                             "1"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS"      "%int_steal_scepter"
+                }
+                "OnDestroy"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/undying_decay"
+                        "Function"                             "DecreaseModelSize"
+                        "modifierCounter"                      "modifier_decay_bonus_int_counter"
+                        "stacks"                               "%int_steal_scepter"
+                    }
+                }
+            }
+            "modifier_decay_bonus_intelligence_steal_scepter"
+            {
+                "Attributes"                                           "MODIFIER_ATTRIBUTE_MULTIPLE"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_STATS_INTELLECT_BONUS"      "%int_steal_enemy_scepter"
+                }
+            }
+            "modifier_decay_bonus_int_counter"
+            {
+                "EffectName"                                           "particles/undying_decay_intelligence_buff.vpcf"
+                "IsBuff"                                               "1"
+            }
+        }
+        "ReduxFlags"                                                           "dota_custom | doNotRandom | upgradeable"
+        "ReduxPerks"                                                           "skillshot | drain | undead"
+    }
+}

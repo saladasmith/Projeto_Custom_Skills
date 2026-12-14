@@ -1,0 +1,21 @@
+"DOTAAbilities"
+{
+    "necronomicon_warrior_last_will_lod"
+    {
+        "BaseClass"                                                            "necronomicon_warrior_last_will"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+
+        "MaxLevel"                                                             "4"
+        "AbilityValues"
+        {
+			"explosion"
+			{
+				"value" "600 800 1000 1200"
+			}
+        }
+
+		"ReduxPerks"                                                           "neutral"
+		"ReduxBans"                                                            "arc_warden_tempest_double"
+    }
+}

@@ -1,0 +1,164 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Elder Titan: Echo Stomp - requires Astral Spirit to work
+	//=================================================================================================================
+	"elder_titan_echo_stomp"
+	{
+		"ReduxFlags"		"physical | doNotRandom"
+		"ReduxPerks"		"physical | sleep | channeled"
+	}
+
+	//=================================================================================================================
+	// Elder Titan: Echo Stomp (Spirit Version)
+	//=================================================================================================================
+	"elder_titan_echo_stomp_spirit"
+	{
+		"ReduxFlags"		"doNotRandom"
+		"ReduxPerks"		"sleep | channeled"
+	}
+
+	//=================================================================================================================
+	// Elder Titan: Astral Spirit
+	//=================================================================================================================
+	"elder_titan_ancestral_spirit"
+	{
+		"ReduxFlags"        "mobility"
+		"ReduxPerks"        "mobility"
+	}
+
+	//=================================================================================================================
+	// Elder Titan: Return Spirit
+	//=================================================================================================================
+	"elder_titan_return_spirit"
+	{
+		"ReduxFlags"		"doNotRandom"
+	}
+
+	//=================================================================================================================
+	// Elder Titan: Return Spirit
+	//=================================================================================================================
+	"elder_titan_move_spirit"
+	{
+		"ReduxFlags"		"doNotRandom"
+	}
+
+	//=================================================================================================================
+	// Elder Titan: Natural Order
+	//=================================================================================================================
+	"elder_titan_natural_order"
+	{
+		"ReduxPerks"                    "aura | earth"
+		"ReduxCost"                     "30"
+	}
+
+	//=================================================================================================================
+	// Elder Titan: Natural Order Spirit
+	//=================================================================================================================
+	"elder_titan_natural_order_spirit"
+	{
+		"ReduxFlags"		"doNotRandom"
+		"ReduxPerks"		"aura | earth"
+	}
+
+	//=================================================================================================================
+	// Elder Titan: Earth Splitter
+	//=================================================================================================================
+	"elder_titan_earth_splitter"
+	{
+		"ReduxFlags"			"stun | physical"
+		"ReduxPerks"			"earth | skillshot | enemymoving | physical"
+	}
+
+	//=================================================================================================================
+	// Elder Titan: Momentum (current Innate)
+	//=================================================================================================================
+	"elder_titan_momentum"
+	{
+		"ReduxFlags"                                                           "tank"
+		"ReduxCost"                                                            "10"
+	}
+
+	//=================================================================================================================
+	// Elder Titan: Tip The Scales (old Innate)
+	//=================================================================================================================
+	"elder_titan_tip_the_scales"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_elder_titan_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"ReduxFlags"			"doNotRandom | support"
+		"ReduxPerks"			"earth | skillshot | enemymoving | physical | support"
+
+		"AbilityValues"
+		{
+			"damage_bonus"			"100 150 200 250"
+		}
+	}
+
+	"special_bonus_unique_elder_titan"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"		"elder_titan_ancestral_spirit"
+	}
+
+	"special_bonus_unique_elder_titan_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"		"elder_titan_echo_stomp"
+	}
+
+	"special_bonus_unique_elder_titan_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"		"elder_titan_earth_splitter"
+	}
+
+	"special_bonus_unique_elder_titan_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"		"elder_titan_echo_stomp"
+	}
+
+	"special_bonus_unique_elder_titan_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"		"elder_titan_natural_order"
+	}
+
+	"special_bonus_unique_elder_titan_bonus_spirit_speed"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"		"elder_titan_ancestral_spirit"
+	}
+
+	"special_bonus_unique_elder_titan_momentum_attack_speed"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"		"elder_titan_momentum"
+	}
+}

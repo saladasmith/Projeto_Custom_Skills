@@ -1,0 +1,17 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_str_survival"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/str_survival.lua"
+        "AbilityTextureName"                                                   "custom/str_survival"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "2.0 3.0 4.0 5.0"
+        }
+        "ReduxFlags"                                                           "tank"
+        "ReduxCost"                                                            "120"
+    }
+}

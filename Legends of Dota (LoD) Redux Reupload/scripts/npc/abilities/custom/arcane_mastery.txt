@@ -1,0 +1,94 @@
+"DOTAAbilities"
+{
+    "arcane_mastery"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityTextureName"                                                   "custom/custom_arcane_mastery"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "SpellDispellableType"                                                 "SPELL_DISPELLABLE_NO"
+
+        "AbilityCastPoint"                                                     "0.3"
+        "AbilityCooldown"                                                      "60"
+        "AbilityManaCost"                                                      "150"
+
+        "AbilityProcsMagicStick"                                               "1"
+
+        "precache"
+        {
+            "particle"                                                     "particles/custom_arcane_mastery/arcane_mastery_main.vpcf"
+            "particle"                                                     "particles/custom_arcane_mastery/arcane_mastery_phase.vpcf"
+            "particle"                                                     "particles/custom_arcane_mastery/status_effect_template.vpcf"
+            "particle"                                                     "particles/custom_arcane_mastery/arcane_mastery_kill_effect.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "duration" "30"
+            "spellDamageIncrease" "15 30 45"
+            "manaRegen" "2 3 4"
+            "cooldownReduction" "5 6 7"
+            "bonusMoveSpeed" "50"
+        }
+        "OnAbilityPhaseStart"
+        {
+            "FireEffect"
+            {
+                "EffectName"                                           "particles/custom_arcane_mastery/arcane_mastery_phase.vpcf"
+                "EffectAttachType"                                     "follow_origin"
+            }
+            //"FireSound"
+            //{
+                //"EffectName"                                           "Custom.Arcane_Mastery_Phase"
+                //"Target"                                               "CASTER"
+            //}
+        }
+        "OnSpellStart"
+        {
+            "RunScript"
+            {
+                "ScriptFile"                                           "abilities/arcane_mastery.lua"
+                "Function"                                             "onSpellStart"
+            }
+            //"FireSound"
+            //{
+                //"EffectName"                                           "Custom.Arcane_Mastery"
+                //"Target"                                               "CASTER"
+            //}
+        }
+        "Modifiers"
+        {
+            "modifier_custom_arcane_mastery"
+            {
+                "Passive"                                              "0"
+                "IsHidden"                                             "0"
+                "IsPurgable"                                           "0"
+                "EffectName"                                           "particles/custom_arcane_mastery/arcane_mastery_main.vpcf"
+                "EffectAttachtype"                                     "follow_origin"
+                "StatusEffectName"                                     "particles/custom_arcane_mastery/status_effect_template.vpcf"
+                "StatusEffectPriority"                                 "15"
+                "Duration"                                             "%duration"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE"   "%spellDamageIncrease"
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT"   "%bonusMoveSpeed"
+                    "MODIFIER_PROPERTY_MANA_REGEN_TOTAL_PERCENTAGE""%manaRegen"
+                }
+                "OnHeroKilled"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/arcane_mastery.lua"
+                        "Function"                             "onHeroKill"
+                    }
+                    "FireEffect"
+                    {
+                        "EffectName"                           "particles/custom_arcane_mastery/arcane_mastery_kill_effect.vpcf"
+                        "EffectAttachType"                     "follow_origin"
+                    }
+                }
+            }
+        }
+        "ReduxCost"                                                            "20"
+    }
+}

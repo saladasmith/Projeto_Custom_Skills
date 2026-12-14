@@ -1,0 +1,37 @@
+"DOTAAbilities"
+{
+    "dragon_knight_dragon_blood_OP"
+    {
+        "BaseClass"                                                            "dragon_knight_dragon_blood"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/dragon_knight_dragon_blood_OP"
+
+        "MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+        "AbilityValues"
+		{
+			"health_regen"
+			{
+				"value"							"4"
+				"hero_levelup"					"+1"
+				"special_bonus_unique_dragon_knight" "+12"
+			}
+			"armor"
+			{
+				"value"							"4"
+				"hero_levelup"					"+1"
+				"special_bonus_unique_dragon_knight" "+12"
+			}
+			"regen_and_armor_multiplier_during_dragon_form"
+			{
+				"value"							"50"
+			}
+		}
+
+        "ReduxFlags"                                                           "tank | doNotRandom"
+        "ReduxPerks"                                                           "blood | dragon"
+        "ReduxCost"                                                            "120"
+        "ReduxBans"                                                            "dragon_knight_dragon_blood"
+    }
+}

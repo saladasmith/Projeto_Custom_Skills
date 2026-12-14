@@ -1,0 +1,36 @@
+"DOTAAbilities"
+{
+    "angel_arena_summon_hawk"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+        "AbilityTextureName"                                                   "custom/angel_arena_summon_hawk"
+
+        "ReduxFlags"                                                           "summon | wtfAutoBan"
+        "ReduxPerks"                                                           "summon_non_ult | undead"
+        "ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // sitting in fountain and lag
+
+        "AbilityCooldown"                                                      "40.0"
+        "AbilityCastPoint"                                                     "0.0"
+        "AbilityManaCost"                                                      "100"
+
+        "AbilityValues"
+        {
+            "duration" "180.0"
+            "bonus_damage" "30 45 60 75"
+            "bonus_armor" "10 15 20 25"
+        }
+        "precache"
+        {
+            "model" "models/heroes/beastmaster/beastmaster_bird.vmdl"
+        }
+        "OnSpellStart"
+        {
+            "RunScript"
+            {
+                "ScriptFile"                                           "abilities/angel_arena_reborn/summon_hawk.lua"
+                "Function"                                             "SpawnHawk"
+            }
+        }
+    }
+}

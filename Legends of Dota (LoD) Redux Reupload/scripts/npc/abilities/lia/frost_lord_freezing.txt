@@ -1,0 +1,73 @@
+"DOTAAbilities"
+{
+    "frost_lord_freezing"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityTextureName"                                                   "custom/frost_lord_freezing"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "AbilityDamage"                                                        "75 100 125 150"
+
+        "precache"
+        {
+            "particle"                                                     "particles/units/heroes/hero_crystalmaiden/maiden_frostbite.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "freezing_chance" "12 18 24 30"
+            "stun_hero_duration" "0.45 0.50 0.55 0.60"
+        }
+        "Modifiers"
+        {
+            "modifier_frost_lord_freezing"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "OnAttacked"
+                {
+                    "Random"
+                    {
+                        "Chance"                               "%freezing_chance"
+                        "PseudoRandom"                         "DOTA_PSEUDO_RANDOM_FACELESS_BASH"
+                        "OnSuccess"
+                        {
+                            "FireSound"
+                            {
+                                "EffectName"           "hero_Crystal.frostbite"
+                                "Target"               "ATTACKER"
+                            }
+                            "ApplyModifier"
+                            {
+                                "ModifierName"         "modifier_frost_lord_freezing_block"
+                                "Target"               "ATTACKER"
+                                "Duration"             "%stun_hero_duration"
+                            }
+                            "Damage"
+                            {
+                                "Target"               "ATTACKER"
+                                "Type"                 "DAMAGE_TYPE_MAGICAL"
+                                "Damage"               "%AbilityDamage"
+                            }
+                        }
+                    }
+                }
+            }
+            "modifier_frost_lord_freezing_block"
+            {
+                "IsDebuff"                                         "1"
+                "IsStunDebuff"                                     "1"
+                "IsPurgable"                                       "1"
+                "EffectName"                                           "particles/units/heroes/hero_crystalmaiden/maiden_frostbite_buff.vpcf"
+                "States"
+                {
+                    "MODIFIER_STATE_STUNNED"                       "MODIFIER_STATE_VALUE_ENABLED"
+                    "MODIFIER_STATE_FROZEN"                        "MODIFIER_STATE_VALUE_ENABLED"
+                }
+            }
+        }
+        "ReduxFlags"                                                           "tank"
+        "ReduxPerks"                                                           "ice"
+        "ReduxCost"                                                            "40"
+    }
+}

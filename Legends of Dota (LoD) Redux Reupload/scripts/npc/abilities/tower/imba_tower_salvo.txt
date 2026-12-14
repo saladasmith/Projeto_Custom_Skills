@@ -1,0 +1,54 @@
+"DOTAAbilities"
+{
+    "imba_tower_salvo" // Cannon Tower
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/imba_tower_salvo"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "as_slow" "-50"
+            "salvo_dmg" "100 150 200"
+            "salvo_aoe"
+			{
+				"value"			"250 300 350"
+				"affected_by_aoe_increase"	"1"
+			}
+        }
+
+        "precache"
+        {
+            "particle"                                         "particles/ambient/tower_salvo_explosion.vpcf"
+        }
+
+        "Modifiers"
+        {
+            "modifier_imba_tower_salvo"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "OnAttackLanded"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/tower_abilities.lua"
+                        "Function"                             "Cannon"
+                        "particle_explosion"                   "particles/ambient/tower_salvo_explosion.vpcf"
+                    }
+                }
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT" "%as_slow"
+                }
+            }
+        }
+
+        "ReduxFlags"                                                           "aoe_attack | attack_modifier"
+        "ReduxPerks"                                                           "attack_modifier | explosive"
+        "ReduxCost"                                                            "120"
+    }
+}

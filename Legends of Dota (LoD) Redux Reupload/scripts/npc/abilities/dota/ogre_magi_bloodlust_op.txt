@@ -1,0 +1,44 @@
+"DOTAAbilities"
+{
+    "ogre_magi_bloodlust_op"
+    {
+        "BaseClass"                    	"ogre_magi_bloodlust"
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_BUILDING"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ALLIES_YES"
+        "AbilityTextureName"            "custom/ogre_magi_bloodlust_op"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "AbilityCastRange"              "650"
+        "AbilityCastPoint"              "0.01" // this needs to be improved
+        "AbilityCooldown"               "20 18 16 14"
+        "AbilityManaCost"               "40 50 60 70"
+
+        "AbilityValues"
+		{
+			"modelscale"				"35.0" // this needs to be improved
+			"bonus_movement_speed"		"15 20 25 30" // this needs to be improved
+			"bonus_attack_speed" // this needs to be improved
+			{
+				"value"					"40 70 100 130"
+				"special_bonus_unique_ogre_magi" "+20"
+			}
+			"self_bonus" // this needs to be improved
+			{
+				"value"					"60 90 120 150"
+				"special_bonus_unique_ogre_magi" "+35"
+			}
+			"duration"					"90" // this needs to be improved
+			"multicast_bloodlust_aoe"
+			{
+				"value"						"700"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+
+        "ReduxFlags"                                                           "support"
+        "ReduxPerks"                                                           "support | rage | blood"
+        "ReduxCost"                                                            "120"
+    }
+}

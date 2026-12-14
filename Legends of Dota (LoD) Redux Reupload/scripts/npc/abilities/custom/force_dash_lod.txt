@@ -1,0 +1,81 @@
+"DOTAAbilities"
+{
+    "force_dash_lod"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"                                                "DOTA_UNIT_TARGET_TEAM_BOTH"
+        "AbilityUnitTargetType"                                                "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"                                               "DOTA_UNIT_TARGET_FLAG_NOT_MAGIC_IMMUNE_ALLIES"
+        "AbilityTextureName"                                                   "custom/force_dash_lod"
+        "AbilityCooldown"                                                      "16 14 12 10"
+        "AbilityManaCost"                                                      "100"
+        "AbilityCastRange"                                                     "650 800 950 1100"
+        "AbilityCastPoint"                                                     "0.01"
+        "precache"
+        {
+            "particle"                                                     "particles/status_fx/status_effect_forcestaff.vpcf"
+            "sound"                                                        "sounds/items/force_staff.vsnd"
+        }
+        "AbilityValues"
+        {
+            "distance" "600"
+            "duration" "0.5"
+        }
+        "OnSpellStart"
+        {
+            "FireSound"
+            {
+                "EffectName"                                           "DOTA_Item.ForceStaff.Activate"
+                "Target"                                               "TARGET"
+            }
+            "RunScript"
+            {
+                "ScriptFile"                                           "abilities/force_dash_lod.lua"
+                "Function"                                             "ForceDash"
+                "modifier"                                             "modifier_force_dash"
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_force_dash"
+            {
+                "IsHidden"                                             "1"
+                "EffectName"                                           "particles/force_dash/force_dash.vpcf"
+                "EffectAttachType"                                     "follow_origin"
+                "StatusEffectName"                                     "particles/status_fx/status_effect_forcestaff.vpcf"
+                "StatusEffectPriority"                                 "10"
+                "OverrideAnimation"                                    "ACT_DOTA_FLAIL"
+                "OnCreated"
+                {
+                    "ApplyMotionController"
+                    {
+                        "Target"
+                        {
+                            "Center"                       "TARGET"
+                            "Flags"                        "DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                        }
+                        "ScriptFile"                           "abilities/force_dash_lod.lua"
+                        "HorizontalControlFunction"            "ForceMotion"
+                    }
+                    "DestroyTrees"
+                    {
+                        "Target"                               "TARGET"
+                        "Radius"                               "150"
+                    }
+                }
+                "ThinkInterval"                                        "0.05"
+                "OnIntervalThink"
+                {
+                    "DestroyTrees"
+                    {
+                        "Target"                               "TARGET"
+                        "Radius"                               "150"
+                    }
+                }
+            }
+        }
+        "ReduxFlags"                                                           "mobility | support"
+        "ReduxPerks"                                                           "mobility | enemymoving | support"
+    }
+}

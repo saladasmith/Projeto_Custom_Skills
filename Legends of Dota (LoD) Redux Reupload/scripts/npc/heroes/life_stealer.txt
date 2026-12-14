@@ -1,0 +1,233 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Lifestealer: Rage
+	//=================================================================================================================
+	"life_stealer_rage"
+	{
+		"ReduxPerks"			"rage"
+		"ReduxCost"				"20"
+	}
+
+	//=================================================================================================================
+	// Lifestealer: Unfettered Fury
+	//=================================================================================================================
+	"life_stealer_unfettered"
+	{
+		"ReduxPerks"			"rage"
+		"ReduxCost"				"10"
+
+		"AbilityValues"
+		{
+			"duration"
+			{
+				"value"				"4.0 5.0 6.0 7.0"
+				"special_bonus_unique_lifestealer"	"+1.0"
+			}
+			"magic_resist"
+			{
+				"value"			"60 65 70 75"
+			}
+			"status_resist"
+			{
+				"value"			"60 65 70 75"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Lifestealer: Feast
+	//=================================================================================================================
+	"life_stealer_feast"
+	{
+		"ReduxFlags"					"attack_modifier | physical"
+		"ReduxPerks"					"attack_modifier | physical | blood | undead"
+		"ReduxCost"						"80"
+		"ReduxBans"						"holdout_multishot | life_stealer_feast_melee"
+	}
+
+	//=================================================================================================================
+	// Lifestealer: Open Wounds
+	//=================================================================================================================
+	"life_stealer_open_wounds"
+	{
+		"ReduxFlags"		"support"
+		"ReduxPerks"		"support | blood"
+	}
+
+	//=================================================================================================================
+	// Lifestealer: Ghoul Frenzy (current Innate)
+	//=================================================================================================================
+	"life_stealer_ghoul_frenzy"
+	{
+		"ReduxPerks"                                                           "rage | undead"
+		"ReduxCost"                                                            "10"
+	}
+
+	//=================================================================================================================
+	// Lifestealer: Infest
+	//=================================================================================================================
+	"life_stealer_infest"
+	{
+		"ReduxFlags"		"instant_attacks | mobility | support | upgradeable"
+		"ReduxPerks"		"blood | mobility | support"
+		"ReduxCost"			"20"
+		"ReduxBans"			"nyx_assassin_burrow | nyx_assassin_burrow_redux"
+	}
+
+	//=================================================================================================================
+	// Naix: Assimilate ( scepter ability )
+	//=================================================================================================================
+	"life_stealer_assimilate"
+	{
+		"ReduxFlags"                    "support | doNotRandom"
+		"ReduxPerks"                    "support | undead"
+		"ReduxCost"                     "10"
+
+		"MaxLevel"						"4"
+		"AbilityCastRange"				"150 250 350 450"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCooldown"				"50"
+		"AbilityManaCost"				"50"
+		"AbilityValues"
+		{
+			"damage"
+			{
+				"value" "300 350 400 450"
+			}
+			"radius"
+			{
+				"value" "700"
+			}
+			"order_lock_duration"
+			{
+				"value" "2"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Lifestealer: Assimilate Eject
+	//=================================================================================================================
+	"life_stealer_assimilate_eject"
+	{
+		"ReduxFlags"                    "support | doNotRandom"
+
+		"AbilityValues"
+		{
+			"damage_tooltip"
+			{
+				"value" "300 350 400 450"
+			}
+			"radius_tooltip"
+			{
+				"value" "700"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Lifestealer: Consume
+	//=================================================================================================================
+	"life_stealer_consume"
+	{
+		"ReduxFlags"		"doNotRandom"
+	}
+
+	//=================================================================================================================
+	// Lifestealer: Control
+	//=================================================================================================================
+	"life_stealer_control"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_UNRESTRICTED | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+
+		"ReduxFlags"		"doNotRandom"
+	}
+
+	//=================================================================================================================
+	// Life Stealer: Corpse Eater (old Facet)
+	//=================================================================================================================
+	"life_stealer_corpse_eater"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"            "custom/npc_dota_hero_life_stealer_perk"
+
+		"MaxLevel"						"4"
+
+		"ReduxPerks"                    "undead"
+		"ReduxCost"                     "10"
+
+		"AbilityValues"
+		{
+			"bonus_hp_per_hero"			"15 20 25 30"
+			"bonus_hp_per_creep"		"1"
+		}
+
+	}
+
+	"special_bonus_unique_lifestealer"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"
+		{
+			"1"	"life_stealer_rage"
+			"2"	"life_stealer_unfettered"
+		}
+	}
+
+	"special_bonus_unique_lifestealer_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"life_stealer_feast"
+	}
+
+	"special_bonus_unique_lifestealer_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"life_stealer_open_wounds"
+	}
+
+	"special_bonus_unique_lifestealer_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"life_stealer_open_wounds"
+	}
+
+	"special_bonus_unique_lifestealer_infest_target_bonus"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			 "life_stealer_infest"
+	}
+	"special_bonus_unique_lifestealer_infest_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			 "life_stealer_infest"
+	}
+	"special_bonus_unique_lifestealer_rage_movespeed"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"life_stealer_rage"
+	}
+	
+}

@@ -1,0 +1,62 @@
+"DOTAAbilities" {
+	"mega_omni_slash"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "juggernaut_omni_slash"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PHYSICAL"
+        "SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+
+        "MaxLevel"                      "1"
+        "RequiredLevel"                 "24"
+
+        "ReduxFlags"                    "physical"
+        "ReduxPerks"                    "blades | physical"
+        "ReduxCost"                     "120"
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.3"
+
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "350"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+			"attack_rate_multiplier"	"7" // this needs to be improved
+			"bonus_damage"				"35"
+			"bonus_attack_speed"				"40"
+			"duration"
+			{
+				"value"					"3.5"
+				"special_bonus_unique_juggernaut_omnislash_duration"			"+1"
+			}
+			"omni_slash_radius" // this needs to be global
+			{
+				"value"		"30000"
+				"affected_by_aoe_increase"	"1"
+			}
+			"AbilityCastRange"
+			{
+				"value"					"450"
+			}
+			"dispel"
+			{
+				"value"		"0"
+			}
+            "AbilityCooldown" // this needs to be improved
+			{
+				"value"			"60"
+			}
+        }
+    }
+}

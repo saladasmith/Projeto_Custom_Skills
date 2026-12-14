@@ -1,0 +1,31 @@
+"DOTAAbilities"
+{
+	"windrunner_gale_force_op"
+	{
+        "BaseClass"                                                            "windrunner_gale_force"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_VECTOR_TARGETING"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+
+		"MaxLevel"						"4"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCastRange"				"0" // global
+		"AbilityCooldown"				"20 18 16 14"
+		"AbilityManaCost"				"125"
+		"AbilityValues"
+		{
+			"duration"			"4 5 6 7"
+			"wind_strength"		"400"
+			"radius"
+			{
+				"value"		"1800 2800 3800 4800"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+
+        "ReduxPerks"                                                           "enemymoving | ranger | nature"
+        "ReduxCost"                                                            "120"
+        "ReduxBans"                                                            "windrunner_gale_force"
+	}
+
+}

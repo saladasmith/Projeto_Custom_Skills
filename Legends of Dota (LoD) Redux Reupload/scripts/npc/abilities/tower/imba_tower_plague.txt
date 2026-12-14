@@ -1,0 +1,36 @@
+"DOTAAbilities"
+{
+    "imba_tower_plague"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/tower_rot"
+        "AbilityCastRange"                                                     "%aura_radius"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "ScriptFile"                                                           "abilities/dota_imba/tower_abilities"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "damage_per_second" "40 60 80"
+            "ms_slow" "-20 -25 -30"
+            "as_slow" "-20 -25 -30"
+            "aura_radius"
+			{
+				"value"			"700"
+				"affected_by_aoe_increase"	"1"
+			}
+            "tick_rate" "0.5"
+            "additional_slow_per_protective" "-3"
+        }
+
+        "precache"
+        {
+            "particle"                                      "particles/units/heroes/hero_pudge/pudge_rot.vpcf"
+        }
+
+        "ReduxPerks"                                                           "aura | undead"
+        "ReduxCost"                                                            "120"
+    }
+}

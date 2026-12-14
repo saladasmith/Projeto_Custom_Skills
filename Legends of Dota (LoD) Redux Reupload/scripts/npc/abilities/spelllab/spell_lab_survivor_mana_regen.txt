@@ -1,0 +1,17 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_mana_regen"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/mana_regen.lua"
+        "AbilityTextureName"                                                   "custom/survivor_mana_regen"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "1 2 3 4"
+        }
+        "ReduxFlags"                                                           "mana"
+        "ReduxCost"                                                            "120"
+    }
+}

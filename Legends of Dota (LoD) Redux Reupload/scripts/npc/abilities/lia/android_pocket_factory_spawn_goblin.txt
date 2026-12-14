@@ -1,0 +1,31 @@
+"DOTAAbilities" {
+	"android_pocket_factory_spawn_goblin" {
+		"BaseClass" "ability_datadriven"
+		"AbilityTextureName" "rattletrap_power_cogs"
+		"MaxLevel" "3"
+		"AbilityBehavior" "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityCooldown" "2.0"
+
+		"ReduxFlags" "doNotRandom"
+
+		"AbilityValues"
+        {
+            "goblin_duration" "30"
+            "spawn_ratio" "2.0"
+        }
+
+		"Modifiers" {
+			"modifier_spawn_goblin" {
+				"Passive" "1"
+				"IsHidden" "1"
+
+				"OnCreated" {
+					"RunScript" {
+						"ScriptFile" "abilities/life_in_arena/pocketfactory.lua"
+						"Function" "StartGoblinSpawn"
+					}
+				}
+			}
+		}
+	}
+}

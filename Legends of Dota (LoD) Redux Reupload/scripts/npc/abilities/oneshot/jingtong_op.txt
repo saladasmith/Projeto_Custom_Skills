@@ -1,0 +1,16 @@
+"DOTAAbilities"
+{
+    "jingtong_op"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityTextureName"                                                   "custom/jingtong_op"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "ScriptFile"                                                           "abilities/jingtong_op.lua"
+        "AbilityValues"
+        {
+            "reduce" "15 25 35 45" // stacks with Octarine Core
+        }
+        "ReduxCost"                                                            "120"
+        "ReduxFlags"                                                           "cooldown"
+    }
+}

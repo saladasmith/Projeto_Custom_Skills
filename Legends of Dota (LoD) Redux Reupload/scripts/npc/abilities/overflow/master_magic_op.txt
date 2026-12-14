@@ -1,0 +1,29 @@
+"DOTAAbilities"
+{
+    "master_magic_op"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/overflow/master_magic/ability_op.lua"
+        "AbilityTextureName"                                                   "custom/master_magic_op"
+        "AbilityCooldown"                                                      "20"
+        "AbilityManaCost"                                                      "50"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_DONT_CANCEL_MOVEMENT"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "HasScepterUpgrade"                                                    "1"
+
+        "AbilityValues"
+        {
+            "stacks" "2 3 4"
+            "chance_scepter" "40"
+            "duration" "60.0"
+        }
+
+        "precache"
+        {
+            "particle"                                                     "particles/master_magic.vpcf"
+        }
+
+        "ReduxCost"                                                            "120"
+        "ReduxFlags"                                                           "cooldown"
+    }
+}

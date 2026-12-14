@@ -1,0 +1,30 @@
+"DOTAAbilities"
+{
+    "imba_tower_machinegun"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "gyrocopter_skyhigh_flak_cannon"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        //"IsBreakable"                                                          "0" // needs recoding in lua
+
+        "AbilityValues"
+        {
+            "bonus_as" "100 150 200"
+        }
+        "Modifiers"
+        {
+            "modifier_imba_tower_machinegun"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT" "%bonus_as"
+                }
+            }
+        }
+
+        "ReduxCost"                                                            "60"
+    }
+}

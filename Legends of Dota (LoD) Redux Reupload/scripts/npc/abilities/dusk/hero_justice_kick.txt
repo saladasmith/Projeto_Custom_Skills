@@ -1,0 +1,54 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// HERO: Justice Kick
+	//=====================================================================================================
+	"hero_justice_kick"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/dusk/hero_justice_kick"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_NONE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityTextureName"			"custom/hero_justice_kick"
+		"AnimationPlaybackRate"			"1.4"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_5"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"150"
+		"AbilityCastPoint"				"0.3"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"8 7 6 5"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "damage" "90 120 150 180"
+            "distance" "475"
+            "slow" "-100"
+            "duration" "1"
+        }
+		
+		"precache"
+		{
+			"soundfile" "soundevents/hero_hero.vsndevts"
+			"particle" "particles/units/heroes/hero_hero/hero_justice_kick.vpcf"
+			"particle" "particles/units/heroes/hero_hero/one_punch_mega_crit.vpcf"
+		}
+
+		"ReduxPerks"	"enemymoving"
+		"ReduxFlags"	""
+	}
+}

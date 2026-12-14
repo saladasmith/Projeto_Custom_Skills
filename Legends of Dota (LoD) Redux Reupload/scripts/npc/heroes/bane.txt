@@ -1,0 +1,115 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Bane: Enfeeble
+	//=================================================================================================================
+	"bane_enfeeble"
+	{
+		"ReduxPerks"                                "demon"
+	}
+
+	//=================================================================================================================
+	// Bane: Brain Sap
+	//=================================================================================================================
+	"bane_brain_sap"
+	{
+		"ReduxPerks"                                "demon | drain"
+	}
+
+	//=================================================================================================================
+	// Bane: Fiend's Grip
+	//=================================================================================================================
+	"bane_fiends_grip"
+	{
+		"ReduxFlags"                                "upgradeable | stun | mana"
+		"ReduxPerks"                                "channeled | demon | drain"
+		"ReduxBans"                                 "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // long bkb piercing stun
+		"ReduxCost"                                 "30"
+	}
+
+	//=================================================================================================================
+	// Bane: Nightmare
+	//=================================================================================================================
+	"bane_nightmare"
+	{
+		"ReduxFlags"                                "stun | support"
+		"ReduxPerks"                                "demon | sleep | enemymoving | support"
+		"ReduxBans"                                 "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // trolling and semi-invulnerability
+		"ReduxCost"                                 "10" // any dmg from the caster (attack or spell) does not interrupt the sleep, otherwise 0
+	}
+
+	//=================================================================================================================
+	// Bane: Ichor of Nyctasha (current Innate)
+	//=================================================================================================================
+	"bane_ichor_of_nyctasha"
+	{
+		"AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "demon"
+		"ReduxCost"                                                            "40" // works on any hero + debuff amp is very powerful
+	}
+
+	"special_bonus_unique_bane_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "bane_brain_sap"
+	}
+
+	"special_bonus_unique_bane_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "bane_fiends_grip"
+	}
+
+	"special_bonus_unique_bane_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "bane_nightmare"
+	}
+
+	"special_bonus_unique_bane_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "bane_brain_sap"
+	}
+
+	"special_bonus_unique_bane_9"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "bane_fiends_grip"
+	}
+
+	"special_bonus_unique_bane_10"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "bane_enfeeble"
+	}
+
+	"special_bonus_unique_bane_11"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"         "bane_enfeeble"
+	}
+}

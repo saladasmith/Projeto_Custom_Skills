@@ -1,0 +1,51 @@
+"DOTAAbilities"
+{
+    "imba_tower_mana_flare"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/mana_flare"
+        "AbilityCastRange"                                                     "%burn_aoe"
+        "AbilityCooldown"                                                      "6 5 4"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "burn_aoe"
+            {
+                "value"			"800 1000 1200"
+                "affected_by_aoe_increase"	"1"
+            }
+            "burn_pct" "20 25 30"
+        }
+
+        "precache"
+        {
+            "particle"                                                     "particles/units/heroes/hero_nyx_assassin/nyx_assassin_mana_burn.vpcf"
+        }
+
+        "Modifiers"
+        {
+            "modifier_imba_tower_mana_flare"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "ThinkInterval"                                        "0.5"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/tower_abilities.lua"
+                        "Function"                             "ManaFlare"
+                        "particle_burn"                        "particles/units/heroes/hero_nyx_assassin/nyx_assassin_mana_burn.vpcf"
+                        "sound_burn"                           "Hero_NyxAssassin.ManaBurn.Target"
+                    }
+                }
+            }
+        }
+
+        "ReduxFlags"                                                           "mana"
+        "ReduxCost"                                                            "120"
+    }
+}

@@ -1,0 +1,40 @@
+"DOTAAbilities"
+{
+    "spell_lab_symbiotic"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/symbiotic/ability.lua"
+        "AbilityTextureName"                                                   "custom/spell_lab_symbiotic"
+        "AbilityCooldown"                                                      "15.0 10.0 5.0"
+        "AbilityManaCost"                                                      "0"
+        "AbilityCastRange"                                                     "250"
+        "AbilityCastPoint"                                                     "0.2"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"                                                "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityUnitTargetType"                                                "DOTA_UNIT_TARGET_HERO"
+        "SpellImmunityType"                                                    "SPELL_IMMUNITY_ENEMIES_YES"
+        "HasScepterUpgrade"                                                    "1"
+        "AbilityValues"
+        {
+            "bonus" "0"
+            "mana_regen" "100 200 300"
+            "vis_duration" "2.0 1.0 0.0"
+            "magic_armor" "-5"
+            "physical_armor" "-2.0"
+            "update_rate" "0.03"
+            "range_scepter" "3000"
+            "stat_scepter" "5"
+        }
+
+        "precache"
+        {
+            "particle"                                                     "particles/spell_lab/symbiotic_overhead.vpcf"
+        }
+
+        "ReduxFlags"                                                           "upgradeable | support | mobility | doNotRandom"
+        "ReduxBans"                                                            "storm_spirit_ball_lightning | life_stealer_assimilate | terrorblade_sunder"
+        "ReduxPerks"                                                           "support | mobility"
+        "ReduxCost"                                                            "40"
+    }
+}

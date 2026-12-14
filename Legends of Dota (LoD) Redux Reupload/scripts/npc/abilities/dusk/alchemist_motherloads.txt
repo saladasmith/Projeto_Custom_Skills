@@ -1,0 +1,78 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// ALCHEMIST: Motherloads!
+	//=====================================================================================================
+	"alchemist_motherloads"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+		"AbilityTextureName"			"custom/alchemist_motherloads"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"250"
+		"AbilityCastPoint"				"0.3"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"60 50 40"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "percent" "200 250 300"
+            "duration" "25"
+        }
+		
+		"precache"
+		{
+			"particle" "particles/items2_fx/hand_of_midas.vpcf"
+			"particle" "particles/status_fx/status_effect_alchemist_gold_armor.vpcf"
+			"particle" "particles/units/heroes/hero_alchemist/alchemist_lasthit_coins.vpcf"
+			"particle" "particles/units/heroes/hero_alchemist/alchemist_lasthit_msg_gold.vpcf"
+		}
+			
+		"OnSpellStart"
+		{
+			"ApplyModifier"
+			{
+				"ModifierName" "alchemist_motherloads_bonus_gold_mod"
+				"Target" "TARGET"
+			}
+		}
+		
+		"Modifiers"
+		{
+			"alchemist_motherloads_bonus_gold_mod"
+			{
+				"IsBuff"                                               "1"
+				"IsPurgable"                                           "0"
+				
+				"Duration" "%duration"
+				"OnKill"
+				{
+					"RunScript"
+					{
+						"ScriptFile" "abilities/dusk/alchemist_abilities.lua"
+						"Function" "alchemist_multiply_gold_tgt"
+						"gold" "%percent"
+					}
+				}
+			}
+		}
+
+		"ReduxFlags"	"support"
+		"ReduxPerks"	"gold | support"
+	}
+}

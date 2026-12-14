@@ -1,0 +1,19 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_life_steal"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/life_steal.lua"
+        "AbilityTextureName"                                                   "custom/survival_life_steal"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "2 5 8 11"
+        }
+
+        "ReduxFlags"                                                           "attack_modifier"
+        "ReduxPerks"                                                           "attack_modifier"
+        "ReduxCost"                                                            "120"
+    }
+}

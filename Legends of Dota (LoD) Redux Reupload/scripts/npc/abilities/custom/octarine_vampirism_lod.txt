@@ -1,0 +1,22 @@
+"DOTAAbilities"
+{
+    "octarine_vampirism_lod"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_AURA | DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitTargetTeam"                                                "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+        "AbilityTextureName"                                                   "custom/octarine_vampirism_lod"
+        "ScriptFile"                                                           "abilities/octarine_vampirism_lod.lua"
+        "AbilityValues"
+        {
+            "hero_lifesteal" "15 20 25 30"
+            "radius"
+            {
+                "value"			"1200"
+                "affected_by_aoe_increase"	"1"
+            }
+        }
+        "ReduxFlags"                                                           "lifesteal | support"
+        "ReduxPerks"                                                           "support | aura"
+    }
+}

@@ -1,0 +1,49 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// ALEXANDER: Soulseal
+	//=====================================================================================================
+	"alexander_soulseal"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/dusk/alexander_soulseal"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_1"
+		"AbilityTextureName"			"custom/alexander_soulseal"
+		"ReduxPerks"					"light | silence"
+		"ReduxFlags"					"disarm_break | silence"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"700"
+		"AbilityCastPoint"				"0.3"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"12"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"80"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "4 5 6 7"
+            "slow" "-35 -45 -55 -65"
+        }
+		
+		"precache"
+		{
+			"particle" "particles/test_particle/channel_field_1.vpcf"
+			"particle" "particles/generic_gameplay/generic_silenced.vpcf"
+			"particle" "particles/units/heroes/hero_alexander/soulseal.vpcf"
+			"soundfile" "soundevents/hero_alexander.vsndevts"
+		}
+	}
+}

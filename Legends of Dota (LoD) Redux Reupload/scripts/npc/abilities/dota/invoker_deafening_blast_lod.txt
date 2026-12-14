@@ -1,0 +1,43 @@
+"DOTAAbilities"
+{
+	"invoker_deafening_blast_lod"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"abilities/deafening_blast"
+		"AbilityTextureName"		"invoker_deafening_blast"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitTargetTeam"		"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"		"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"		"DAMAGE_TYPE_MAGICAL"
+
+		"SpellDispellableType"		"SPELL_DISPELLABLE_YES_STRONG"
+		
+		"AbilityCastRange"			"1000"
+		"AbilityManaCost"			"200"
+		"AbilityCooldown"			"40"
+		"AbilityCastPoint"			"0"
+
+		"precache"
+		{
+			"particle"  "particles/status_fx/status_effect_frost.vpcf"
+			"particle"  "particles/units/heroes/hero_invoker/invoker_deafening_blast.vpcf"
+			"particle"  "particles/units/heroes/hero_invoker/invoker_deafening_blast_knockback_debuff.vpcf"
+			"particle"  "particles/units/heroes/hero_invoker/invoker_deafening_blast_disarm_debuff.vpcf"
+		}
+
+		"AbilityValues"
+        {
+            "travel_distance" "1000"
+            "travel_speed" "1100"
+            "radius_start" "175"
+            "radius_end" "225"
+            "end_vision_duration" "1.75"
+            "damage" "40 120 200 280"
+            "knockback_duration" "0.25 0.75 1.25 1.75"
+            "disarm_duration" "1.0 2.0 3.0 4.0"
+            "tree_radius" "100"
+        }
+		"ReduxFlags"		"disarm_break"
+		"ReduxPerks"		"skillshot"
+	}
+}

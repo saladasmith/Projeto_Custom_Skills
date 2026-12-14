@@ -1,0 +1,20 @@
+"DOTAAbilities"
+{
+    "kret_lust_for_life"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/life_in_arena/kret_lust_for_life"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/kret_lust_for_life"
+
+        "AbilityValues"
+        {
+            "intellect_sacrifice" "0"
+            "tolltip" "2"
+            "health_regen_percent" "0.04 0.06 0.08 0.10"
+        }
+
+        "ReduxFlags"                                                           "tank"
+        "ReduxCost"                                                            "30"
+    }
+}

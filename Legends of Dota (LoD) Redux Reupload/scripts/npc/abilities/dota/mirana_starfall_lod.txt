@@ -1,0 +1,90 @@
+"DOTAAbilities"
+{
+    "mirana_starfall_lod"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"                                                    "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityTextureName"                                                   "mirana_starfall"
+
+        "precache"
+        {
+            "particle"                                                         "particles/units/heroes/hero_mirana/mirana_starfall_circle.vpcf"
+        }
+
+        "AbilityCastPoint"                                                     "0.4"
+        "AbilityCooldown"                                                      "12.0 11.0 10.0 9.0"
+        "AbilityDamage"                                                        "75 150 225 300"
+        "AbilityManaCost"                                                      "80 90 100 110"
+        "AbilityCastAnimation"                                                 "ACT_DOTA_CAST_ABILITY_1"
+
+        "AbilityValues"
+        {
+            "starfall_radius"
+            {
+                "value"                                                        "675"
+                "affected_by_aoe_increase"                                     "1"
+            }
+            "starfall_secondary_radius"
+            {
+                "value"                                                        "675"
+                "affected_by_aoe_increase"                                     "1"
+            }
+            "starfall_delay"                                                   "0.57" // visual thing
+            "secondary_starfall_delay"                                         "0.8"
+            "starfall_secondary_damage_pct"                                    "0.75"
+            "starfall_secondary_targets"                                       "1"
+            "scepter_interval"                                                 "8.0"
+        }
+        "OnSpellStart"
+        {
+            "RunScript"
+            {
+                "ScriptFile"                                           "abilities/mirana_starfall_lod.lua"
+                "Function"                                             "Starfall"
+                "ambient_sound"                                        "Ability.Starfall"
+                "hit_sound"                                            "Ability.StarfallImpact"
+                "ambient_particle"                                     "particles/units/heroes/hero_mirana/mirana_starfall_circle.vpcf"
+                "hit_particle"                                         "particles/units/heroes/hero_mirana/mirana_starfall_attack.vpcf"
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_mirana_starfall_scepter_cooldown"
+            {
+                "Duration"                                             "%scepter_interval"
+                "IsHidden"                                             "1"
+                "IsDebuff"                                             "0"
+                "OnDestroy"
+                {
+                    "ApplyModifier"
+                    {
+                        "ModifierName"                         "modifier_mirana_starfall_scepter_thinker"
+                        "Target"                               "CASTER"
+                    }
+                }
+            }
+            "modifier_mirana_starfall_scepter_thinker"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "IsDebuff"                                             "0"
+                "ThinkInterval"                                        "1.0"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/mirana_starfall_lod.lua"
+                        "Function"                             "ScepterStarfallCheck"
+                    }
+                }
+            }
+        }
+
+        "ReduxFlags"                                                           "dota_custom | upgradeable"
+        "ReduxPerks"                                                           "light"
+        "ReduxBans"                                                            "mirana_starfall"
+        "ReduxCost"                                                            "10"
+    }
+}

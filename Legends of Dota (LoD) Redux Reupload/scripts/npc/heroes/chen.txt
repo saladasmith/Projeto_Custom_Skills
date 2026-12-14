@@ -1,0 +1,144 @@
+// Abilities for chen
+"DOTAAbilities"
+{
+	"chen_penitence"
+	{
+		"ReduxPerks"                                                           "light | support"
+		"ReduxFlags"                                                           "support"
+	}
+
+	"chen_zealot" // current Innate
+	{
+		"ReduxFlags"                                                           "doNotRandom | semi_passive | summon"
+		"ReduxPerks"                                                           "summon_non_ult"
+		"ReduxBans"                                                            "arc_warden_tempest_double | meepo_divided_we_stand" // lag
+	}
+
+	"chen_holy_persuasion"
+	{
+		"ReduxFlags"                                                           "summon | upgradeable"
+		"ReduxPerks"                                                           "light" // no summon_non_ult because it does not summon
+		"ReduxBans"                                                            "arc_warden_tempest_double | meepo_divided_we_stand" // lag
+	}
+
+	"chen_test_of_faith"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support | light"
+
+		"AbilityCastRange"				"800"
+		"AbilityCooldown"				"15 14 13 12"
+
+		"AbilityValues"
+		{
+			"damage_min"
+			{
+				"value" "55 120 185 250"
+			}
+			"damage_max"
+			{
+				"value" "100 200 300 400"
+			}
+			"heal_min"
+			{
+				"value" "45 80 115 150"
+			}
+			"heal_max" // always applies max effect when cast on self
+			{
+				"value" "90 160 230 300"
+			}
+		}
+	}
+
+	"chen_hand_of_god"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support | light"
+	}
+
+	"chen_divine_favor"
+	{
+		"ReduxFlags"                                                           "support | semi_passive | tank"
+		"ReduxPerks"                                                           "aura | support | light"
+	}
+
+	"chen_test_of_faith_teleport"
+	{
+		"ReduxFlags"                                                           "support | doNotRandom"
+		"ReduxPerks"                                                           "support | light | teleport"
+		"ReduxBans"                                                            "invoker_retro_betrayal"
+	}
+
+	// talents
+	"special_bonus_unique_chen_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chen_hand_of_god"
+	}
+
+	"special_bonus_unique_chen_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chen_zealot"
+	}
+
+	"special_bonus_unique_chen_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chen_zealot"
+	}
+
+	"special_bonus_unique_chen_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chen_penitence"
+	}
+
+	"special_bonus_unique_chen_11"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chen_penitence"
+	}
+
+	"special_bonus_unique_chen_12"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chen_hand_of_god"
+	}
+
+	"special_bonus_unique_chen_divine_favor_healing"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chen_divine_favor"
+	}
+
+	"special_bonus_unique_chen_zealot"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "chen_zealot"
+	}
+}

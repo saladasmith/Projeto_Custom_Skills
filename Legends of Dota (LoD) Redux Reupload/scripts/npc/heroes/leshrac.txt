@@ -1,0 +1,136 @@
+// Abilities for leshrac
+"DOTAAbilities"
+{
+	"leshrac_pulse_nova"
+	{
+		"ReduxPerks"                                                           "light | lightning"
+		"ReduxCost"                                                            "20"
+	}
+
+	"leshrac_split_earth"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "earth | skillshot"
+	}
+
+	"leshrac_lightning_storm"
+	{
+		"ReduxPerks"                                                           "lightning"
+	}
+
+	"leshrac_diabolic_edict"
+	{
+		"ReduxFlags"                                                           "wtfAutoBan"
+		"ReduxPerks"                                                           "light | explosive"
+		"ReduxBans"                                                            "tinker_rearm"
+	}
+
+	//=================================================================================================================
+	// Leshrac: Nihilism (current scepter)
+	//=================================================================================================================
+	"leshrac_greater_lightning_storm"
+	{
+		"ReduxFlags"					"upgradeable | disarm_break"
+
+		"MaxLevel"                      "4"
+
+		"AbilityCooldown"               "25 21 19 16"
+
+		"AbilityValues"
+		{
+			"duration"		"4.0"
+			"radius"
+			{
+				"value"		"550"
+				"affected_by_aoe_increase"		"1"
+			}
+			"self_movement_speed_bonus_pct"		"0"
+		}
+	}
+
+	//=================================================================================================================
+	// Leshrac: Chronoptic Nourishment (old Facet)
+	//=================================================================================================================
+	"leshrac_chronoptic_nourishment"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"            "custom/npc_dota_hero_leshrac_perk"
+
+		"ReduxFlags"                                                           "attack_modifier | mana | doNotRandom"
+		"ReduxPerks"                                                           "attack_modifier | light"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"mana_pct_per_hit"				"25 30 35 40"
+			"creep_penalty_reduction_pct"	"50"
+		}
+	}
+
+	//=================================================================================================================
+	// Leshrac: Defilement (current Innate)
+	//=================================================================================================================
+	"leshrac_defilement"
+	{
+		"AbilityBehavior"                   "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support"
+		"ReduxCost"                                                            "40"
+	}
+
+	"special_bonus_unique_leshrac_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "leshrac_diabolic_edict"
+	}
+	"special_bonus_unique_leshrac_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "leshrac_pulse_nova"
+	}
+	"special_bonus_unique_leshrac_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "leshrac_pulse_nova"
+	}
+	"special_bonus_unique_leshrac_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "leshrac_lightning_storm"
+	}
+	"special_bonus_unique_leshrac_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "leshrac_diabolic_edict"
+	}
+
+	"special_bonus_unique_leshrac_pulse_nova_lightning"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"
+		{
+			"1"	"leshrac_pulse_nova"
+			"2"	"leshrac_lightning_storm"
+		}
+	}
+}

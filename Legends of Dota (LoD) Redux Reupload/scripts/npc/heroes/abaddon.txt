@@ -1,0 +1,136 @@
+// Abilities for abaddon
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Abaddon: Death Coil (Mist Coil)
+	//=================================================================================================================
+	"abaddon_death_coil"
+	{
+		"ReduxFlags"                   	"support"
+		"ReduxPerks"                    "support | self_damage | undead"
+	}
+
+	//=================================================================================================================
+	// Abaddon: Aphotic Shield
+	//=================================================================================================================
+	"abaddon_aphotic_shield"
+	{
+		"ReduxFlags"                   	"support | tank"
+		"ReduxPerks"                    "support"
+		"ReduxCost"                     "10"
+	}
+
+	//=================================================================================================================
+	// Abaddon: Withering Mist (current Innate)
+	//=================================================================================================================
+	"abaddon_withering_mist"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxPerks"                    "undead"
+		"ReduxCost"                     "10" // works on any dmg
+	}
+
+	//=================================================================================================================
+	// Abaddon: Frostmourne (Curse of Avernus)
+	//=================================================================================================================
+	"abaddon_frostmourne"
+	{
+		"ReduxFlags"                    "attack_modifier | support"
+		"ReduxPerks"                    "attack_modifier | ice | undead | support"
+		"ReduxCost"                     "10"
+	}
+
+	//=================================================================================================================
+	// Abaddon: Borrowed Time
+	//=================================================================================================================
+	"abaddon_borrowed_time"
+	{
+		"ReduxFlags"                    "upgradeable | wtfAutoBan | semi_passive | tank"
+		"ReduxPerks"                    "undead | transformation"
+		"ReduxCost"                     "120"
+		"ReduxBans"                     "tinker_rearm" // invulnerability
+	}
+
+	// talents
+	"special_bonus_unique_abaddon"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "abaddon_aphotic_shield"
+	}
+
+	"special_bonus_unique_abaddon_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "abaddon_aphotic_shield"
+	}
+
+	"special_bonus_unique_abaddon_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "abaddon_frostmourne"
+	}
+
+	"special_bonus_unique_abaddon_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "abaddon_borrowed_time"
+	}
+
+	"special_bonus_unique_abaddon_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "abaddon_frostmourne"
+	}
+
+	"special_bonus_unique_abaddon_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "abaddon_withering_mist"
+	}
+
+	"special_bonus_unique_abaddon_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "abaddon_death_coil"
+	}
+
+	// "special_bonus_unique_abaddon_immolation"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"                                                   "abaddon_borrowed_time"
+	// }
+
+	"special_bonus_unique_abaddon_borrowed_time_cd"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "abaddon_borrowed_time"
+	}
+}

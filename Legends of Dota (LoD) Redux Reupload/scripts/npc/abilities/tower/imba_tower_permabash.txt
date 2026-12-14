@@ -1,0 +1,40 @@
+"DOTAAbilities"
+{
+    "imba_tower_permabash"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/imba_tower_permabash" // "custom/tower_bash"
+        "AbilityCooldown"                                                      "4 3 2"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "bash_damage" "50 100 150"
+            "bash_duration" "1.25"
+        }
+        "Modifiers"
+        {
+            "modifier_imba_tower_permabash"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "OnAttackLanded"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/tower_abilities.lua"
+                        "Function"                             "Permabash"
+                        "sound_bash"                           "Hero_FacelessVoid.TimeLockImpact"
+                    }
+                }
+            }
+        }
+
+        "ReduxFlags"                                                           "attack_modifier | bash | stun"
+        "ReduxPerks"                                                           "attack_modifier | bash"
+        "ReduxCost"                                                            "120"
+    }
+}

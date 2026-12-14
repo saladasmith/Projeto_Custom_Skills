@@ -1,0 +1,40 @@
+"DOTAAbilities"
+{
+    "angel_arena_nether_ritual"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/angel_arena_nether_ritual"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+
+        "AbilityValues"
+        {
+            "bonus_hp_regen"                                                   "15 18 21"
+            "bonus_armor"                                                      "4 8 12"
+            "bonus_damage"                                                     "5 7 9" // percentage base dmg increase
+            "bonus_movespeed"                                                  "3 6 9"
+            "base_attack_time"                                                 "1.6 1.55 1.5"
+        }
+        "Modifiers"
+        {
+            "modifier_nether_ritual"
+            {
+                "IsBuff"                                               "1"
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "IsPurgable"                                           "0"
+
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE"  "%bonus_damage"
+                    "MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS"       "%bonus_armor"
+                    "MODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT"      "%bonus_hp_regen"
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE" "%bonus_movespeed"
+                    "MODIFIER_PROPERTY_BASE_ATTACK_TIME_CONSTANT"  "%base_attack_time"
+                }
+            }
+        }
+        "ReduxFlags"                                                           "tank"
+        "ReduxCost"                                                            "120"
+    }
+}

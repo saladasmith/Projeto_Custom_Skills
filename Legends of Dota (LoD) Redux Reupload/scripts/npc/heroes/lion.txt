@@ -1,0 +1,103 @@
+// Abilities for lion
+"DOTAAbilities"
+{
+	"lion_impale"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "earth | demon" // not a skillshot because you can click on a unit to cast it
+		"ReduxCost"                                                            "30"
+	}
+
+	"lion_voodoo"
+	{
+		"ReduxFlags"                                                           "stun | silence"
+		"ReduxPerks"                                                           "hex | demon | silence"
+	}
+
+	"lion_mana_drain"
+	{
+		"ReduxFlags"                                                           "mana | support"
+		"ReduxPerks"                                                           "channeled | demon | drain | support"
+	}
+
+	"lion_finger_of_death"
+	{
+		"ReduxFlags"                                                           "upgradeable"
+		"ReduxPerks"                                                           "demon | lightning"
+		"ReduxCost"                                                            "10" // because of scaling per kill
+	}
+
+	//=================================================================================================================
+	// To Hell and Back (Innate)
+	//=================================================================================================================
+	"lion_to_hell_and_back"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxPerks"                                                           "demon"
+	}
+
+	// talents
+	"special_bonus_unique_lion_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lion_impale"
+	}
+
+	"special_bonus_unique_lion_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lion_voodoo"
+	}
+
+	"special_bonus_unique_lion_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lion_voodoo"
+	}
+
+	"special_bonus_unique_lion_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lion_mana_drain"
+	}
+
+	"special_bonus_unique_lion_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lion_finger_of_death"
+	}
+
+	"special_bonus_unique_lion_10"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lion_impale"
+	}
+
+	"special_bonus_unique_lion_11"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lion_mana_drain"
+	}
+}

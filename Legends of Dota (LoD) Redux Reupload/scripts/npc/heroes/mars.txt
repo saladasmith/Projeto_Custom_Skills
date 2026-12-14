@@ -1,0 +1,167 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Spear of Mars
+	//=================================================================================================================
+	"mars_spear"
+	{
+		"ReduxFlags"		"stun"
+		"ReduxPerks"		"enemymoving | skillshot"
+	}
+
+	//=================================================================================================================
+	// God's Rebuke
+	//=================================================================================================================
+	"mars_gods_rebuke"
+	{
+		"ReduxFlags"	"aoe_attack | crit | instant_attacks"
+		"ReduxPerks"	"enemymoving"
+	}
+
+	//=================================================================================================================
+	// Dauntless (current Innate)
+	//=================================================================================================================
+	"mars_dauntless"
+	{
+		"ReduxFlags"	"tank"
+	}
+
+	//=================================================================================================================
+	// Immovable (unknown)
+	//=================================================================================================================
+	"mars_immovable"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "mars_bulwark"
+
+		"MaxLevel"	"1"
+		"Innate"	"0"
+
+		"ReduxFlags"	"doNotRandom"
+	}
+
+	//=================================================================================================================
+	// Bulwark
+	//=================================================================================================================
+	"mars_bulwark"
+	{
+		"ReduxFlags"	"semi_passive | tank"
+	}
+
+	//=================================================================================================================
+	// Arena of Blood
+	//=================================================================================================================
+	"mars_arena_of_blood"
+	{
+		"ReduxPerks"	"enemymoving | blood | undead"
+	}
+
+	// Talents
+	"special_bonus_unique_mars_spear_bonus_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"mars_spear"
+	}
+
+	"special_bonus_unique_mars_gods_rebuke_extra_crit"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"      	"mars_gods_rebuke"
+	}
+
+	"special_bonus_unique_mars_rebuke_cooldown"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"      	"mars_gods_rebuke"
+	}
+
+	"special_bonus_unique_mars_spear_stun_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"     	"mars_spear"
+	}
+
+	"special_bonus_unique_mars_arena_of_blood_hp_regen"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"        	"mars_arena_of_blood"
+	}
+
+	// "special_bonus_unique_mars_rebuke_radius"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"       	"mars_gods_rebuke"
+	// }
+
+	// "special_bonus_unique_mars_arena_cooldown"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"     	"mars_arena_of_blood"
+	// }
+
+	// "special_bonus_unique_mars_dauntless_hpregen"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"   		"mars_dauntless"
+	// }
+
+	"special_bonus_unique_mars_bulwark_damage_reduction"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"   		"mars_bulwark"
+	}
+
+	// "special_bonus_unique_mars_bulwark_redirect_chance"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"   		"mars_bulwark"
+	// }
+
+	// "special_bonus_unique_mars_bulwark_forced_movement_immunity"
+	// {
+		// "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		// "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		// "BaseClass"						"special_bonus_base"
+
+		// "TalentRequiredAbility"   		"mars_bulwark"
+	// }
+
+	"special_bonus_unique_mars_arena_of_blood_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"     	"mars_arena_of_blood"
+	}
+}

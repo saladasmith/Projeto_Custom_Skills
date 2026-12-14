@@ -1,0 +1,141 @@
+"DOTAAbilities"
+{
+    "android_cluster_rockets"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityTextureName"                                                   "custom/android_cluster_rockets"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityUnitTargetTeam"                                                "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"                                                "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "AbilityCastAnimation"                                                 "ACT_DOTA_CAST_ABILITY_2"
+        "AbilityCastRange"                                                     "800"
+        "AbilityCastPoint"                                                     "0.0"
+        "AbilityCooldown"                                                      "16.0"
+        "AbilityManaCost"                                                      "95 105 115 125"
+        "AOERadius"                                                            "%radius"
+
+        "precache"
+        {
+            "particle"                                                     "particles/units/heroes/hero_gyrocopter/gyro_rocket_barrage.vpcf"
+            "particle"                                                     "particles/units/heroes/hero_tinker/tinker_rearm.vpcf"
+            "particle"                                                     "particles/units/heroes/hero_tinker/tinker_missle_explosion.vpcf"
+        }
+        "AbilityValues"
+        {
+            "damage" "30 50 70 90"
+            "projectile_count" "24"
+            "stun_duration" "1"
+            "radius"				
+			{
+				"value"			"400"
+				"affected_by_aoe_increase"	"1"
+			}
+            "projectile_speed" "700"
+            "projectile_radius"				
+			{
+				"value"			"135"
+				"affected_by_aoe_increase"	"1"
+			}
+            "projectile_interval" "0.036"
+        }
+        "OnSpellStart"
+        {
+            "FireSound"
+            {
+                "Target"                                               "CASTER"
+                "EffectName"                                           "Hero_Tinker.Heat-Seeking_Missile"
+            }
+            "ApplyModifier"
+            {
+                "ModifierName"                                         "modifier_cluster_rockets"
+                "Target"
+                {
+                    "Center"                                       "CASTER"
+                    "Flags"                                        "DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                }
+            }
+            "RunScript"
+            {
+                "ScriptFile"                                           "abilities/life_in_arena/ClusterRockets.lua"
+                "Function"                                             "StartClusterRockets"
+                "Target"                                               "POINT"
+            }
+        }
+
+        "OnProjectileHitUnit"
+        {
+            "FireSound"
+            {
+                "Target"                                               "TARGET"
+                "EffectName"                                           "Hero_Gyrocopter.Rocket_Barrage.Impact"
+            }
+            "FireEffect"
+            {
+                "Target"                                               "TARGET"
+                "EffectName"                                           "particles/units/heroes/hero_tinker/tinker_missle_explosion.vpcf"
+                "EffectAttachType"                                     "start_at_customorigin"
+                "ControlPointEntities"
+                {
+                    "TARGET"                                       "attach_origin"
+                }
+            }
+            "ActOnTargets"
+            {
+                "Target"
+                {
+                    "Center"                                       "PROJECTILE"
+                    "Radius"                                       "%projectile_radius"
+                    "Teams"                                        "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                    "Types"                                        "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                }
+                "Action"
+                {
+                    "Damage"
+                    {
+                        "Target"                               "TARGET"
+                        "Damage"                               "%damage"
+                        "Type"                                 "DAMAGE_TYPE_MAGICAL"
+                    }
+                    "Stun"
+                    {
+                        "Duration"                             "%stun_duration"
+                        "Target"                               "TARGET"
+                    }
+                }
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_cluster_rockets"
+            {
+                "IsHidden"                                             "1"
+                "Attributes"                                           "MODIFIER_ATTRIBUTE_IGNORE_INVULNERABLE"
+                "OnCreated"
+                {
+                    "AttachEffect"
+                    {
+                        "EffectName"                           "particles/units/heroes/hero_tinker/tinker_rearm.vpcf"
+                        "EffectAttachType"                     "attach_origin"
+                        "Target"                               "CASTER"
+                        "ControlPointEntities"
+                        {
+                            "CASTER"                       "attach_attack1"
+                        }
+                    }
+                }
+                "ThinkInterval"                                        "%projectile_interval"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/life_in_arena/ClusterRockets.lua"
+                        "Function"                             "FireClusterRocket"
+                    }
+                }
+            }
+        }
+        "ReduxFlags"                                                           "stun"
+        "ReduxPerks"                                                           "scientific | explosive"
+    }
+}

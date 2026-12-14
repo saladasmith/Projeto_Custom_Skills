@@ -1,0 +1,200 @@
+// Abilities for oracle
+"DOTAAbilities"
+{
+	"oracle_fortunes_end"
+	{
+		"ReduxFlags"			"support | stun"
+		"ReduxPerks"			"channeled  | support"
+		"ReduxCost"				"10"
+	}
+
+	"oracle_fates_edict"
+	{
+		"ReduxFlags"			"support | disarm_break"
+		"ReduxPerks"			"support"
+		//"ReduxBans"			"tinker_rearm | dazzle_bad_juju_redux | arc_warden_tempest_double | meepo_divided_we_stand" // trolling
+	}
+
+	"oracle_purifying_flames"
+	{
+		"ReduxFlags"			"support"
+		"ReduxPerks"			"support | fire"
+	}
+
+	"oracle_false_promise"
+	{
+		"ReduxFlags"			"support | wtfAutoBan"
+		"ReduxPerks"			"support"
+		"ReduxBans"				"tinker_rearm | dazzle_bad_juju_redux | arc_warden_tempest_double | meepo_divided_we_stand" // invulnerability
+		"ReduxCost"				"30"
+	}
+
+	"oracle_rain_of_destiny"
+	{
+		"ReduxFlags"			"support"
+		"ReduxPerks"			"support | water"
+
+		"MaxLevel"                      "4"
+
+		"AbilityCooldown"               "40 35 30 25"
+		"AbilityManaCost"               "150"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"		"650"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"              "10"
+			"damage"
+			{
+				"value"				"35 40 45 50"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"tick_rate"             "1.0"
+			"heal_amp"              "15 20 25 30"
+		}
+	}
+
+	//=================================================================================================================
+	// Clairvoyant Curse (Facet)
+	//=================================================================================================================
+	"oracle_clairvoyant_curse"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"            "custom/npc_dota_hero_oracle_perk"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"spell_amplification"		"1.0 1.25 1.5 1.75"
+		}
+	}
+
+	//=================================================================================================================
+	// Clairvoyant Cure (Facet)
+	//=================================================================================================================
+	"oracle_clairvoyant_cure"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"            "custom/npc_dota_hero_oracle_perk"
+
+		"ReduxFlags"               		"support"
+		"ReduxPerks"                 	"support"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"heal_amplification"		"0.75 1.0 1.25 1.5"
+		}
+	}
+
+	//=================================================================================================================
+	// Prognosticate (Innate)
+	//=================================================================================================================
+	"oracle_prognosticate"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxFlags"					"doNotRandom | support"
+		"ReduxPerks"					"support"
+	}
+
+	//=================================================================================================================
+	// Oracle: Diviner's Deck
+	//=================================================================================================================
+	"oracle_diviners_deck"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"MaxLevel"						"1"
+		
+		"ReduxFlags"					"doNotRandom | upgradeable"
+
+		"AbilityValues"
+		{
+			"enabled"
+			{
+				"value"							"1"
+				// "special_bonus_scepter"			"+1"
+			}
+
+			"duration"				"90"
+			"spell_amplification"	"40"
+			"gold_bonus_pct"		"100"
+			"int_bonus_pct"			"150"
+			"heal_amplification"	"40"
+			"barrier_amount"		"400"
+			"barrier_restore_time"	"7.0"
+		}
+	}
+
+    // Talents
+	"special_bonus_unique_oracle"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"oracle_false_promise"
+	}
+	"special_bonus_unique_oracle_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"oracle_fortunes_end"
+	}
+	"special_bonus_unique_oracle_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"oracle_fortunes_end"
+	}
+	"special_bonus_unique_oracle_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"oracle_purifying_flames"
+	}
+	"special_bonus_unique_oracle_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"oracle_false_promise"
+	}
+	"special_bonus_unique_oracle_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"oracle_fortunes_end"
+	}
+	"special_bonus_unique_oracle_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"oracle_purifying_flames"
+	}
+	"special_bonus_unique_oracle_9"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"			"oracle_false_promise"
+	}
+}

@@ -1,0 +1,24 @@
+"DOTAAbilities"
+{
+    "spell_lab_souls_tenacity"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/souls/tenacity.lua"
+        "AbilityTextureName"                                                   "custom/souls/evasion"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "precache"
+        {
+            "particle"                                                         "particles/spell_lab/soul_remnant.vpcf"
+            "particle"                                                         "particles/spell_lab/souls_gain.vpcf"
+        }
+        "AbilityValues"
+        {
+            "per_soul"                                                         "0.1 0.2 0.3 0.4"
+            "max"                                                              "100"
+        }
+
+        "ReduxFlags"                                                           "tank"
+        "ReduxCost"                                                            "40"
+    }
+}

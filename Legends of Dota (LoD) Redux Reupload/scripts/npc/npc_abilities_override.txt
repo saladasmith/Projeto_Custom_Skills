@@ -1,0 +1,5367 @@
+#base "heroes\abaddon.txt"
+#base "heroes\alchemist.txt"
+#base "heroes\ancient_apparition.txt"
+#base "heroes\antimage.txt"
+#base "heroes\arc_warden.txt"
+#base "heroes\axe.txt"
+#base "heroes\bane.txt"
+#base "heroes\batrider.txt"
+#base "heroes\beastmaster.txt"
+#base "heroes\bloodseeker.txt"
+#base "heroes\bounty_hunter.txt"
+#base "heroes\brewmaster.txt"
+#base "heroes\bristleback.txt"
+#base "heroes\centaur.txt"
+#base "heroes\chaos_knight.txt"
+#base "heroes\chen.txt"
+#base "heroes\clinkz.txt"
+#base "heroes\clockwerk.txt"
+#base "heroes\crystal_maiden.txt"
+#base "heroes\dark_seer.txt"
+#base "heroes\dark_willow.txt"
+#base "heroes\dawnbreaker.txt"
+#base "heroes\dazzle.txt"
+#base "heroes\death_prophet.txt"
+#base "heroes\disruptor.txt"
+#base "heroes\doom.txt"
+#base "heroes\dragon_knight.txt"
+#base "heroes\drow_ranger.txt"
+#base "heroes\earthshaker.txt"
+#base "heroes\earth_spirit.txt"
+#base "heroes\elder_titan.txt"
+#base "heroes\ember.txt"
+#base "heroes\enchantress.txt"
+#base "heroes\enigma.txt"
+#base "heroes\faceless_void.txt"
+#base "heroes\grimstroke.txt"
+#base "heroes\gyro.txt"
+#base "heroes\hoodwink.txt"
+#base "heroes\huskar.txt"
+#base "heroes\invoker.txt"
+#base "heroes\jakiro.txt"
+#base "heroes\juggernaut.txt"
+#base "heroes\kotl.txt"
+#base "heroes\kez.txt"
+#base "heroes\kunkka.txt"
+#base "heroes\largo.txt"
+#base "heroes\legion_commander.txt"
+#base "heroes\leshrac.txt"
+#base "heroes\lich.txt"
+#base "heroes\life_stealer.txt"
+#base "heroes\lina.txt"
+#base "heroes\lion.txt"
+#base "heroes\lone_druid.txt"
+#base "heroes\luna.txt"
+#base "heroes\lycan.txt"
+#base "heroes\magnus.txt"
+#base "heroes\marci.txt"
+#base "heroes\mars.txt"
+#base "heroes\medusa.txt"
+#base "heroes\meepo.txt"
+#base "heroes\mirana.txt"
+#base "heroes\monkey_king.txt"
+#base "heroes\morphling.txt"
+#base "heroes\muerta.txt"
+#base "heroes\naga_siren.txt"
+#base "heroes\natures_prophet.txt"
+#base "heroes\necrophos.txt"
+#base "heroes\night_stalker.txt"
+#base "heroes\nyx.txt"
+#base "heroes\obsidian_destroyer.txt"
+#base "heroes\ogre_magi.txt"
+#base "heroes\omniknight.txt"
+#base "heroes\oracle.txt"
+#base "heroes\phantom_assassin.txt"
+#base "heroes\primal_beast.txt"
+#base "heroes\pudge.txt"
+#base "heroes\pugna.txt"
+#base "heroes\razor.txt"
+#base "heroes\riki.txt"
+#base "heroes\ringmaster.txt"
+#base "heroes\rubick.txt"
+#base "heroes\sand_king.txt"
+#base "heroes\shadow_fiend.txt"
+#base "heroes\shadow_shaman.txt"
+#base "heroes\silencer.txt"
+#base "heroes\snapfire.txt"
+#base "heroes\skywrath_mage.txt"
+#base "heroes\sniper.txt"
+#base "heroes\spectre.txt"
+#base "heroes\storm_spirit.txt"
+#base "heroes\sven.txt"
+#base "heroes\techies.txt"
+#base "heroes\tidehunter.txt"
+#base "heroes\tinker.txt"
+#base "heroes\tiny.txt"
+#base "heroes\underlord.txt"
+#base "heroes\undying.txt"
+#base "heroes\vengeful_spirit.txt"
+#base "heroes\venomancer.txt"
+#base "heroes\viper.txt"
+#base "heroes\warlock.txt"
+#base "heroes\weaver.txt"
+#base "heroes\windranger.txt"
+#base "heroes\winter_wyvern.txt"
+#base "heroes\witch_doctor.txt"
+#base "heroes\wraith_king.txt"
+#base "heroes\zeus.txt"
+
+"DOTAAbilities"
+{
+	"odobenus_blight"
+	{
+		"ReduxFlags"                                                           "attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier | neutral | undead"
+	}
+	"eimermole_miners_aura"
+	{
+		//"ReduxFlags"                                                           ""
+		"ReduxPerks"                                                           "aura | neutral" // not support because it affects enemies
+	}
+	"ogre_seal_pup_disapproval_aura"
+	{
+		//"ReduxFlags"                                                           ""
+		"ReduxPerks"                                                           "aura | neutral" // not support because it affects enemies
+	}
+	"ogre_seal_flop"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility | neutral"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCooldown"				"25 24 23 22"
+
+		"AbilityValues"
+		{
+			"movement_turn_rate"		"75"
+			"leap_distance"				"400"
+			"leap_speed"				"800.0"
+			"leap_acceleration"			"1250.0"
+			"radius"
+			{
+				"value"						"275"
+				"affected_by_aoe_increase"	"1"
+			}
+			"flop_damage"				"250 275 300 325"
+			"slow_duration"				"1.5"
+			"slow"						"-100"
+			"max_bounces"				"2"
+			"player_cast_point"			"0.3"
+			"neutral_chance_to_cast"			"60"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+	"mud_golem_hurl_big_boulder"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "earth | neutral | skillshot"
+	}
+	"eimermole_miners_slam"
+	{
+		//"ReduxFlags"                                                           ""
+		"ReduxPerks"                                                           "earth | neutral"
+	}
+	"radigull_eggstremism"
+	{
+		"ReduxFlags"                                                           "silence"
+		"ReduxPerks"                                                           "explosive | neutral | silence"
+	}
+
+	"spirit_breaker_bull_rush"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility"
+	}
+
+	"spirit_breaker_herd_mentality"
+	{
+		"AbilityBehavior"				                                       "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_spirit_breaker_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"AbilityValues"
+		{
+			"xp_gain_rate"				"50 75 100 125"
+		}
+	}
+
+	"courier_burst"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility"
+		"ReduxCost"                                                            "40"
+
+		"MaxLevel"		"4"
+
+		"AbilityCooldown"				"30 26 22 18"
+
+		"AbilityValues"
+		{
+			"duration"
+			{
+				"value" "6 7 8 9"
+			}
+			"movement_speed"
+			{
+				"value" "50 60 70 80"
+			}
+		}
+	}
+
+	"puck_puckish"
+	{
+		"ReduxFlags"                                                           "doNotRandom | mana"
+	}
+
+	"tusk_drinking_buddies"
+	{
+		"ReduxFlags"					"mobility | support"
+		"ReduxPerks"					"mobility | support"
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"14 13 12 11"
+		"AbilityManaCost"				"80"
+
+		"AbilityValues"
+		{
+			"AbilityCastRange"			"1000"
+			"alt_cast_castrange_pct"	"50"
+			"buff_duration"
+			{
+				"value"								"7.0"
+			}
+			"pull_duration"				"0.2"
+
+			"min_distance"				"250"
+			"max_distance"				"1300"
+
+			"movespeed_bonus"			"25 30 35 40"
+			"armor_bonus"
+			{
+				"value"					"7 10 13 16"
+			}
+		}
+	}
+
+	"templar_assassin_third_eye"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_templar_assassin_perk"
+
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "doNotRandom | support"
+		"ReduxPerks"                                                           "support"
+	}
+
+	"creep_siege"
+	{
+		"ReduxFlags"                                                           "tank"
+		"ReduxCost"                                                            "120"
+	}
+
+	"wisp_essence_conduction"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_wisp_perk"
+
+		"ReduxFlags"                                                           "doNotRandom"
+	}
+
+	"void_spirit_symmetry"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/void_spirit_symmetry"
+
+		"MaxLevel"						"4"
+
+		"ReduxFlags"                                                           "tank"
+
+		"AbilityValues"
+		{
+			"buff_duration"                                                    "20.0"
+			"refresh_duration"                                                 "10"
+			"absorb_per_damage_pct"                                            "40 50 60 70"
+			"return_projectile_speed"                                          "900"
+		}
+	}
+
+	"ursa_bear_down"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE" // requires Enrage
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_ursa_perk"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"debuff_amp"				"15 22 29 36"
+		}
+	}
+
+	// "templar_assassin_hidden_gates"
+	// {
+		// "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_DONT_CANCEL_CHANNEL | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+		// "AbilityTextureName"                                                   "custom/npc_dota_hero_templar_assassin_perk"
+
+		// "Innate"						"0"
+
+		// "ReduxFlags"                                                           "doNotRandom"
+	// }
+
+	"shadow_demon_shadow_servant"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_shadow_demon_perk"
+
+		"MaxLevel"                                                             "4"
+
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "doNotRandom | illusion"
+		"ReduxPerks"                                                           "illusion"
+
+		"AbilityValues"
+		{
+			"health_lost"			"1"
+			"health_regain_pct"		"50 45 40 35"
+			"debuff_duration"		"10"
+			"illusion_outgoing_damage"	"-60 -50 -40 -30"
+			"illusion_outgoing_damage_tooltip"	"40 50 60 70"
+			"radius"
+			{
+				"value"		"1500"
+				"affected_by_aoe_increase"	"1"
+			}
+			"illusion_incoming_damage"	"100 90 80 70"
+			"illusion_incoming_damage_tooltip"	"200 190 180 170"
+		}
+	}
+
+	"queenofpain_bondage"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_queenofpain_perk"
+
+		"MaxLevel"                                                             "4"
+
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "tank"
+
+		"AbilityValues"
+		{
+			"spell_reflect_pct"			"20 25 30 35"
+			"radius"
+			{
+				"value"			"1200 1400 1600 1800"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"queenofpain_masochist"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_queenofpain_perk"
+
+		"MaxLevel"                                                             "4"
+
+		"Innate"                                                               "0"
+
+		"ReduxPerks"                                                           "self_damage"
+
+		"AbilityValues"
+		{
+			"spell_amplification"			"14 18 22 26"
+			"damage_reflected_to_self"		"20"
+		}
+	}
+
+	"phoenix_dying_light" // current Innate
+	{
+		"ReduxPerks"                                                           "fire | light"
+	}
+
+	"spirit_breaker_knockback_amp"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_spirit_breaker_perk"
+
+		"MaxLevel"						"4"
+
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "enemymoving"
+
+		"AbilityValues"
+		{
+			"knockback_amp"			"20 40 60 80"
+		}
+	}
+
+	"treant_super_bloom"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+
+		"ReduxFlags"                                                           "physical | tank"
+		"ReduxPerks"                                                           "nature | physical | transformation"
+
+		"MaxLevel"						"3"
+
+		"AbilityCooldown"				"60 50 40"
+		"AbilityManaCost"				"150"
+
+		"AbilityValues"
+		{
+			"duration"					"15"
+			"strength_bonus"			"120"
+			"splash_pct"				"60 70 80"
+			"splash_radius"				"300"
+			"movement_speed"			"380"
+		}
+	}
+
+	"troll_warlord_switch_stance"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_TOGGLE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+
+		"ReduxFlags"                                                           "doNotRandom | semi_passive"
+		"ReduxPerks"                                                           "transformation"
+		"ReduxCost"                                                            "120"
+		"ReduxBans"                                                            "lone_druid_true_form"
+
+		"MaxLevel"						"4"
+		"Innate"						"1"
+
+		"AbilityValues"
+		{
+			"bonus_range"			"350" // do not change this
+			"base_attack_time"		"1.4 1.35 1.3 1.25"
+			"armor_per_interval"	"1.0"
+			"attack_speed_interval"	"30"
+			"armor_bonus_tooltip"
+			{
+				"dynamic_value"				"true"
+			}
+		}
+	}
+
+	"granite_golem_bash"
+	{
+		"ReduxFlags"                                                           "attack_modifier | bash | stun | doNotRandom"
+		"ReduxPerks"                                                           "attack_modifier | bash | neutral"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"bash_chance"
+			{
+				"value" "7 10 13 16" // low chance and poor scaling because bashes usually have ReduxCost 120 and this one is an exception
+			}
+			"bonus_damage"
+			{
+				"value" "25 50 75 100"
+			}
+			"stun_duration"
+			{
+				"value" "1"
+			}
+		}
+	}
+
+	"spawnlord_master_bash"
+	{
+		"AbilityTextureName"                                                   "spawnlord_master_freeze"
+
+		"ReduxFlags"                                                           "attack_modifier | bash | stun"
+		"ReduxPerks"                                                           "attack_modifier | bash | neutral"
+		"ReduxCost"                                                            "120"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"bash_chance"
+			{
+				"value" "20 30 40 50"
+			}
+			"bonus_damage"
+			{
+				"value" "0"
+			}
+			"stun_duration"
+			{
+				"value" "1"
+			}
+		}
+	}
+
+	"ancient_golem_rockslide"
+	{
+		"AbilityTextureName"                                                   "satyr_hellcaller_shockwave"
+
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "earth | nature | neutral | skillshot"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCastRange"                                                     "700"
+		"AbilityCooldown"                                                      "16.0"
+		"AbilityDamage"                                                        "90 160 230 300"
+		"AbilityManaCost"                                                      "100"
+
+		"AbilityValues"
+		{
+			"speed"
+			{
+				"value" "1050"
+			}
+			"radius_start"
+			{
+				"value" "180"
+			}
+			"radius_end"
+			{
+				"value" "200"
+			}
+			"distance"
+			{
+				"value" "980"
+			}
+			"stun_duration"
+			{
+				"value" "1.5"
+			}
+		}
+	}
+
+	"treant_innate_attack_damage"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"            "custom/npc_dota_hero_treant_perk"
+
+		"ReduxPerks"                    "nature"
+		"ReduxCost"                     "60"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"attack_damage_per_level"		"6 7 8 9"
+		}
+	}
+
+	"tusk_bitter_chill" // current innate
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxPerks"                    "aura | ice" // not support because it affects enemies
+		"ReduxCost"                     "20" // really good
+	}
+
+	"frogmen_riverborn_aura"
+	{
+		"ReduxFlags"                                                           "mobility | support"
+		"ReduxPerks"                                                           "aura | mobility | neutral | support | water"
+	}
+
+	"frogmen_arm_of_the_deep"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "neutral | water"
+	}
+
+	"frogmen_tendrils_of_the_deep"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "neutral | water"
+	}
+
+	"frogmen_congregation_of_the_deep"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "neutral | water"
+	}
+
+	"frogmen_water_bubble_small"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "neutral | support | water"
+	}
+
+	"frogmen_water_bubble_medium"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "neutral | support | water"
+	}
+
+	"frogmen_water_bubble_large"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "neutral | support | water"
+	}
+
+	"roshan_grab_and_throw"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "channeled | enemymoving | neutral | rage"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"interval"					"0.75"
+			"ministun"					"0.2"
+			"cast_range"				"300"
+			"animation_rate"			"1.5"
+			"damage"					"200 225 250 275"
+			"damage_per_combo"			"100"
+			"damage_growth_curr_hp_pct"
+			{
+				"value"		"0.5"
+			}
+			"channel_time"
+			{
+				"value"					"0.84"
+			}
+
+			"max_knockback_distance"	"1500"
+			"knockback_duration"		"0.8"
+			"knockback_height"			"100"
+
+			// stun duration upon landing from throw
+			"stun_duration"				"1.0 1.1 1.2 1.3"
+
+			// How many times Roshan will throw in one cycle before ignoring units
+			"max_interrupt_count"		"5"
+		}
+	}
+
+	"visage_lurker" // old Innate
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_visage_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "cooldown"
+		"ReduxPerks"                                                           "undead"
+
+		"AbilityValues"
+		{
+			"max_stacks"
+			{
+				"value"									"8 10 12 14"
+			}
+
+			"stack_gain_time"			"2.0"
+			"cooldown_speed_per_stack"	"2.0"
+			"linger_duration"			"2"
+		}
+	}
+
+	"visage_soul_assumption"
+	{
+		"ReduxPerks"                                                           "undead"
+	}
+
+	"shredder_twisted_chakram"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "blades | scientific | skillshot"
+
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+	}
+
+	"flagbearer_creep_aura_effect"
+	{
+		"ReduxFlags"                                                           "support | tank"
+		"ReduxPerks"                                                           "support | neutral | aura"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"bonus_health_regen"					"3 5 7 9"
+			"radius"
+			{
+				"value"								"700 800 900 1000"
+				"affected_by_aoe_increase"			"1"
+			}
+			"bonus_gold"							"10"
+			"bonus_xp"								"3"
+			"bonus_magic_resistance_per_interval"	"4"
+			"maximum_intervals"						"15"
+			"total_magic_resistance"
+			{
+				"dynamic_value"			"true"
+			}
+		}
+	}
+
+	"miniboss_radiance"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"MaxLevel"						"4"
+
+		"ReduxPerks"                    "aura | neutral" // not support because it affects enemies
+
+		"AbilityValues"
+		{
+			"aura_radius"
+			{
+				"value"		"1000"
+				"affected_by_aoe_increase"	"1"
+			}
+			"aura_damage"			"60 75 90 105" // buffed
+			"aura_damage_per_upgrade"	"2"
+			"aura_interval"			"0.2"
+			"attack_timer_duration"		"10"
+		}
+	}
+
+	"roshan_revengeroar"
+	{
+		"ReduxFlags"                    "disarm_break"
+		"ReduxPerks"                    "neutral | rage"
+
+		"MaxLevel"						"4"
+
+		"AbilityManaCost"				"0"
+		"AbilityCooldown"				"28 26 24 22"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"		"600"
+				"affected_by_aoe_increase"	"1"
+			}
+			"damage"			"50 100 150 200"
+			"damage_pct"		"25"
+			"duration"          "12"
+			"damage_growth"		"10"
+			"disarm_duration"	"2 3 4 5"
+			"windup_time"		"0.5"
+		}
+	}
+
+	"miniboss_reflect"
+	{
+		"ReduxFlags"                                                           "tank | doNotRandom"
+		"ReduxPerks"                                                           "neutral"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"passive_reflection_pct"					"15 25 35 45"
+			"passive_reflection_bonus_per_interval"		"1.5"
+			"passive_reflection_bonus_per_kill"			"5"
+			"passive_reflection_max_from_kills"			"60" // buffed
+			"passive_reflection_base"					"0"
+			"passive_reflection_base_per_interval"		"0"
+			"radius"
+			{
+				"value"		"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"speed"							"700"
+			"wave_interval"					"1.0"
+			"preview_duration"				"0.8"
+		}
+	}
+
+	"miniboss_unyielding_shield"
+	{
+		"ReduxFlags"                                                           "tank | doNotRandom"
+		"ReduxPerks"                                                           "neutral"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"damage_absorb"                                                    "500 1000 1500 2000" // nerfed intentionally
+			"absorb_bonus_per_interval"                                        "50"
+			"regen_per_second"                                                 "20 30 40 50"
+			"regen_bonus_per_interval"                                         "5"
+			"status_resistance"                                                "25 26 27 28"
+		}
+	}
+
+	"courier_shield"
+	{
+		"ReduxFlags"                                                           "tank | doNotRandom"
+		"ReduxPerks"                                                           "neutral"
+		"ReduxCost"                                                            "120"
+
+		"MaxLevel"                      "3" // because it's an ultimate
+
+		"AbilityCooldown"				"60 50 40"
+
+		"AbilityValues"
+		{
+			"duration"
+			{
+				"value" "2 3 4"
+			}
+		}
+	}
+
+	"slark_fish_bait"
+	{
+		"ReduxPerks"                    "water"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastRange"				"1100"
+		"AbilityCooldown"				"9"
+		"AbilityManaCost"				"50"
+
+		"AbilityValues"
+		{
+			"slow_duration"
+			{
+				"value" "6"
+			}
+			"movement_speed" // slow
+			{
+				"value" "30 40 50 60"
+			}
+			"attack_speed"
+			{
+				"value" "75 85 95 105"
+			}
+		}
+	}
+
+	"slark_saltwater_shiv"
+	{
+		"ReduxPerks"                    "water | attack_modifier | autocast_basic"
+		"ReduxFlags"					"attack_modifier | semi_passive"
+	}
+
+	"tornado_tempest"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "neutral | aura | nature" // not support because it affects enemies
+		"ReduxCost"                                                            "500" // makes you invulnerable
+
+		"MaxLevel"						"4"
+		"AbilityValues"
+		{
+			"far_radius"
+			{
+				"value" "600"
+			}
+			"movespeed_slow"
+			{
+				"value" "-15 -20 -25 -30"
+			}
+			"attackspeed_slow"
+			{
+				"value" "-15 -20 -25 -30"
+			}
+			"near_radius"
+			{
+				"value" "150 160 170 180"
+			}
+			"near_damage"
+			{
+				"value" "45 50 55 60"
+			}
+			"far_damage"
+			{
+				"value" "15 20 25 30"
+			}
+			"tick_rate"
+			{
+				"value" "0.25"
+			}
+		}
+	}
+
+	"spawnlord_master_freeze"
+	{
+		"ReduxFlags"                                                           "attack_modifier | physical | semi_passive | stun"
+		"ReduxPerks"                                                           "attack_modifier | physical | neutral | autocast_basic"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCooldown"				"15 12 9 6"
+
+		"AbilityValues"
+		{
+			"duration"
+			{
+				"value" "1.2 1.3 1.4 1.5"
+			}
+			"damage"
+			{
+				"value" "100 140 180 220"
+			}
+			"tick_interval"
+			{
+				"value"	"0.1"
+			}
+			"health_threshold_pct"
+			{
+				"value"	"90"
+			}
+		}
+	}
+
+	"black_dragon_fireball" // Searing Swoop
+	{
+		"ReduxPerks"                                                           "dragon | fire | neutral"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCooldown"													   "15 14 13 12"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"			"150 160 170 180"
+				"affected_by_aoe_increase"		"1"
+			}
+			"damage"			"65 75 85 95"
+			"duration"			"6 7 8 9"
+			"burn_interval"			"0.5"
+			"dive_length"			"800"
+			"dive_width"
+			{
+				"value"			"400"
+				"affected_by_aoe_increase"		"1"
+			}
+			"dive_duration"			"1.9"
+			"fireball_spacing"			"225"
+			"fireball_forward_offset"			"150"
+			"player_cast_point"			"0.3"
+			"neutral_chance_to_cast"			"60"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"satyr_trickster_purge"
+	{
+		"ReduxFlags"                                                           "support | doNotRandom"
+		"ReduxPerks"                                                           "support | neutral | lightning"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityManaCost"                                                      "120 110 100 90" // buffed
+		"AbilityCastRange"													   "450 500 550 600" // buffed
+
+		"AbilityValues"
+		{
+			"purge_rate"
+			{
+				"value" "5"
+			}
+			"duration" // slow duration
+			{
+				"value" "4 5 6 7"
+			}
+			"base_slow"				"80"
+			"summon_damage"
+			{
+				"value" "400 600 800 1000"
+			}
+			"neutral_chance_to_cast"			"40"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"roshan_spell_block"
+	{
+		"ReduxFlags"                                                           "tank | doNotRandom"
+		"ReduxPerks"                                                           "neutral"
+		"ReduxCost"                                                            "120"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCooldown"               "15.0 12.0 9.0 6.0"
+
+		"AbilityValues"
+		{
+			"status_resistance"			"25 26 27 28"
+		}
+	}
+
+	"roshan_bash"
+	{
+		"ReduxFlags"                                                           "attack_modifier | bash | stun"
+		"ReduxPerks"                                                           "attack_modifier | bash | neutral"
+		"ReduxCost"                                                            "120"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"bash_chance"
+			{
+				"value" "15 17 19 21"
+			}
+			"bonus_damage"
+			{
+				"value" "50 70 90 110"
+			}
+			"stun_duration"
+			{
+				"value" "1.65"
+			}
+		}
+	}
+
+	"satyr_soulstealer_mana_burn"
+	{
+		"ReduxFlags"                                                           "mana | doNotRandom"
+		"ReduxPerks"                                                           "neutral | lightning"
+
+		"MaxLevel"                      "4"
+
+		"AbilityCooldown"				"18.0 13.5 9.0 4.5"		// trying to make Mana Burn viable as a "Hero" ability, not creep
+
+		"AbilityValues"
+		{
+			"burn_amount"			"20 40 60 80" // buffed
+			"int_multiplier"		"1 1.5 2 2.5"
+		}
+	}
+
+	"polar_furbolg_ursa_warrior_thunder_clap"
+	{
+		"ReduxPerks"                                                           "neutral | lightning"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityDamage"                                                        "150 200 250 350"
+		"AbilityCooldown"                                                      "12 11 10 9"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"			"300 340 380 420"
+				"affected_by_aoe_increase"		"1"
+			}
+			"movespeed_slow"		"-25 -30 -35 -40"
+			"attackspeed_slow"		"-25 -30 -35 -40"
+			"duration"				"3.0 3.25 3.5 3.75"
+			"neutral_chance_to_cast"			"100"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"furbolg_enrage_attack_speed"
+	{
+		"ReduxFlags"                                                           "support | doNotRandom"
+		"ReduxPerks"                                                           "support | neutral | rage"
+
+		"MaxLevel"						"4"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"bonus_aspd"
+			{
+				"value" "120 150 180 210"
+			}
+			"duration"
+			{
+				"value" "5 6 7 8"
+			}
+			"radius"
+			{
+				"value" "700 1000 1300 1600"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"furbolg_enrage_damage"
+	{
+		"ReduxFlags"                                                           "support | doNotRandom"
+		"ReduxPerks"                                                           "support | neutral | rage"
+
+		"MaxLevel"						"4"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"AbilityValues"
+		{
+			"bonus_dmg_pct"
+			{
+				"value" "60 80 100 120"
+			}
+			"duration"
+			{
+				"value" "5 6 7 8"
+			}
+			"radius"
+			{
+				"value" "700 1000 1300 1600"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"centaur_khan_war_stomp"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "neutral | earth"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCooldown"                                                      "12 11 10 9"
+		"AbilityDamage"														   "50 125 200 275"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"						"250 275 300 325"
+				"affected_by_aoe_increase"		"1"
+			}
+			"non_hero_stun_duration"		"3.0 3.2 3.4 3.6"
+			"hero_stun_duration"			"1.6 1.8 2.0 2.2"
+			"neutral_chance_to_cast"			"100"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"gnoll_assassin_envenomed_weapon"
+	{
+		"ReduxFlags"                                                           "attack_modifier | doNotRandom"
+		"ReduxPerks"                                                           "attack_modifier | neutral | poison"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"damage_per_second"
+			{
+				"value" "0 20 40 80"
+			}
+			"non_hero_duration"
+			{
+				"value" "20"
+			}
+			"hero_duration"
+			{
+				"value" "2 3 4 5"
+			}
+			"regen_reduction"
+			{
+				"value" "75 80 85 90"
+			}
+		}
+	}
+
+	"roshan_slam"
+	{
+		"ReduxPerks"                                                           "neutral | earth"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCooldown"                                                      "10 9 8 7"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value" "350"
+				"affected_by_aoe_increase"	"1"
+			}
+			"slow_duration"
+			{
+				"value" "4 4.25 4.5 4.75"
+			}
+			"slow_amount"
+			{
+				"value" "50 55 60 65"
+			}
+			"damage"
+			{
+				"value" "70 120 170 220"
+			}
+			"damage_growth"
+			{
+				"value" "10 15 20 25"
+			}
+			"damage_bonus_creeps"
+			{
+				"value"	"100"
+			}
+		}
+	}
+
+	"mudgolem_cloak_aura"
+	{
+		"ReduxFlags"    "support | tank"
+		"ReduxPerks"	"aura | neutral | support"
+
+		"MaxLevel"                      "4"
+
+		"AbilityValues"
+		{
+			"bonus_magical_armor"
+			{
+				"value" "10 12 14 16"
+			}
+			"bonus_magical_armor_creeps"
+			{
+				"value" "20 24 28 32"
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"broodmother_poison_sting"
+	{
+		"ReduxFlags"                                                           "attack_modifier | doNotRandom"
+		"ReduxPerks"                                                           "attack_modifier | poison"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"movement_speed"		"-6 -9 -12 -15"
+			"duration_hero"			"2.0"
+			"duration"				"6.0"
+		}
+	}
+
+	"big_thunder_lizard_wardrums_aura"
+	{
+		"ReduxFlags"    "support"
+		"ReduxPerks"	"aura | neutral | support"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"speed_bonus" // buffed
+			{
+				"value" "25 30 35 40"
+			}
+			"accuracy" // buffed
+			{
+				"value" "40 45 50 55"
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"forest_troll_high_priest_mana_aura"
+	{
+		"ReduxFlags"                                                           "mana | support"
+		"ReduxPerks"                                                           "aura | neutral | support"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"mana_regen"
+			{
+				"value" "1.75 4.5 7.0 9.5" // buffed
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"allow_multiple"
+			{
+				"value" "0"
+			}
+		}
+	}
+
+	"forest_troll_high_priest_heal"
+	{
+		"ReduxFlags"                    "support"
+		"ReduxPerks"                    "support | neutral"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastRange"				"350 450 550 650" // buffed
+		"AbilityCooldown"				"10 8 6 4" // buffed
+
+		"AbilityValues"
+		{
+			"health"
+			{
+				"value" "100 150 200 250" // buffed
+			}
+			"neutral_chance_to_cast"			"100"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"satyr_hellcaller_unholy_aura"
+	{
+		"ReduxFlags"                                                           "support | tank"
+		"ReduxPerks"                                                           "aura | neutral | support"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"health_regen"
+			{
+				"value" "3.0 6.0 9.0 12.0" // buffed
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"satyr_hellcaller_shockwave"
+	{
+		"ReduxPerks"                                                           "neutral | skillshot"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCastRange"                                                     "1480" // radius_start + radius_end + distance
+		"AbilityDamage"                                                        "150 200 250 300" // buffed
+
+		"AbilityValues"
+		{
+			"speed"					"900"
+			"radius_start"
+			{
+				"value"								"180"
+				"affected_by_aoe_increase"			"1"
+			}
+			"radius_end"
+			{
+				"value"								"200"
+				"affected_by_aoe_increase"			"1"
+			}
+			"distance"				"1100"
+			"neutral_chance_to_cast"			"60"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"enraged_wildkin_tornado" // dmg of this ability is defined in tornado_tempest
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "neutral | channeled | nature"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastRange"				"500 900 1300 1700" // buffed
+		"AbilityCooldown"				"32 30 28 26" // buffed
+	}
+
+	"enraged_wildkin_hurricane"
+	{
+		"ReduxFlags"	"support"
+		"ReduxPerks"	"neutral | enemymoving | support | nature"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastRange"				"400 600 800 1000"
+		"AbilityCastPoint"				"0"
+		"AbilityCooldown"				"30.0 23.0 16.0 9.0"
+		"AbilityManaCost"				"100 90 80 70"
+
+		"AbilityValues"
+		{
+			"distance"
+			{
+				"value" "400 500 600 700"
+			}
+			"neutral_chance_to_cast"			"60"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"ancient_rock_golem_weakening_aura"
+	{
+		"ReduxPerks"	"aura | neutral" // not support because it affects enemies
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"armor_reduction"	"3 4 5 6"
+			"radius"
+			{
+				"value"		"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"black_drake_magic_amplification_aura"
+	{
+		"ReduxPerks"	"aura | dragon | neutral" // not support because it affects enemies
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"spell_amp"			"5 10 15 20" // buffed
+			"radius"
+			{
+				"value"		"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"frostbitten_golem_time_warp_aura"
+	{
+		"ReduxFlags"	"support"
+		"ReduxPerks"	"aura | neutral | support"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"bonus_cdr"			"8 10 12 14" // buffed
+			"radius"
+			{
+				"value"	"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"kobold_disarm"
+	{
+		"ReduxFlags"	                "disarm_break"
+		"ReduxPerks"	                "neutral | skillshot"
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"9 8 7 6"
+	}
+
+	"berserker_troll_break"
+	{
+		"ReduxFlags"	        "disarm_break"
+		"ReduxPerks"	        "neutral | skillshot"
+
+		"MaxLevel"				"4"
+
+		"AbilityCooldown"		"9 8 7 6"
+	}
+
+	"harpy_scout_take_off"
+	{
+		"ReduxFlags"	"mobility"
+		"ReduxPerks"	"neutral | mobility"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastPoint"				"1.5 1.0 0.5 0.0" // buffed
+		"AbilityCooldown"				"10 9 8 7" // buffed
+		"AbilityManaCost"				"20"
+
+		"AbilityValues"
+		{
+			"move_speed_penalty"
+			{
+				"value" "50 25 0 -25" // buffed
+			}
+			"cost_per_second"
+			{
+				"value" "4 3 2 1" // buffed
+			}
+		}
+	}
+
+	"kobold_tunneler_prospecting"
+	{
+		"ReduxFlags"		"support"
+		"ReduxPerks"		"aura | gold | neutral | support"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"gpm_aura"
+			{
+				"value" "20 50 80 110" // buffed
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"forest_troll_high_priest_heal_amp_aura"
+	{
+		"ReduxFlags"	"support"
+		"ReduxPerks"	"aura | neutral | support"
+
+		"MaxLevel"				"4"
+
+		"AbilityValues"
+		{
+			"heal_amp"
+			{
+				"value" "15 25 35 45" // buffed
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"fel_beast_haunt"
+	{
+		"ReduxFlags"                                                           "silence"
+		"ReduxPerks"                                                           "silence | neutral | undead"
+
+		"MaxLevel"				"4"
+
+		"AbilityCastRange"		"600 700 800 900"
+		"AbilityCooldown"		"15 13 11 7"
+
+		"AbilityValues"
+		{
+			"projectile_speed"	"500 600 700 800" // AbilityCastRange - 100
+			"duration"				"3 4 5 6" // buffed
+		}
+	}
+
+	"hill_troll_rally"
+	{
+		"ReduxFlags"		"support"
+		"ReduxPerks"		"aura | neutral | support | undead"
+
+		"MaxLevel"				"4"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"damage_bonus"
+			{
+				"value" "3 6 12 24" // extremely buffed
+			}
+		}
+	}
+
+	"giant_wolf_intimidate"
+	{
+		"ReduxPerks"		"neutral | rage"
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"16.0 15.0 14.0 13.0" // buffed
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"						"350 400 450 500" // buffed
+				"affected_by_aoe_increase"		"1"
+			}
+			"damage_reduction"				"60"
+			"duration"			"4.0 4.5 5.0 5.5" // buffed
+			"neutral_chance_to_cast"			"60"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"ogre_bruiser_ogre_smash"
+	{
+		"ReduxFlags"		"stun"
+		"ReduxPerks"		"neutral | skillshot | channeled"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastPoint"				"2.8 2.3 1.8 1.3" // buffed
+		"AbilityCooldown"				"12.0 11.0 10.0 9.0" // buffed
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"			"200 210 220 230"
+				"affected_by_aoe_increase"		"1"
+			}
+			"damage"						"200 250 300 400"
+			"damage_pct"					"8 10 12 14" // buffed
+			"hero_stun_duration"			"2.4"
+			"player_cast_point"					"1.4 1.3 1.2 1.1" // buffed
+			"neutral_chance_to_cast"			"25"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"warpine_raider_seed_shot" // Snowball Shot
+	{
+		"ReduxPerks"                                                           "neutral | ice"
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"15 14 13 12" // buffed
+		"AbilityCastRange"				"575 625 675 725" // buffed
+		"AbilityManaCost"				"100 110 120 130" // nerfed
+
+		"AbilityValues"
+		{
+			"damage"					"70 100 130 160" // buffed
+			"bounces"					"4 6 8 12"
+			"bounce_range"				"500"
+			"duration"					"1.0 1.5 2.0 2.5" // buffed
+			"slow"						"100"
+			"bounce_delay"				"0.3 0.25 0.2 0.15" // buffed
+			"neutral_chance_to_cast"			"60"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"kobold_taskmaster_speed_aura"
+	{
+		"ReduxFlags"                                                           "mobility | support"
+		"ReduxPerks"                                                           "aura | mobility | neutral | support"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"bonus_movement_speed"
+			{
+				"value" "12 15 18 21" // buffed
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"granite_golem_hp_aura"
+	{
+		"ReduxFlags"                                                           "support | tank"
+		"ReduxPerks"                                                           "aura | earth | neutral | support"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"bonus_hp"
+			{
+				"value" "16 18 20 22" // buffed
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"ice_shaman_incendiary_bomb"
+	{
+		"ReduxPerks"                                                           "ice | fire | neutral"
+		"ReduxCost"                                                            "40"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCastRange"				"700 725 750 800"
+		"AbilityCooldown"				"30 25 20 15" // buffed
+		"AbilityManaCost"				"100 95 90 80"
+
+		"AbilityValues"
+		{
+			"duration"							"8"
+			"burn_damage"						"50 70 90 110" // buffed
+			"building_damage_pct"				"25 40 55 70" // buffed
+			"health_threshold_pct"				"90"
+			"neutral_chance_to_cast"			"60"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"enraged_wildkin_toughness_aura"
+	{
+		"ReduxFlags"                                                           "support | tank"
+		"ReduxPerks"                                                           "aura | neutral | support"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"bonus_armor"
+			{
+				"value" "3 5 7 9" // buffed
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"tusk_walrus_kick"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "enemymoving"
+		"ReduxCost"                                                            "20"
+
+		//"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_VECTOR_TARGETING"
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"12 11 10 9"
+
+		"AbilityValues"
+		{
+			"air_time"					"1.0"
+			"push_length"				"1400"
+			"move_slow"					"40"
+			"slow_duration"				"2 2.5 3 3.5"
+			"damage"
+			{
+				"value"					"100 250 400 550" // nerfed intentionally
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"search_radius"
+			{
+				"value"			"250"
+				"affected_by_aoe_increase"	"1"
+			}
+			"creep_cooldown_reduction_pct"	"50"
+		}
+	}
+
+	"dark_troll_warlord_raise_dead"
+	{
+		"ReduxFlags"                                                           "summon"
+		"ReduxPerks"                                                           "neutral | summon_non_ult | undead"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // sitting in fountain and lag
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCooldown"                                                      "20.0 16.0 12.0 8.0"
+
+		"AbilityValues"
+		{
+			"duration"				"35.0"
+			"skeletons_created"		"3"
+			"skeletons_health"		"250 275 300 375"
+			"skeletons_damage"		"12 15 18 21"
+			"neutral_chance_to_cast"			"100"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"dark_troll_warlord_ensnare"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "neutral"
+
+		"MaxLevel"                     	"4"
+
+		"AbilityCastRange"				"550 625 700 825"
+		"AbilityCooldown"				"15.0 14.0 13.0 12.0" // buffed
+
+		"AbilityValues"
+		{
+			"duration"
+			{
+				"value" "1.75 2.75 3.75 4.75" // buffed
+			}
+			"net_speed"
+			{
+				"value" "1500"
+			}
+			"neutral_chance_to_cast"			"50"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"blue_dragonspawn_overseer_devotion_aura"
+	{
+		"ReduxFlags"                                                           "support | tank"
+		"ReduxPerks"                                                           "aura | dragon | neutral | support"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"bonus_armor"
+			{
+				"value" "3 5 7 9" // buffed
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"centaur_khan_endurance_aura"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "aura | neutral | support"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"bonus_attack_speed"
+			{
+				"value" "15 30 45 60" // buffed
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"harpy_storm_chain_lightning"
+	{
+		"ReduxPerks"                                                           "neutral | lightning"
+
+		"MaxLevel"                      "4"
+
+		"AbilityManaCost"				"60 70 80 90" // nerfed
+
+		"AbilityValues"
+		{
+			"initial_damage"
+			{
+				"value" "130 180 230 280" // buffed, dont overbuff! reminder: 4s cd
+			}
+			"jump_range"
+			{
+				"value" "500 550 600 650"
+			}
+			"jump_delay"
+			{
+				"value" "0.25 0.22 0.19 0.16" // buffed
+			}
+			"damage_percent_loss"
+			{
+				"value" "25.0 20.0 15.0 10.0"
+			}
+			"max_targets"
+			{
+				"value" "4 6 8 10" // buffed
+			}
+			"neutral_chance_to_cast"			"60"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"black_dragon_dragonhide_aura"
+	{
+		"ReduxFlags"                                                           "support | tank"
+		"ReduxPerks"                                                           "aura | dragon | neutral | support"
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"bonus_armor"
+			{
+				"value" "3 5 7 9" // buffed
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"ogre_magi_frost_armor"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support | neutral | ice"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityTextureName"                                                   "custom/ice_armor_lod"
+
+		"AbilityValues"
+		{
+			"armor_bonus"
+			{
+				"value" "4 6 8 11" // buffed
+			}
+			"duration"
+			{
+				"value" "45" // reminder: 5s cd
+			}
+			"movespeed_slow"
+			{
+				"value" "-22 -24 -26 -30"
+			}
+			"attackspeed_slow"
+			{
+				"value" "-22 -24 -26 -30"
+			}
+			"slow_duration"
+			{
+				"value" "5"
+			}
+		}
+	}
+
+	"big_thunder_lizard_frenzy"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support | neutral | rage"
+
+		"MaxLevel"                      "4"
+
+		"AbilityValues"
+		{
+			"attackspeed_bonus"
+			{
+				"value" "75 90 105 120" // buffed
+			}
+			"duration"
+			{
+				"value" "8" // reminder: 8s cd
+			}
+		}
+	}
+
+	"alpha_wolf_command_aura"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "aura | neutral | support"
+		"ReduxCost"                                                            "20"
+
+		"MaxLevel"                      "4"
+
+		"AbilityValues"
+		{
+			"bonus_damage_pct"	"20 25 30 35" // buffed
+			"radius"
+			{
+				"value"		"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"spawnlord_aura"
+	{
+		"ReduxFlags"		"support | tank"
+		"ReduxPerks"		"aura | neutral | support"
+		"ReduxCost"			"10"
+
+		"MaxLevel"			"4"
+
+		"AbilityValues"
+		{
+			"lifesteal"
+			{
+				"value" "10 14 18 22" // buffed
+			}
+			"hp_regen"
+			{
+				"value" "10 11 12 13" // buffed
+			}
+			"radius"
+			{
+				"value" "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"black_dragon_splash_attack"
+	{
+		"ReduxFlags"                                                           "aoe_attack | attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier | dragon | neutral"
+		"ReduxCost"                                                            "80"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"range"
+			{
+				"value"			"250 300 350 400"
+				"affected_by_aoe_increase"		"1"
+			}
+			"damage_percent"			"100"
+		}
+	}
+
+	"ghost_frost_attack"
+	{
+		"ReduxFlags"                                                           "attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier | ice | neutral | undead"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityValues"
+		{
+			"movespeed_slow"
+			{
+				"value" "-25 -28 -31 -37"
+			}
+			"attackspeed_slow"
+			{
+				"value" "-25 -28 -31 -37"
+			}
+			"duration"
+			{
+				"value" "1.5 2.0 2.5 3.0" // buffed
+			}
+		}
+	}
+
+	"giant_wolf_critical_strike"
+	{
+		"ReduxFlags"                                                           "attack_modifier | crit | doNotRandom"
+		"ReduxPerks"                                                           "attack_modifier | neutral"
+
+		"MaxLevel"                                                             "1" // putting more values does not work
+
+		"AbilityValues"
+		{
+			"crit_chance"
+			{
+				"value" "20" // putting more values does not work
+			}
+			"crit_mult"
+			{
+				"value" "200"
+			}
+		}
+	}
+
+	"alpha_wolf_critical_strike"
+	{
+		"ReduxFlags"                                                           "attack_modifier | crit | doNotRandom"
+		"ReduxPerks"                                                           "attack_modifier | neutral"
+
+		"MaxLevel"                                                             "4"
+	}
+
+	"spawnlord_master_stomp"
+	{
+		"ReduxFlags"                    "physical"
+		"ReduxPerks"                    "neutral | physical | earth"
+
+		"MaxLevel"      				"4"
+
+		"AbilityCastPoint"				"0.4 0.3 0.2 0.1" // buffed
+		"AbilityCooldown"				"12.0 11.0 10.0 9.0" // buffed
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value" "300"
+				"affected_by_aoe_increase"	"1"
+			}
+			"damage"
+			{
+				"value" "200 225 250 275" // buffed
+			}
+			"duration"
+			{
+				"value" "6 6.5 7 7.5" // buffed
+			}
+			"armor_reduction_pct" // reduces base armor
+			{
+				"value" "50 60 70 80" // buffed
+			}
+			"neutral_chance_to_cast"			"60"
+			"neutral_cast_attempt_cooldown"		"8"
+		}
+	}
+
+	"mud_golem_hurl_boulder"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "neutral | earth"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCooldown"				"30 24 18 12" // buffed
+
+		"AbilityValues"
+		{
+			"damage"					"75 150 225 300" // buffed
+			"damage_creeps"				"150 300 450 600" // damage x 2
+			"duration"					"0.5 1.0 1.5 2.0" // buffed
+			"speed"						"800"
+		}
+	}
+
+	"big_thunder_lizard_slam"
+	{
+		"ReduxPerks"                                                           "neutral | earth"
+
+		"MaxLevel"						"4"
+
+		"AbilityDamage"					"100 150 200 250" // slams 3 times so poor scaling
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"			"550"
+				"affected_by_aoe_increase"		"1"
+			}
+			"base_radius"
+			{
+				"value"			"550"
+				"affected_by_aoe_increase"		"1"
+			}
+			"radius_increment_per_pulse"	"-100"
+			"pulse_count"			"3"
+			"pulse_interval"		"0.3"
+			"movespeed_slow"		"-50"
+			"attack_slow_tooltip"	"-50"
+			"duration"				"2.0 2.5 3.0 3.5"
+		}
+	}
+
+	"blue_dragonspawn_overseer_evasion"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "dragon | neutral"
+
+		"MaxLevel"                      "1" // putting more values does not work
+
+		"AbilityValues"
+		{
+			"evasion_chance_pct"
+			{
+				"value" "15" // putting more values does not work
+			}
+		}
+	}
+
+	"blue_dragonspawn_sorcerer_evasion"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "dragon | neutral"
+
+		"MaxLevel"                      "1" // putting more values does not work
+
+		"AbilityValues"
+		{
+			"evasion_chance_pct"
+			{
+				"value" "15" // putting more values does not work
+			}
+		}
+	}
+
+	"treant_eyes_in_the_forest"
+	{
+		"ReduxFlags"                                                           "support | invis | upgradeable"
+		"ReduxPerks"                                                           "support | nature"
+		"ReduxCost"                                                            "20"
+
+		//"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+
+		"MaxLevel"                      "4"
+
+		"AbilityCastRange"				"350 400 450 500"
+		"AbilityCharges"				"2"
+		"AbilityChargeRestoreTime"		"135 100 65 30"
+
+		"AbilityValues"
+		{
+			"vision_aoe"
+			{
+				"value"						"800"
+				"affected_by_aoe_increase"	"1"
+			}
+
+			"hits_to_kill"					"2"
+			"duration"						"360 380 400 420"
+			"max_eyes"						"0"
+		}
+	}
+
+	"visage_summon_familiars_stone_form"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE | DOTA_ABILITY_BEHAVIOR_ALT_CASTABLE"
+
+		"MaxLevel"                                                             "4"
+
+		"AbilityCooldown"                                                      "11 10 9 8"
+
+		"AbilityValues"
+		{
+			"stun_radius"
+			{
+				"value"						"375"
+				"affected_by_aoe_increase"	"1"		// stun_radius will pull from owner's visage_stone_form_self_cast
+			}
+			"stun_delay"						"0.55"
+			"stun_damage"						"60 100 140 180"
+			"stun_duration"						"0.8 1.0 1.2 1.4"
+			"stone_duration"					"6.0"
+			"hp_regen"							"150 175 200 225"
+		}
+
+		"ReduxFlags"                                                           "stun | doNotRandom"
+		"ReduxPerks"                                                           "earth"
+		"ReduxCost"                                                            "120"
+	}
+
+	"phoenix_supernova"
+	{
+		"ReduxFlags"                                                           "upgradeable | stun | cooldown"
+		"ReduxPerks"                                                           "fire | transformation"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // trolling and invulnerability
+	}
+
+	"puck_dream_coil"
+	{
+		"ReduxFlags"                                                           "instant_attacks | stun | upgradeable"
+	}
+
+	"queenofpain_sonic_wave"
+	{
+		"ReduxPerks"                                                           "skillshot | enemymoving"
+	}
+
+	"shadow_demon_demonic_purge"
+	{
+		"ReduxFlags"                                                           "upgradeable"
+		"ReduxPerks"                                                           "demon"
+	}
+
+	"shadow_demon_demonic_cleanse"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "demon | support"
+	}
+
+	"shadow_demon_disseminate"
+	{
+		"ReduxFlags"                                                           "support | tank"
+		"ReduxPerks"                                                           "demon"
+	}
+
+	"spirit_breaker_nether_strike"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility | blink"
+	}
+
+	"ursa_enrage"
+	{
+		"ReduxFlags"                                                           "upgradeable | tank | wtfAutoBan"
+		"ReduxPerks"                                                           "rage | transformation"
+		"ReduxCost"                                                            "10"
+		"ReduxBans"                                                            "tinker_rearm" // invulnerability
+	}
+
+	"visage_summon_familiars"
+	{
+		"ReduxFlags"                                                           "summon"
+		"ReduxCost"                                                            "0"
+		"ReduxBans"                                                            "arc_warden_tempest_double | meepo_divided_we_stand"
+	}
+
+	"shadow_demon_disruption"
+	{
+		"ReduxFlags"                                                           "stun | support | illusion | wtfAutoBan"
+		"ReduxPerks"                                                           "support | illusion | demon"
+		"ReduxBans"                                                            "tinker_rearm | dazzle_bad_juju_redux | arc_warden_tempest_double | meepo_divided_we_stand" // trolling and invulnerability
+		"ReduxCost"                                                            "20"
+	}
+
+	"templar_assassin_psionic_trap"
+	{
+		"ReduxFlags"                                                           "invis | doNotRandom"
+		"ReduxPerks"                                                           "trap"
+	}
+
+	"tusk_snowball"
+	{
+		"ReduxFlags"                                                           "support | mobility | stun | wtfAutoBan"
+		"ReduxPerks"                                                           "support | mobility | ice"
+		"ReduxBans"                                                            "tinker_rearm | dazzle_bad_juju_redux | arc_warden_tempest_double | meepo_divided_we_stand" // trolling and invulnerability
+	}
+
+	"tusk_ice_shards"
+	{
+		"ReduxPerks"                                                           "ice | skillshot"
+	}
+
+	"wisp_tether"
+	{
+		"ReduxFlags"                                                           "instant_attacks | support | mobility"
+		"ReduxPerks"                                                           "support | light | mobility"
+		"ReduxBans"                                                            "spell_lab_symbiotic | life_stealer_infest"
+		"ReduxCost"                                                            "10"
+	}
+
+	"wisp_relocate"
+	{
+		"ReduxFlags"                                                           "support | mobility"
+		"ReduxPerks"                                                           "support | mobility | light | teleport"
+	}
+
+	"wisp_overcharge"
+	{
+		"ReduxPerks"                                                           "light | lightning"
+	}
+
+	"treant_living_armor"
+	{
+		"ReduxFlags"                                                           "support | tank"
+		"ReduxPerks"                                                           "support | nature"
+	}
+
+	"spirit_breaker_empowering_haste"
+	{
+		"ReduxFlags"                                                           "support | semi_passive"
+		"ReduxPerks"                                                           "aura | support"
+		"AbilityCooldown"				"20 18 16 14"
+		"AbilityValues"
+		{
+			"bonus_movespeed_pct_self"
+			{
+				"value" "10 14 18 22"
+			}
+			"bonus_movespeed_pct_allies"
+			{
+				"value" "6 8 10 12"
+			}
+			"aura_radius"
+			{
+				"value" "1200"
+			}
+			"bonus_movespeed_pct_extra"
+			{
+				"value" "4 8 12 16"
+			}
+			"duration"
+			{
+				"value" "6 7 8 9"
+			}
+		}
+	}
+
+	"phoenix_sun_ray"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support | fire | self_damage | light"
+		"ReduxBans"                                                            "batrider_sticky_napalm"
+	}
+
+	"slardar_amplify_damage"
+	{
+		"ReduxPerks"                                                           "water"
+	}
+
+	"troll_warlord_battle_trance"
+	{
+		"ReduxFlags"                                                           "wtfAutoBan"
+		"ReduxPerks"                                                           "rage | transformation"
+		"ReduxBans"                                                            "tinker_rearm | dazzle_bad_juju_redux" // invulnerability
+	}
+
+	"void_spirit_astral_step"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility | blink"
+		"ReduxCost"                                                            "30"
+	}
+
+	"void_spirit_dissimilate"
+	{
+		"ReduxFlags"                                                           "mobility | wtfAutoBan"
+		"ReduxPerks"                                                           "mobility"
+		"ReduxBans"                                                            "tinker_rearm | dazzle_bad_juju_redux" // invulnerability
+	}
+
+	"phantom_lancer_doppelwalk"
+	{
+		"ReduxFlags"                                                           "mobility | illusion | wtfAutoBan"
+		"ReduxPerks"                                                           "mobility | illusion"
+		"ReduxCost"                                                            "20"
+		"ReduxBans"                                                            "tinker_rearm | dazzle_bad_juju_redux | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+	}
+
+	"shredder_timber_chain"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility | scientific | skillshot"
+	}
+
+	"treant_natures_guise"
+	{
+		"ReduxFlags"                   	"mobility | invis | semi_passive"
+		"ReduxPerks"                    "mobility | invis | nature"
+		"ReduxCost"                     "10" // it's invis afterall
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		"MaxLevel"						"4"
+		"Innate"						"1"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"			"200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"grace_time"				"2 2.25 2.5 2.75"
+			"cooldown_time"
+			{
+				"value"								"2.75"
+			}
+			"movement_bonus"
+			{
+				"value"							"10 12 14 16"
+				"special_bonus_unique_treant_12"			"+2.5"
+			}
+			"AbilityCooldown"
+			{
+				"value"							"50"
+				"hero_levelup"					"-3"
+				"levelup_interval"				"2"
+			}
+			"shard_root_time"					"0"
+			"shard_by_tree_root_time"			"0"
+			"shard_damage"						"0"
+			"attack_damage_pct"					"0"
+			"shard_cooldown"					"0"
+		}
+	}
+
+	"broodmother_spin_web"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility"
+		"ReduxCost"                                                            "10"
+	}
+
+	"slark_shadow_dance"
+	{
+		"ReduxFlags"                                                           "mobility | invis | wtfAutoBan"
+		"ReduxPerks"                                                           "mobility | invis"
+		"ReduxCost"                                                            "90"
+		"ReduxBans"                                                            "tinker_rearm | dazzle_bad_juju_redux" // invulnerability
+	}
+
+	"templar_assassin_meld"
+	{
+		"ReduxFlags"                                                           "invis | physical"
+		"ReduxPerks"                                                           "invis | physical"
+		"ReduxCost"                                                            "10"
+	}
+
+	"queenofpain_blink"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility | blink"
+		"ReduxCost"                                                            "100"
+		"ReduxBans"                                                            "nyx_assassin_burrow | nyx_assassin_burrow_redux"
+	}
+
+	"spirit_breaker_charge_of_darkness"
+	{
+		"ReduxFlags"                                                           "mobility | stun"
+		"ReduxPerks"                                                           "mobility"
+		"ReduxCost"                                                            "30"
+	}
+
+	"phoenix_icarus_dive"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "dragon | fire | mobility | self_damage"
+		"ReduxBans"                                                            "batrider_sticky_napalm"
+	}
+
+	"phantom_lancer_phantom_edge"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility | undead"
+	}
+
+	"puck_phase_shift"
+	{
+		"ReduxFlags"                                                           "instant_attacks | wtfAutoBan"
+		"ReduxPerks"                                                           "channeled"
+		"ReduxBans"                                                            "tinker_rearm" // invulnerability
+		"ReduxCost"                                                            "120"
+	}
+
+	"slardar_sprint"
+	{
+		"ReduxFlags"                                                           "mobility"
+		"ReduxPerks"                                                           "mobility | water"
+	}
+
+	"slark_pounce"
+	{
+		"ReduxFlags"                                                           "mobility | upgradeable"
+		"ReduxPerks"                                                           "mobility | water | skillshot"
+	}
+
+	"shredder_reactive_armor"
+	{
+		"ReduxFlags"                                                           "tank | upgradeable"
+		"ReduxPerks"                                                           "scientific"
+		"ReduxCost"                                                            "40"
+	}
+
+	"slardar_bash"
+	{
+		"ReduxFlags"                                                           "bash | attack_modifier | physical"
+		"ReduxPerks"                                                           "bash | attack_modifier | physical"
+		"ReduxCost"                                                            "120"
+	}
+
+	"spirit_breaker_greater_bash"
+	{
+		"ReduxFlags"                                                           "bash | attack_modifier"
+		"ReduxPerks"                                                           "bash | attack_modifier | enemymoving"
+		"ReduxCost"                                                            "120"
+	}
+
+	"troll_warlord_berserkers_rage"
+	{
+		"ReduxFlags"                                                           "attack_modifier | semi_passive"
+		"ReduxPerks"                                                           "attack_modifier | rage"
+		"ReduxCost"                                                            "30"
+		//"ReduxBans"                                                            "lone_druid_true_form" // uncomment if switch stance is part of this ability again
+	}
+
+	"tusk_walrus_punch"
+	{
+		"ReduxFlags"                                                           "crit | attack_modifier | bash"
+		"ReduxPerks"                                                           "attack_modifier | bash | enemymoving"
+		"ReduxCost"                                                            "40"
+	}
+
+	"templar_assassin_psi_blades"
+	{
+		"ReduxFlags"                                                           "aoe_attack | attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier | blades"
+		"ReduxCost"                                                            "10"
+	}
+
+	"ursa_fury_swipes"
+	{
+		"ReduxFlags"                                                           "attack_modifier | physical"
+		"ReduxPerks"                                                           "attack_modifier | physical"
+		"ReduxCost"                                                            "80"
+		"ReduxBans"                                                            "ursa_fury_swipes_lod"
+	}
+
+	"slark_essence_shift"
+	{
+		"ReduxFlags"                                                           "attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier | drain"
+		"ReduxCost"                                                            "40" // high value low winrate
+	}
+
+	"broodmother_incapacitating_bite"
+	{
+		"ReduxFlags"                                                           "attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier | poison"
+		"ReduxCost"                                                            "10"
+	}
+
+	"broodmother_insatiable_hunger"
+	{
+		"ReduxPerks"                                                           "rage"
+		"ReduxCost"                                                            "10"
+	}
+
+	"phantom_lancer_juxtapose"
+	{
+		"ReduxFlags"                                                           "attack_modifier | upgradeable"
+		"ReduxPerks"                                                           "attack_modifier | undead"
+		"ReduxCost"                                                            "120" // Made single player because it causes lag
+	}
+
+	"troll_warlord_fervor"
+	{
+		"ReduxFlags"                                                           "attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier | rage"
+		"ReduxCost"                                                            "20" // good value low winrate
+	}
+
+	"slardar_slithereen_crush"
+	{
+		"ReduxFlags"                                                           "stun | physical | upgradeable"
+		"ReduxPerks"                                                           "water | physical"
+	}
+
+	"treant_overgrowth"
+	{
+		"ReduxFlags"                                                           "stun | tank | upgradeable | disarm_break" // tank because of scepter
+		"ReduxPerks"                                                           "nature"
+		"ReduxCost"                                                            "30"
+	}
+
+	"broodmother_spawn_spiderlings"
+	{
+		"ReduxFlags"                                                           "summon | wtfAutoBan"
+		"ReduxCost"                                                            "10"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+	}
+
+	"pangolier_swashbuckle"
+	{
+		"ReduxFlags"                                                           "aoe_attack | instant_attacks | mobility | physical"
+		"ReduxPerks"                                                           "mobility | blades | physical | skillshot"
+		"ReduxBans"                                                            "ursa_fury_swipes | ursa_fury_swipes_lod | obsidian_destroyer_arcane_orb"
+	}
+
+	"pangolier_lucky_shot"
+	{
+		"ReduxFlags"                                                           "attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier"
+		"ReduxCost"                                                            "30" // works for any damage
+	}
+
+	"pangolier_shield_crash"
+	{
+		"ReduxPerks"                                                           "physical"
+		"ReduxFlags"                                                           "physical | tank"
+	}
+
+	"pangolier_gyroshell"
+	{
+		"ReduxFlags"                                                           "mobility | stun | physical"
+		"ReduxPerks"                                                           "mobility | enemymoving | physical | transformation"
+	}
+
+	"puck_waning_rift"
+	{
+		"ReduxFlags"                                                           "silence | mobility"
+		"ReduxPerks"                                                           "silence | mobility"
+	}
+
+	"phantom_lancer_spirit_lance"
+	{
+		"ReduxFlags"                                                           "illusion | wtfAutoBan"
+		"ReduxPerks"                                                           "illusion | undead"
+		"ReduxBans"                                                            "arc_warden_tempest_double | meepo_divided_we_stand" // lag
+	}
+
+	"terrorblade_reflection"
+	{
+		"ReduxFlags"                                                           "illusion"
+		"ReduxPerks"                                                           "illusion | demon"
+	}
+
+	"terrorblade_conjure_image"
+	{
+		"ReduxFlags"                                                           "illusion | wtfAutoBan"
+		"ReduxPerks"                                                           "illusion | demon"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+	}
+
+	"phoenix_fire_spirits"
+	{
+		"ReduxPerks"                                                           "fire | self_damage | skillshot"
+		"ReduxBans"                                                            "batrider_sticky_napalm"
+	}
+
+	"phoenix_launch_fire_spirit"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "skillshot"
+	}
+
+	"tusk_frozen_sigil"
+	{
+		"ReduxFlags"                                                           "summon"
+		"ReduxPerks"                                                           "ice | support | summon_non_ult"
+		//"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"30 29 28 27"
+
+		"AbilityValues"
+		{
+			"sigil_radius"
+			{
+				"value" "650 700 750 800"
+			}
+			"sigil_duration"
+			{
+				"value" "25"
+			}
+			"move_slow" // does not work for some reason
+			{
+				"value" "40 45 50 55"
+			}
+			"attack_slow"
+			{
+				"value" "20 40 60 80"
+			}
+		}
+	}
+
+	"visage_grave_chill"
+	{
+		"ReduxPerks"                                                           "ice | drain | undead"
+	}
+
+	"visage_gravekeepers_cloak"
+	{
+		"ReduxFlags"                                                           "tank | wtfAutoBan"
+		"ReduxPerks"                                                           "undead"
+		"ReduxBans"                                                            "tinker_rearm | dazzle_bad_juju_redux" // invulnerability
+	}
+
+	"shadow_demon_shadow_poison"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "poison | skillshot | demon"
+	}
+
+	"slark_dark_pact"
+	{
+		"ReduxPerks"                                                           "water | self_damage"
+		"ReduxBans"                                                            "batrider_sticky_napalm"
+	}
+
+	"ursa_earthshock"
+	{
+		"ReduxPerks"                                                           "earth"
+	}
+
+	"shredder_chakram"
+	{
+		"ReduxPerks"                        "blades | scientific | skillshot"
+	}
+
+	"shredder_return_chakram"
+	{
+		"ReduxFlags"						"doNotRandom"
+		"ReduxPerks"                        "scientific"
+	}
+
+	"shredder_whirling_death"
+	{
+		"ReduxPerks"                                                           "scientific"
+		"ReduxCost"                                                            "10"
+	}
+
+	"puck_illusory_orb"
+	{
+		"ReduxFlags"                                                           "doNotRandom | mobility"
+		"ReduxPerks"                                                           "light | mobility | skillshot"
+	}
+
+	"wisp_spirits"
+	{
+		"ReduxFlags"                                                           "upgradeable"
+		"ReduxPerks"                                                           "light | skillshot"
+		"ReduxCost"                                                            "10"
+	}
+
+	"treant_leech_seed"
+	{
+		"ReduxFlags"                                                           "attack_modifier | bash | semi_passive | support"
+		"ReduxPerks"                                                           "attack_modifier | autocast_basic | bash | drain | nature | support"
+		"ReduxCost"                                                            "10"
+	}
+
+	"treant_natures_grasp"
+	{
+		"ReduxPerks"                                                           "nature"
+	}
+
+	"troll_warlord_whirling_axes_ranged"
+	{
+		"ReduxFlags"														   "upgradeable"
+		"ReduxPerks"                                                           "blades | skillshot"
+	}
+
+	"troll_warlord_whirling_axes_melee"
+	{
+		"ReduxFlags"														   "upgradeable"
+		"ReduxPerks"                                                           "blades"
+	}
+
+	"necronomicon_warrior_sight"
+	{
+		//"ReduxFlags"                                                           ""
+		"ReduxPerks"                                                           "aura | neutral" // not support because it affects enemies
+
+		"MaxLevel"						"4"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value" "1000 1200 1400 1600" // buffed
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"queenofpain_shadow_strike"
+	{
+		"ReduxFlags"                                                           "upgradeable"
+		"ReduxPerks"                                                           "blades | dagger | poison"
+	}
+
+	"ursa_overpower"
+	{
+		"ReduxPerks"                                                           "rage"
+		"ReduxCost"                                                            "30" // high value low winrate
+		"ReduxBans"                                                            "tusk_walrus_punch"
+	}
+
+	"item_sheepstick"
+	{
+		"ReduxPerks"                                                           "hex | silence"
+	}
+	"item_blink"
+	{
+		"ReduxPerks"                                                           "blades | blink | dagger"
+	}
+	"item_arcane_blink"
+	{
+		"ReduxPerks"                                                           "blades | blink | dagger"
+	}
+	"item_swift_blink"
+	{
+		"ReduxPerks"                                                           "blades | blink | dagger"
+	}
+	"item_overwhelming_blink"
+	{
+		"ReduxPerks"                                                           "blades | blink | dagger"
+	}
+	"item_tpscroll"
+	{
+		"ReduxPerks"                                                           "teleport | channeled"
+	}
+	"item_witch_blade"
+	{
+		"ReduxPerks"                                                           "poison"
+	}
+	"item_travel_boots"
+	{
+		"ReduxPerks"                                                           "teleport"
+	}
+	"item_travel_boots_2"
+	{
+		"ReduxPerks"                                                           "teleport"
+	}
+	"item_soul_ring"
+	{
+		"ReduxPerks"                                                           "self_damage"
+	}
+	"item_meteor_hammer"
+	{
+		"ReduxPerks"                                                           "channeled"
+	}
+	"item_starforge"
+	{
+		"ReduxPerks"                                                           "channeled"
+	}
+	"item_lotus_orb"
+	{
+		"ReduxPerks"                                                           "support"
+	}
+	"item_gem"
+	{
+		"ReduxPerks"                                                           "support"
+	}
+	"item_blood_grenade"
+	{
+		"ReduxPerks"                                                           "blood | self_damage"
+	}
+	"item_bloodslinger"
+	{
+		"ReduxPerks"                                                           "blood | self_damage"
+	}
+	"item_dust"
+	{
+		"ReduxPerks"                                                           "support"
+	}
+
+	"item_ancient_janggo"
+	{
+		"ReduxPerks"                                                           "aura | support"
+	}
+	"item_boots_of_bearing"
+	{
+		"ReduxPerks"                                                           "aura | support"
+	}
+	"item_assault"
+	{
+		"ReduxPerks"                                                           "aura" // not support because it affects enemies too
+	}
+	"item_bloodstone"
+	{
+		"ReduxPerks"                                                           "aura | blood" // not support because it affects enemies
+	}
+	"item_shivas_guard"
+	{
+		"ReduxPerks"                                                           "aura | ice" // not support because it affects enemies
+	}
+	"item_guardian_greaves"
+	{
+		"ReduxPerks"                                                           "aura | support"
+	}
+	"item_headdress"
+	{
+		"ReduxPerks"                                                           "aura | support"
+	}
+	"item_mekansm"
+	{
+		"ReduxPerks"                                                           "aura | support"
+	}
+	"item_arcane_boots"
+	{
+		"ReduxPerks"                                                           "aura | support"
+	}
+	"item_holy_locket"
+	{
+		"ReduxPerks"                                                           "support"
+	}
+	"item_urn_of_shadows"
+	{
+		"ReduxPerks"                                                           "support"
+	}
+	"item_spirit_vessel"
+	{
+		"ReduxPerks"                                                           "support"
+	}
+	"item_disperser"
+	{
+		"ReduxPerks"                                                           "support"
+	}
+	"item_ethereal_blade"
+	{
+		"ReduxPerks"                                                           "support"
+	}
+	"item_sphere"
+	{
+		"ReduxPerks"                                                           "support"
+	}
+	"item_crimson_guard"
+	{
+		"ReduxPerks"                                                           "aura | support"
+	}
+	"item_pipe"
+	{
+		"ReduxPerks"                                                           "aura | support"
+	}
+	"item_vladmir"
+	{
+		"ReduxPerks"                                                           "aura | support"
+	}
+	"item_ristuls_devotion"
+	{
+		"ReduxPerks"                                                           "aura | support"
+	}
+	"item_ring_of_basilius"
+	{
+		"ReduxPerks"                                                           "aura | support"
+	}
+	"item_radiance"
+	{
+		"ReduxPerks"                                                           "aura" // not support because it affects enemies
+	}
+	"item_manta"
+	{
+		"ReduxPerks"                                                           "illusion"
+	}
+	"item_necronomicon"
+	{
+		"ReduxPerks"                                                           "summon_non_ult"
+	}
+	"item_necronomicon_2"
+	{
+		"ReduxPerks"                                                           "summon_non_ult"
+	}
+	"item_necronomicon_3"
+	{
+		"ReduxPerks"                                                           "summon_non_ult"
+	}
+
+	"item_solar_crest"
+	{
+		"ReduxPerks"                                                           "support"
+	}
+	"item_pavise"
+	{
+		"ReduxPerks"                                                           "support"
+	}
+	"item_crellas_crozier"
+	{
+		"ReduxPerks"                                                           "aura" // not support because it affects enemies
+	}
+	"item_force_staff"
+	{
+		"ReduxPerks"                                                           "enemymoving | support"
+	}
+	"item_hurricane_pike"
+	{
+		"ReduxPerks"                                                           "enemymoving" // not support
+	}
+	"item_caduceus"
+	{
+		"ReduxPerks"                                                           "enemymoving | support"
+	}
+
+	"item_orchid"
+	{
+		"ReduxPerks"                                                           "silence"
+	}
+	"item_bloodthorn"
+	{
+		"ReduxPerks"                                                           "silence | blood"
+	}
+	"item_wind_waker"
+	{
+		"ReduxPerks"                                                           "support | nature"
+	}
+
+	"item_mask_of_madness"
+	{
+		"ReduxPerks"                                                           "rage | silence"
+	}
+	"item_satanic"
+	{
+		"ReduxPerks"                                                           "rage"
+	}
+
+	"templar_assassin_trap"
+	{
+		"ReduxPerks"                                                           "trap"
+		"ReduxFlags"                                                           "doNotRandom"
+	}
+
+	"templar_assassin_trap_teleport"
+	{
+		"ReduxPerks"                                                           "mobility | trap | channeled | teleport"
+		"ReduxFlags"                                                           "mobility | doNotRandom"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastPoint"				"0.2"
+		"AbilityChannelTime"			"1.5 1.25 1.0 0.75"
+		"AbilityCooldown"				"10 9 8 7"
+		"AbilityManaCost"				"50"
+
+		"AbilityValues"
+		{
+			"extra_damage"						"300 350 400 450"
+		}
+	}
+
+	"terrorblade_metamorphosis"
+	{
+		"ReduxCost"                                                            "30"
+		"ReduxPerks"                                                           "demon | transformation"
+	}
+
+	"templar_assassin_refraction"
+	{
+		"ReduxFlags"                                                           "tank | physical"
+		"ReduxPerks"                                                           "physical"
+		"ReduxCost"                                                            "20"
+	}
+
+	"puck_ethereal_jaunt"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "blink"
+	}
+
+	"shredder_chakram_2"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "blades | scientific | skillshot"
+	}
+
+	"shadow_demon_shadow_poison_release"
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+	}
+
+	"neutral_spell_immunity"
+	{
+		"ReduxCost"                                                            "500"
+		"ReduxFlags"                                                           "tank"
+		"ReduxPerks"                                                           "neutral"
+	}
+
+	"backdoor_protection"
+	{
+		"ReduxFlags"                                                           "tank"
+		"ReduxCost"                                                            "400"
+	}
+
+	"shredder_flamethrower"
+	{
+		"ReduxPerks"                    "fire"
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"20 19 18 17"
+		"AbilityManaCost"				"100"
+
+		"AbilityValues"
+		{
+			"damage_per_second"		"70 80 90 100"
+			"duration"		"8"
+			"width"
+			{
+				"value"			"275"
+				"affected_by_aoe_increase"	"1"
+			}
+			"length"
+			{
+				"value"			"400"
+				"affected_by_aoe_increase"	"1"
+			}
+			"move_slow_pct"	"30 35 40 45"
+			"building_dmg_pct"	"40 50 60 70"
+			"debuff_linger_duration"	"2.0"
+		}
+	}
+
+	"tusk_tag_team"
+	{
+		"ReduxFlags"                                                           "physical | support"
+		"ReduxPerks"                                                           "ice | physical"
+	}
+
+	"shadow_demon_soul_catcher"
+	{
+		"AbilityTextureName"                                                   "shadow_demon_menace"
+		"ReduxPerks"                                                           "demon | drain"
+	}
+
+	"terrorblade_sunder"
+	{
+		"ReduxFlags"                                                           "support"
+		"ReduxPerks"                                                           "support | demon | self_damage"
+	}
+
+	"spirit_breaker_planar_pocket"
+	{
+		"ReduxFlags"                    "support | tank"
+		"ReduxPerks"                    "support"
+
+		"MaxLevel"						"4"
+
+		"AbilityCastRange"				"700 800 900 1000"
+		"AbilityCooldown"				"30 26 22 18"
+		"AbilityManaCost"				"100"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"		"900"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"				"6 7 8 9"
+			"magic_resistance"		"40 50 60 70"
+			"break_distance"		"900"
+		}
+	}
+
+	"forged_spirit_melting_strike"
+	{
+		"ReduxFlags"                                                           "attack_modifier | doNotRandom"
+		"ReduxPerks"                                                           "attack_modifier | fire"
+
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	"slark_depth_shroud"
+	{
+		"ReduxFlags"                                                           "invis | support | doNotRandom | wtfAutoBan"
+		"ReduxPerks"                                                           "invis | support | water"
+		"ReduxBans"                                                            "tinker_rearm | dazzle_bad_juju_redux | arc_warden_tempest_double | meepo_divided_we_stand" // invulnerability
+		"ReduxCost"                                                            "40"
+
+		"MaxLevel"                      "4"
+
+		"AbilityCooldown"               "75 65 55 45"
+		"AbilityManaCost"               "75"
+
+		"AbilityValues"
+		{
+			"duration"
+			{
+				"value"		"2 2.5 3 3.5"
+			}
+			"radius"
+			{
+				"value"			"225 275 325 375"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"broodmother_sticky_snare"
+	{
+		"ReduxFlags"                    "stun | upgradeable"
+		"ReduxPerks"                    "trap"
+
+		"MaxLevel"                      "4"
+
+		"AbilityCharges"                "2"
+		"AbilityChargeRestoreTime"      "30 25 20 15"
+		"AbilityManaCost"               "70 75 80 85"
+
+		"AbilityValues"
+		{
+			"formation_delay"       "2.0"
+			"root_duration"         "3.0"
+			"damage_per_second"
+			{
+				"value"			"100 125 150 175"
+				"CalculateSpellDamageTooltip" "1"
+			}
+			"count"                 "5 6 7 8"
+			"width"
+			{
+				"value"		"900"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	"troll_warlord_rampage"
+	{
+		"ReduxFlags"                    "support | doNotRandom"
+		"ReduxPerks"                    "support | rage"
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"80 60 40 20"
+		"AbilityManaCost"				"75"
+
+		"AbilityValues"
+		{
+			"attack_speed"
+			{
+				"value" "70 80 90 100"
+			}
+			"status_resistance"
+			{
+				"value" "25 30 35 40"
+			}
+			"duration"
+			{
+				"value" "5 5.5 6 6.5"
+			}
+		}
+	}
+
+	"terrorblade_demon_zeal"
+	{
+		"ReduxPerks"					"demon | self_damage | rage"
+
+		"MaxLevel"                      "4"
+
+		"AbilityCooldown"               "45 40 35 30"
+		"AbilityManaCost"               "0"
+
+		"AbilityValues"
+		{
+			"berserk_bonus_attack_speed"		"100"
+			"berserk_bonus_movement_speed"				"60"
+			"duration"		"25"
+			"hp_regen"		"20 25 30 35"
+			"radius"
+			{
+				"value"	"1200 1500 1800 2100"
+				"affected_by_aoe_increase"	"1"
+			}
+			"health_cost_pct"
+			{
+				"value"					"20"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_PURE"
+			}
+			"reflection_pct"			"0 25 50 75"
+		}
+	}
+
+	"terrorblade_terror_wave"
+	{
+		"ReduxFlags"					"upgradeable | doNotRandom"
+		"ReduxPerks"					"demon | enemymoving"
+
+		"MaxLevel"                      "4"
+
+		"AbilityCooldown"               "90 80 70 60"
+		"AbilityManaCost"               "75"
+
+		"AbilityValues"
+		{
+			"fear_duration"		"2.0 2.2 2.4 2.6"
+			"scepter_radius"
+			{
+				"value"		"1600"
+				"affected_by_aoe_increase"	"1"
+			}
+			"damage"			"200 250 300 350"
+			"scepter_speed"				"1000"
+			"scepter_spawn_delay"		"0.6"
+			"scepter_meta_duration"		"15 16 17 18"
+		}
+	}
+
+	"visage_silent_as_the_grave" // current innate
+	{
+		"ReduxFlags"	"mobility | invis | upgradeable"
+		"ReduxPerks"	"mobility | invis | undead"
+		"ReduxCost"     "40"
+	}
+
+	"void_spirit_aether_remnant"
+	{
+		"ReduxPerks"                                                           "enemymoving | trap"
+	}
+
+	"pangolier_rollup"
+	{
+		"ReduxFlags"					"stun | doNotRandom"
+		"ReduxPerks"					"enemymoving | transformation"
+
+		"MaxLevel"						"4"
+
+		"AbilityCooldown"				"40 32 24 16"
+
+		"AbilityValues"
+		{
+			"cast_time_tooltip"		"0.5"
+			"tick_interval"			"0.05"
+			"forward_move_speed"	"600"
+			"turn_rate_boosted"		"275"
+			"turn_rate"				"275"
+			"radius"
+			{
+				"value"			"400"
+				"affected_by_aoe_increase"	"1"
+			}
+			"hit_radius"
+			{
+				"value"			"150 160 170 180"
+				"affected_by_aoe_increase"	"1"
+			}
+			"bounce_duration"		"0.4"
+			"stun_duration"			"1.0 1.25 1.5 1.75"
+			"knockback_radius"
+			{
+				"value"			"150"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"				"2.25"
+			"jump_recover_time"		"0.25"
+			"rollup_bounce_duration"				"0.75"
+			"magic_resistance"				"80"
+		}
+	}
+
+	// Talents
+
+	// Phantom Lancer
+	"special_bonus_unique_phantom_lancer_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phantom_lancer_doppelwalk"
+	}
+	"special_bonus_unique_phantom_lancer_illusory_armaments_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phantom_lancer_illusory_armaments"
+	}
+	"special_bonus_unique_phantom_lancer_lance_slow_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phantom_lancer_spirit_lance"
+	}
+	"special_bonus_unique_phantom_lancer_lance_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phantom_lancer_spirit_lance"
+	}
+	"special_bonus_unique_phantom_lancer_juxtapose_illusio_proc_chance"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phantom_lancer_juxtapose"
+	}
+	"special_bonus_unique_phantom_lancer_juxtapose_damage_in"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phantom_lancer_juxtapose"
+	}
+	"special_bonus_unique_phantom_lancer_doppelwalk_cast_range"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phantom_lancer_doppelwalk"
+	}
+	"special_bonus_unique_phantom_lancer_illusion_lances"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phantom_lancer_spirit_lance"
+	}
+
+	// Phoenix
+	"special_bonus_unique_phoenix_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phoenix_supernova"
+	}
+	"special_bonus_unique_phoenix_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phoenix_supernova"
+	}
+	"special_bonus_unique_phoenix_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phoenix_fire_spirits"
+	}
+	"special_bonus_unique_phoenix_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phoenix_icarus_dive"
+	}
+	"special_bonus_unique_phoenix_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phoenix_sun_ray"
+	}
+	"special_bonus_unique_phoenix_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "phoenix_icarus_dive"
+	}
+
+	// Puck
+	"special_bonus_unique_puck"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "puck_dream_coil"
+	}
+	"special_bonus_unique_puck_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "puck_waning_rift"
+	}
+	"special_bonus_unique_puck_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "puck_dream_coil"
+	}
+	"special_bonus_unique_puck_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "puck_waning_rift"
+	}
+	"special_bonus_unique_puck_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "puck_waning_rift"
+	}
+	"special_bonus_unique_puck_rift_radius"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "puck_waning_rift"
+	}
+	"special_bonus_unique_puck_orb_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "puck_illusory_orb"
+	}
+	"special_bonus_unique_puck_coil_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "puck_dream_coil"
+	}
+
+	// QoP
+	"special_bonus_unique_queen_of_pain_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "queenofpain_shadow_strike"
+	}
+	"special_bonus_unique_queen_of_pain_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "queenofpain_scream_of_pain"
+	}
+	"special_bonus_unique_queen_of_pain_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "queenofpain_sonic_wave"
+	}
+	"special_bonus_unique_queen_of_pain_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "queenofpain_shadow_strike"
+	}
+	"special_bonus_unique_queen_of_pain_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "queenofpain_blink"
+	}
+	"special_bonus_unique_queen_of_pain_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "queenofpain_sonic_wave"
+	}
+
+	// Pangolier
+	"special_bonus_unique_pangolier"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pangolier_swashbuckle"
+	}
+	"special_bonus_unique_pangolier_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pangolier_swashbuckle"
+	}
+	"special_bonus_unique_pangolier_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pangolier_swashbuckle"
+	}
+	"special_bonus_unique_pangolier_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pangolier_gyroshell"
+	}
+	"special_bonus_unique_pangolier_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pangolier_gyroshell"
+	}
+	"special_bonus_unique_pangolier_luckyshot_armor"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pangolier_lucky_shot"
+	}
+	"special_bonus_unique_pangolier_shield_crash_herostacks"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pangolier_shield_crash"
+	}
+	"special_bonus_unique_pangolier_shield_crash_cooldown"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pangolier_shield_crash"
+	}
+
+	// Shadow Demon
+	"special_bonus_unique_shadow_demon_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_demon_demonic_purge"
+	}
+	"special_bonus_unique_shadow_demon_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_demon_shadow_poison"
+	}
+	"special_bonus_unique_shadow_demon_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_demon_shadow_poison"
+	}
+	"special_bonus_unique_shadow_demon_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_demon_disruption"
+	}
+	"special_bonus_unique_shadow_demon_9"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_demon_demonic_purge"
+	}
+	"special_bonus_unique_shadow_demon_disseminate_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shadow_demon_disseminate"
+	}
+
+	// Slardar
+	"special_bonus_unique_slardar"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slardar_slithereen_crush"
+	}
+	"special_bonus_unique_slardar_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slardar_bash"
+	}
+	"special_bonus_unique_slardar_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slardar_amplify_damage"
+	}
+	"special_bonus_unique_slardar_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slardar_slithereen_crush"
+	}
+	"special_bonus_unique_slardar_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slardar_amplify_damage"
+	}
+	"special_bonus_unique_slardar_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slardar_seaborn_sentinel"
+	}
+	"special_bonus_unique_slardar_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slardar_sprint"
+	}
+
+	// Slark
+	"special_bonus_unique_slark"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slark_pounce"
+	}
+	"special_bonus_unique_slark_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slark_dark_pact"
+	}
+	"special_bonus_unique_slark_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slark_shadow_dance"
+	}
+	"special_bonus_unique_slark_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slark_essence_shift"
+	}
+	"special_bonus_unique_slark_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slark_essence_shift"
+	}
+	"special_bonus_unique_slark_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slark_dark_pact"
+	}
+	"special_bonus_unique_slark_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slark_shadow_dance"
+	}
+	"special_bonus_unique_slark_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "slark_shadow_dance"
+	}
+
+	// Spirit Breaker
+	"special_bonus_unique_spirit_breaker_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "spirit_breaker_greater_bash"
+	}
+	"special_bonus_unique_spirit_breaker_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "spirit_breaker_bulldoze"
+	}
+	"special_bonus_unique_spirit_breaker_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "spirit_breaker_greater_bash"
+	}
+	"special_bonus_unique_spirit_breaker_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "spirit_breaker_charge_of_darkness"
+	}
+	"special_bonus_unique_spirit_breaker_shield"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "spirit_breaker_bulldoze"
+	}
+
+	// Templar Assassin
+	"special_bonus_unique_templar_assassin"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "templar_assassin_refraction"
+	}
+	"special_bonus_unique_templar_assassin_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "templar_assassin_psionic_trap"
+	}
+	"special_bonus_unique_templar_assassin_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "templar_assassin_refraction"
+	}
+	"special_bonus_unique_templar_assassin_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "templar_assassin_meld"
+	}
+	"special_bonus_unique_templar_assassin_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "templar_assassin_meld"
+	}
+	"special_bonus_unique_templar_assassin_refraction_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "templar_assassin_refraction"
+	}
+	"special_bonus_unique_templar_assassin_refraction_disable_cast"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "templar_assassin_refraction"
+	}
+	"special_bonus_unique_templar_assassin_meld_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "templar_assassin_meld"
+	}
+
+	// Terrorblade
+	"special_bonus_unique_terrorblade"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "terrorblade_sunder"
+	}
+	"special_bonus_unique_terrorblade_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "terrorblade_reflection"
+	}
+	"special_bonus_unique_terrorblade_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "terrorblade_metamorphosis"
+	}
+	"special_bonus_unique_terrorblade_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "terrorblade_conjure_image"
+	}
+	"special_bonus_unique_terrorblade_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "terrorblade_conjure_image"
+	}
+	"special_bonus_unique_terrorblade_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "terrorblade_reflection"
+	}
+	"special_bonus_unique_terrorblade_metamorphosis_cooldown"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "terrorblade_metamorphosis"
+	}
+
+	// Timbersaw
+	"special_bonus_unique_timbersaw"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shredder_whirling_death"
+	}
+	"special_bonus_unique_timbersaw_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shredder_reactive_armor"
+	}
+	"special_bonus_unique_timbersaw_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shredder_timber_chain"
+	}
+	"special_bonus_unique_timbersaw_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"
+		{
+			"1"		"shredder_chakram"
+			"2"		"shredder_twisted_chakram"
+		}
+	}
+	"special_bonus_unique_timbersaw_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shredder_whirling_death"
+	}
+	"special_bonus_unique_timbersaw_reactive_armor_regen_per_stack"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shredder_reactive_armor"
+	}
+	"special_bonus_unique_timbersaw_exposure_therapy_health"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "shredder_exposure_therapy"
+	}
+
+	// Treant Protector
+	"special_bonus_unique_treant_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "treant_leech_seed"
+	}
+	"special_bonus_unique_treant_3"
+	{
+	   "AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+	   "TalentRequiredAbility"                                                    "treant_leech_seed"
+	}
+	"special_bonus_unique_treant_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "treant_living_armor"
+	}
+	"special_bonus_unique_treant_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "treant_living_armor"
+	}
+	"special_bonus_unique_treant_9"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "treant_natures_grasp"
+	}
+	"special_bonus_unique_treant_12"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "treant_natures_guise"
+	}
+	"special_bonus_unique_treant_13"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "treant_living_armor"
+	}
+	"special_bonus_unique_treant_14"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "treant_leech_seed"
+	}
+
+	// Troll Warlord
+	"special_bonus_unique_troll_warlord"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "troll_warlord_berserkers_rage"
+	}
+	"special_bonus_unique_troll_warlord_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "troll_warlord_berserkers_rage"
+	}
+	"special_bonus_unique_troll_warlord_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"
+		{
+			"1" "troll_warlord_whirling_axes_ranged"
+			"2" "troll_warlord_whirling_axes_melee"
+		}
+	}
+	"special_bonus_unique_troll_warlord_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "troll_warlord_battle_trance"
+	}
+	"special_bonus_unique_troll_warlord_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "troll_warlord_fervor"
+	}
+	"special_bonus_unique_troll_warlord_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "troll_warlord_whirling_axes_ranged"
+	}
+	"special_bonus_unique_troll_warlord_whirling_axes_debuff_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"
+		{
+			"1" "troll_warlord_whirling_axes_ranged"
+			"2" "troll_warlord_whirling_axes_melee"
+		}
+	}
+	"special_bonus_unique_troll_warlord_battle_trance_movespeed"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "troll_warlord_battle_trance"
+	}
+
+	// Tusk
+	"special_bonus_unique_tusk"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "tusk_walrus_punch"
+	}
+	"special_bonus_unique_tusk_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "tusk_snowball"
+	}
+	"special_bonus_unique_tusk_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "tusk_tag_team"
+	}
+	"special_bonus_unique_tusk_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "tusk_walrus_punch"
+	}
+	"special_bonus_unique_tusk_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "tusk_ice_shards"
+	}
+	"special_bonus_unique_tusk_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "tusk_snowball"
+	}
+	"special_bonus_unique_tusk_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "tusk_walrus_punch"
+	}
+
+	// Ursa
+	"special_bonus_unique_ursa"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "ursa_fury_swipes"
+	}
+	"special_bonus_unique_ursa_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "ursa_earthshock"
+	}
+	"special_bonus_unique_ursa_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "ursa_earthshock"
+	}
+	"special_bonus_unique_ursa_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "ursa_fury_swipes"
+	}
+	"special_bonus_unique_ursa_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "ursa_overpower"
+	}
+	"special_bonus_unique_ursa_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "ursa_enrage"
+	}
+	"special_bonus_unique_ursa_maul_health"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "ursa_maul"
+	}
+
+	// Visage
+	"special_bonus_unique_visage_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "visage_summon_familiars"
+	}
+	"special_bonus_unique_visage_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "visage_soul_assumption"
+	}
+	"special_bonus_unique_visage_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "visage_soul_assumption"
+	}
+	"special_bonus_unique_visage_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "visage_summon_familiars"
+	}
+	"special_bonus_unique_visage_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "visage_summon_familiars"
+	}
+	"special_bonus_unique_visage_grave_chill_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "visage_grave_chill"
+	}
+	"special_bonus_unique_visage_cloak_recovery_time"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "visage_gravekeepers_cloak"
+	}
+
+	// Io
+	"special_bonus_unique_wisp"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "wisp_spirits"
+	}
+	"special_bonus_unique_wisp_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "wisp_tether"
+	}
+	"special_bonus_unique_wisp_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "wisp_tether"
+	}
+	"special_bonus_unique_wisp_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "wisp_relocate"
+	}
+	"special_bonus_unique_wisp_10"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "wisp_overcharge"
+	}
+	"special_bonus_unique_wisp_overcharge_duration"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "wisp_overcharge"
+	}
+	"special_bonus_unique_wisp_relocate_delay"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "wisp_relocate"
+	}
+
+	// Broodmother
+	"special_bonus_unique_broodmother_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "broodmother_insatiable_hunger"
+	}
+	"special_bonus_unique_broodmother_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "broodmother_incapacitating_bite"
+	}
+	"special_bonus_unique_broodmother_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "broodmother_spawn_spiderlings"
+	}
+	"special_bonus_unique_broodmother_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "broodmother_incapacitating_bite"
+	}
+	"special_bonus_unique_broodmother_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "broodmother_spin_web"
+	}
+	"special_bonus_unique_broodmother_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "broodmother_insatiable_hunger"
+	}
+	"special_bonus_unique_broodmother_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "broodmother_spawn_spiderlings"
+	}
+	"special_bonus_unique_broodmother_web_speed"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "broodmother_spin_web"
+	}
+
+	// Void Spirit
+	"special_bonus_unique_void_spirit_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"void_spirit_astral_step"
+	}
+	"special_bonus_unique_void_spirit_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"void_spirit_aether_remnant"
+	}
+	"special_bonus_unique_void_spirit_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"void_spirit_dissimilate"
+	}
+	"special_bonus_unique_void_spirit_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"void_spirit_resonant_pulse"
+	}
+	"special_bonus_unique_void_spirit_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"void_spirit_astral_step"
+	}
+	"special_bonus_unique_void_spirit_dissimilate_outerring"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"void_spirit_dissimilate"
+	}
+	"special_bonus_unique_void_spirit_resonant_pulse_barrier"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility" 		"void_spirit_resonant_pulse"
+	}
+
+	//=================================================================================================================
+	//  Neutral items
+	//=================================================================================================================
+
+	// Tier 1
+
+	"item_keen_optic"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_ironwood_tree"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_ocean_heart"
+	{
+		"ItemCost"                      "600"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_broom_handle"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_trusty_shovel"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_arcane_ring"
+	{
+		"ItemCost"                      "600"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_chipped_vest"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_possessed_mask"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_mysterious_hat"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_unstable_wand"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_pogo_stick"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_seeds_of_serenity"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_lance_of_pursuit"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_occult_bracelet"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_duelist_gloves"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_spark_of_courage"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_ash_legion_shield"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_red_ledger"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_weighted_dice"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_polliwog_charm"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_foragers_kit"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_kobold_cup"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_stonefeather_satchel"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+
+	// Tier 2
+
+	"item_ring_of_aquila"
+	{
+		"ItemCost"                      "900"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+		"ReduxPerks"                    "aura | support"
+		"IsObsolete"					"0"
+	}
+	"item_imp_claw"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_dragon_scale"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_grove_bow"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_essence_ring"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_bullwhip"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_quicksilver_amulet"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_misericorde"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_paintball"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_dagger_of_ristul"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_eye_of_the_vizier"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_gossamer_cape"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_whisper_of_the_dread"
+	{
+		"ItemCost"                      "900"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_orb_of_destruction"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_light_collector"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_iron_talon"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_vampire_fangs"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_psychic_headband"
+	{
+		"ItemCost"                      "900"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_safety_bubble"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_metamorphic_mandible"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_jidi_pollen_bag"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_brick"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_crippling_crossbow"
+	{
+		"ItemCost"                      "900"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_gunpowder_gauntlets"
+	{
+		"ItemCost"                      "900"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_defiant_shell"
+	{
+		"ItemCost"                      "900"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_partisans_brand"
+	{
+		"ItemCost"                      "900"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_spellslinger"
+	{
+		"ItemCost"                      "900"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_mana_draught"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+
+	// Tier 3
+
+	"item_quickening_charm"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_spider_legs"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_titan_sliver"
+	{
+		"ItemCost"                      "1500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_enchanted_quiver"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_elven_tunic"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_cloak_of_flames"
+	{
+		"ItemCost"                      "1500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_black_powder_bag"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_slime_vial"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_dandelion_amulet"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_vindicators_axe"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_vambrace"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_nemesis_curse"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_craggy_coat"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_doubloon"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_prophets_pendulum"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_idol_of_screeauk"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_balmhook"
+	{
+		"ItemCost"                      "750"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_rattlecage"
+	{
+		"ItemCost"                      "1500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_stormcrafter"
+	{
+		"ItemCost"                      "1500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+
+	"item_ceremonial_robe"
+	{
+		"ItemCost"                      "1500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_harmonizer"
+	{
+		"ItemCost"                      "1500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_vile_phial"
+	{
+		"ItemCost"                      "1500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_serrated_shiv"
+	{
+		"ItemCost"                      "1500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_revenants_brooch"
+	{
+		"ItemCost"                      "1500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+
+	// Tier 4
+
+	"item_spell_prism"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_flicker"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+		"IsObsolete"					"0"
+	}
+	"item_ninja_gear"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_illusionsts_cape"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_the_leveller"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_minotaur_horn"
+	{
+		"ItemCost"                      "3000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_spy_gadget"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_trickster_cloak"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_penta_edged_sword"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_ascetic_cap"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_heavy_blade"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_martyrs_plate"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_avianas_feather"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_fortitude_ring"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_ancient_guardian"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_havoc_hammer"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_princes_knife"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_mind_breaker"
+	{
+		"ItemCost"                      "2500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_ogre_seal_totem"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_divine_regalia"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_helm_of_the_hivemind"
+	{
+		"ItemCost"                      "2000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_dezun_bloodrite"
+	{
+		"ItemCost"                      "3000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_conjurers_catalyst"
+	{
+		"ItemCost"                      "3000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_riftshadow_prism"
+	{
+		"ItemCost"                      "2500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+
+	// Tier 5
+
+	"item_force_boots"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_seer_stone"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_mirror_shield"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_ballista"
+	{
+		"ItemCost"                      "7500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_demonicon"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_fallen_sky"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_giants_ring"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_book_of_shadows"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_force_field"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_manacles_of_power"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_bottomless_chalice"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_wand_of_sanctitude"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_unwavering_condition"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_vengeances_shadow"
+	{
+		"ItemCost"                      "10000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+
+	// Old
+	"item_poor_mans_shield"
+	{
+		"ItemCost"                      "500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+		"IsObsolete"					"0"
+	}
+	"item_repair_kit"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_panic_button"
+	{
+		"ItemCost"                      "2500"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_phoenix_ash"
+	{
+		"ItemCost"                      "4000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_clumsy_net"
+	{
+		"ItemCost"                      "1000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_helm_of_the_undying"
+	{
+		"ItemCost"                      "5000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+	"item_woodland_striders"
+	{
+		"ItemCost"                      "7000"
+		"ItemPurchasable"               "1"
+		"ItemSellable"                  "1"
+	}
+
+	//=================================================================================================================
+	// Aghanim's Shard
+	//=================================================================================================================
+	"item_aghanims_shard"
+	{
+		"ItemPermanent"					"0"
+		"ItemStockTime"					"1"
+		"ItemStockInitial"				"0"
+		"ItemStockMax"					"1"
+
+		"ItemPurchasable"               "1"
+		"ItemCost"                      "1400"
+		"ItemInitialStockTime"			"480.0"
+	}
+}

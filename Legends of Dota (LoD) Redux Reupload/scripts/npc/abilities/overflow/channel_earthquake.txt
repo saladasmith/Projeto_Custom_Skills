@@ -1,0 +1,44 @@
+"DOTAAbilities" {
+	"channel_earthquake"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+		"BaseClass"                     "ability_lua"
+		"AbilityTextureName"            "custom/channel_earthquake"
+		"ScriptFile"                    "abilities/overflow/channel_earthquake/ability.lua"
+		"AbilityCastRange"              "1000"
+		"AbilityCastPoint"              "0.2"
+		"AbilityCooldown"               "40 35 30 25"
+		"AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+		"AbilityManaCost"               "100 110 120 130"
+		"AbilityChannelTime"      "15"
+
+		"ReduxPerks"                                                           "channeled | earth"
+
+		"AbilityValues"
+        {
+            "radius"
+			{	
+				"value"	"300"
+				"affected_by_aoe_increase"	"1"
+			}	
+            "spot_radius"
+			{	
+				"value"	"110"
+				"affected_by_aoe_increase"	"1"
+			}
+            "damage" "70 75 80 85"
+            "stun_duration" "0.8"
+            "think_interval" "0.40 0.35 0.30 0.25"
+            "tooltip_channel" "15"
+        }
+
+		"precache"
+		{
+			"particle"                  "particles/units/heroes/hero_earth_spirit/espirit_spawn.vpcf"
+		}
+	}
+}

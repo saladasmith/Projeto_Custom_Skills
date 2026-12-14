@@ -1,0 +1,90 @@
+// Abilities for pudge
+"DOTAAbilities"
+{
+	"pudge_meat_hook"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "enemymoving | skillshot"
+		"ReduxCost"                                                            "10"
+	}
+
+	"pudge_rot"
+	{
+		"ReduxFlags"                                                           "upgradeable"
+		"ReduxPerks"                                                           "poison | self_damage | undead"
+		"ReduxBans"                                                            "batrider_sticky_napalm"
+		"ReduxCost"                                                            "10"
+	}
+
+	"pudge_flesh_heap"
+	{
+		"ReduxFlags"                                                           "tank"
+	}
+
+	"pudge_dismember"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "channeled | drain"
+	}
+
+	"pudge_innate_graft_flesh"
+	{
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_INNATE_UI | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+
+		"ReduxPerks"                                                           "undead"
+		"ReduxCost"                                                            "10"
+	}
+
+	"special_bonus_unique_pudge_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"
+		{
+			"1" "pudge_innate_graft_flesh"
+			"2" "pudge_flesh_heap"
+		}
+	}
+	"special_bonus_unique_pudge_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pudge_dismember"
+	}
+	"special_bonus_unique_pudge_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pudge_rot"
+	}
+	"special_bonus_unique_pudge_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pudge_meat_hook"
+	}
+	"special_bonus_unique_pudge_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pudge_dismember"
+	}
+	"special_bonus_unique_pudge_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "pudge_meat_hook"
+	}
+}

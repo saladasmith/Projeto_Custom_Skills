@@ -1,0 +1,34 @@
+"DOTAAbilities"
+{
+    "pushing_blast"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/pushing_blast.lua"
+        "AbilityTextureName"                                                   "custom/pushing_blast"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+
+        "AbilityManaCost"                                                       "100 110 120 130"
+        "AbilityCooldown"                                                       "13 12 11 10"
+        "AbilityCastPoint"                                                      "0.05"
+
+        "AbilityValues"
+        {
+            "duration" "3 3.5 4 4.5"
+            "damage"
+            {
+              "value"	"100 175 250 325"
+              "DamageTypeTooltip"	"DAMAGE_TYPE_MAGICAL"
+            }
+            "radius" // max knockback distance
+			{
+				"value"			"400"
+				"affected_by_aoe_increase"	"1"
+			}
+            "ms_slow" "40 50 60 70"
+        }
+
+        "ReduxFlags"                                                           "stun"
+        "ReduxPerks"                                                           "enemymoving | light"
+    }
+}

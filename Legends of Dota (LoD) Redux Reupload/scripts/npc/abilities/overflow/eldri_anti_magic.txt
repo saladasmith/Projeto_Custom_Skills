@@ -1,0 +1,41 @@
+"DOTAAbilities" {
+	"eldri_anti_magic"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"                     "ability_lua"
+		"ScriptFile"					"abilities/overflow/eldri_anti_magic/ability.lua"
+		"AbilityTextureName"			"custom/eldri_anti_magic"
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_CUSTOM"
+		"AbilityUnitTargetType"         "DOTA_UNIT_TARGET_TREE"
+		"AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+
+		"AbilityCastRange"              "400"
+		"AbilityCastPoint"              "0.1"
+		"AbilityCooldown"               "30 28 26 24"
+		"AbilityManaCost"               "120"
+
+		"ReduxFlags"					"stun"
+		"ReduxPerks"					"trap | nature"
+		"ReduxCost"						"30"
+
+		"precache"
+		{
+			"particle"	"particles/eldri_sentryvpcf.vpcf"
+			"particle"	"particles/black_laguna.vpcf"
+		}
+
+		"AbilityValues"
+        {
+            "duration"                  "12.0"
+            "radius"
+			{
+				"value"                 "1200"
+				"affected_by_aoe_increase"	"1"
+			}
+            "d_damage"                  "50 100 150 200" // damage per spell cast
+            "stun_duration"             "0.25"
+        }
+	}
+}

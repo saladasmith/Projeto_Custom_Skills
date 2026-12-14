@@ -1,0 +1,802 @@
+"DOTAAbilities"
+{
+    "summon_zombie"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "summon_zombie"
+        "AbilityTextureName"            "custom/summon_zombie"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        "MaxLevel"                      "1"
+
+        "ReduxFlags"                                                           "summon | wtfAutoBan"
+		"ReduxPerks"                                                           "undead | summon_non_ult"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // sitting in fountain and lag
+		"ReduxCost"                                                            "150"
+
+        "AbilityCastRange"              "800"
+        "AbilityCastPoint"              "0.45"
+        "AbilityCooldown"               "30"
+        "AbilityManaCost"               "30"
+    }
+
+    "Brainthirsty"
+    {
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "Brainthirsty"
+        "AbilityTextureName"            "custom/Brainthirsty"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "MaxLevel"                      "1"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_1"
+
+        "AbilityValues"
+        {
+            "brainthirsty_movement_speed_buff_amount" "4"
+            "brainthirsty_attack_speed_bonus_amount" "4"
+        }
+    }
+
+    "tinker_heat_seeking_missile_redux"
+    {
+        "BaseClass"                     "tinker_heat_seeking_missile"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_FOW_VISIBLE"
+        "AbilityTextureName"            "custom/tinker_heat_seeking_missile_redux"
+
+        "MaxLevel"                                                             "4"
+
+        //"ReduxFlags"                                                           ""
+        "ReduxPerks"                                                           "scientific | explosive"
+        "ReduxCost"                                                            "150"
+
+        "AbilityCastPoint"              "0"
+        "AbilityCastRange"				"5000"
+        "AbilityCooldown"               "18 16 14 12"
+        "AbilityManaCost"               "100"
+        "AbilityValues"
+		{
+			"damage"			"120 240 360 480"
+			"radius"
+			{
+				"value"	"5000"
+				"affected_by_aoe_increase"	"1"
+			}
+			"targets"
+			{
+				"value"	"4 5 6 7"
+			}
+			"speed"				"900"
+			"radius_explosion"	"0" // if you change this, change the tooltip
+			"splash_pct"		"0" // if you change this, change the tooltip
+		}
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_2"
+    }
+
+    "abyssal_underlord_atrophy_aura_op"
+    {
+        "BaseClass"                            "abyssal_underlord_atrophy_aura"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "IsBreakable"					"1"
+
+        "AbilityTextureName"            "custom/abyssal_underlord_atrophy_aura_op"
+
+        //"ReduxFlags"                                                           ""
+		"ReduxPerks"                                                           "aura"
+        "ReduxBans"                                                            "abyssal_underlord_atrophy_aura"
+        "ReduxCost"                                                            "120"
+
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"				"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+
+			"damage_reduction_pct"
+			{
+				"value"		"25 30 35 40"
+				"special_bonus_unique_underlord_3"	"+10"
+				"CalculateSpellDamageTooltip"		"0"
+				"DamageTypeTooltip"					"DAMAGE_TYPE_NONE"
+			}
+			"bonus_damage_from_creep"
+			{
+				"value"							"2 4 6 8"
+				"special_bonus_unique_underlord_3"	"+10%"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+			"bonus_damage_from_hero"
+			{
+				"value"							"30 35 40 45"
+				"special_bonus_unique_underlord_3"	"+10%"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+			"bonus_damage_duration"
+			{
+				"value"							"60 120 180 240"
+				"CalculateSpellDamageTooltip"	"0"
+				"special_bonus_unique_underlord_8"	"+15"
+				"DamageTypeTooltip"				"DAMAGE_TYPE_NONE"
+			}
+			"bonus_shared_by_allies_pct"
+			{
+				"value"							"1"
+			}
+			"cleave_damage_pct"
+			{
+				"value"				"0"
+			}
+			"cleave_starting_width"
+			{
+				"value"					"0"
+				"affected_by_aoe_increase"	"1"
+			}
+			"cleave_angle"
+			{
+				"value"					"0"
+			}
+			"cleave_distance_base"
+			{
+				"value"					"0"
+				"affected_by_aoe_increase"	"1"
+			}
+			"cleave_distance_per_stack"
+			{
+				"value"					"0"
+			}
+		}
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_3"
+    }
+
+    "pangolier_swashbuckle_op"
+    {
+        "BaseClass"                            "pangolier_swashbuckle"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_MOVEMENT | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_VECTOR_TARGETING"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PHYSICAL"
+        "AbilityTextureName"            "custom/pangolier_swashbuckle_op"
+
+        "ReduxFlags"                                                           "mobility"
+        "ReduxPerks"                                                           "blades | mobility"
+		"ReduxCost"                                                            "120"
+
+        "AbilityCastPoint"              "0.0"
+        "AbilityCastRange"              "900"
+        "AbilityManaCost"               "75"
+        "AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"				"14 12 10 8"
+				"special_bonus_unique_pangolier_4"	"-2"
+			}
+			"dash_range"			"900"
+			"range"
+			{
+				"value"			"900"
+				"special_bonus_unique_pangolier"	"+200"
+			}
+			"damage"
+			{
+				"value"		"35 65 95 125"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+			"attack_damage"
+			{
+				"value"				"0"
+				"special_bonus_unique_pangolier_3"	"+20"
+			}
+			"dash_speed"			"2000"
+			"attack_interval"		"0.08"
+			"start_radius"
+			{
+				"value"		"155"
+				"affected_by_aoe_increase"	"1"
+			}
+			"end_radius"
+			{
+				"value"			"155"
+				"affected_by_aoe_increase"	"1"
+			}
+			"strikes"
+			{
+				"value"			"4"
+			}
+			"procs_onhit_effects"			"1"
+			"slow_duration"		"0.6"
+			"slow_percent"		"100"
+			"damage_penalty"	"25"
+		}
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_1"
+    }
+
+    "faceless_void_chronosphere_op"
+    {
+        "BaseClass"                     "faceless_void_chronosphere"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "custom/faceless_void_chronosphere_op"
+
+        "ReduxFlags"                                                           "upgradeable | wtfAutoBan"
+		"ReduxBans"                                                            "faceless_void_chronosphere | tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // sitting in fountain and trolling
+        "ReduxCost"                                                            "120"
+
+        "AbilityCastRange"              "0" // effect is global
+        "AbilityCastPoint"              "0.35"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_4"
+        "AbilityCooldown"               "90 80 70"
+        "AbilityManaCost"               "100 125 150"
+        "AbilityValues"
+		{
+			"radius"
+			{
+				"value"		"30000"
+				"affected_by_aoe_increase"	"1"
+				"special_bonus_unique_faceless_void_2" "+140"
+			}
+			"duration"
+			{
+				"value"			"4 5 6"
+			}
+			"vision_radius" // large vision causes lag
+			{
+				"value"	"1800"
+				"affected_by_aoe_increase"	"1"
+			}
+			"bonus_attack_speed"
+			{
+				"value" "0"
+				"special_bonus_unique_faceless_void" "+100"
+			}
+		}
+    }
+
+    "shadow_shaman_mass_serpent_ward_redux"
+    {
+        "BaseClass"                     "shadow_shaman_mass_serpent_ward"
+        "AbilityType"                   "ABILITY_TYPE_BASIC"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PHYSICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "AbilityTextureName"            "custom/shadow_shaman_mass_serpent_ward_redux"
+
+        "ReduxFlags"                                                           "summon | wtfAutoBan"
+		"ReduxPerks"                                                           "summon_non_ult"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+        "ReduxCost"                                                            "120"
+
+        "AbilityCastRange"              "550"
+        "AbilityCastPoint"              "0.3"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_4"
+        "AbilityCooldown"               "50"
+        "AbilityManaCost"               "150 200 350"
+		"MaxLevel"                      "3" // dont put more lvls, it crashes
+
+        "AbilityValues"
+		{
+			"ward_count"
+			{
+				"value"							"5"
+			}
+			"bonus_damage"						"0"
+			"bonus_attack_range"
+			{
+				"special_bonus_unique_shadow_shaman_8" "+160"
+			}
+			"duration"						"60"
+			"spawn_radius"					"150"
+			"hits_to_destroy_tooltip"
+			{
+				"value"														"2"
+				"special_bonus_unique_shadow_shaman_1"						"50%"
+			}
+			"ward_health"
+			{
+				"value"						"4"
+				"special_bonus_unique_shadow_shaman_1"		"+2"
+			}
+			"bonus_attack_targets"
+			{
+				"special_bonus_unique_shadow_shaman_4" "+1"
+			}
+			"ward_damage_tooltip"
+			{
+				"value"														"50 85 120"
+			}
+			"mega_ward_multiplier_damage"
+			{
+				"value"				"0"
+				"special_bonus_shard"		"4"
+			}
+			"mega_ward_multiplier_health"
+			{
+				"value"				"0"
+				"special_bonus_shard"		"4"
+			}
+			"mega_ward_health_tooltip"
+			{
+				"value"					"0"
+				"special_bonus_shard"			"=8"
+				"special_bonus_unique_shadow_shaman_1"						"50%"
+			}
+			"mega_ward_damage_tooltip"
+			{
+				"value"							"0 0 0"
+				"special_bonus_shard"			"200 340 480"
+			}
+			"mega_ward_model_scale_multiplier"			"2.0"
+		}
+    }
+
+    "mirana_invis_redux"
+    {
+        "BaseClass"                    "mirana_invis"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_YES"
+
+        "ReduxFlags"                                                           "support | mobility | invis"
+        "ReduxPerks"                                                           "support | mobility | invis"
+        "ReduxCost"                                                            "120"
+
+        "AbilityTextureName"            "custom/mirana_invis_redux"
+        "AbilityCastRange"              "0"
+        "AbilityCastPoint"              "0.5"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_4"
+        "AbilityManaCost"               "75"
+
+        "AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"			"100 80 60"
+				"special_bonus_unique_mirana_4"			"-30"
+			}
+			"fade_delay"			"1.0 0.75 0.5"
+			"duration"				"30"
+			"bonus_movement_speed"		"15 20 25"
+			"evasion"
+			{
+				"value"			"0"
+				"special_bonus_unique_mirana_5"		"+20"
+			}
+			"bonus_outgoing_damage_pct"				"12.0 15.0 18.0"
+		}
+    }
+
+    "legion_commander_duel_redux"
+    {
+        "BaseClass"                     "legion_commander_duel"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES | DOTA_UNIT_TARGET_FLAG_NOT_CREEP_HERO"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "custom/legion_commander_duel_redux"
+
+		"HasScepterUpgrade"             "1"
+
+        "ReduxFlags"                                                           "upgradeable | silence"
+        "ReduxPerks"                                                           "silence"
+        "ReduxCost"                                                            "120"
+
+        "AbilityCastPoint"              "0.3"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_4"
+        "AbilityManaCost"               "75"
+        "AbilityValues"
+		{
+			"duration"
+			{
+				"value"				"5 6 7"
+				"special_bonus_unique_legion_commander_duel_duration"	"+0.75"
+			}
+			"AbilityCastRange"			"400"
+			"reward_damage"				"30 50 70"
+			"trigger_pta_on_victory"
+			{
+				"value"					"0"
+				"special_bonus_scepter"	"+1"
+			}
+			"duel_refresh_on_victory"
+			{
+				"value"					"0"
+				"special_bonus_unique_legion_commander_duel_refresh_on_victory"		"+1"
+			}
+			"damage_reduction_pct"
+			{
+				"value"					"0"
+			}
+			"AbilityCooldown"			"30"
+			"team_duel"
+			{
+				"value"		"0"
+				"special_bonus_scepter"		"0"
+			}
+			"team_duel_damage_pct"
+			{
+				"value"		"0"
+				"special_bonus_scepter"		"0"
+			}
+			"team_duel_radius"
+			{
+				"value"		"0"
+				"special_bonus_scepter"		"0"
+			}
+		}
+    }
+
+    "grimstroke_soul_chain_friendly"
+    {
+        "BaseClass"                     "grimstroke_soul_chain"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_BOTH"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "custom/grimstroke_soul_chain_friendly"
+
+        "ReduxCost"                                                            "120"
+
+        "AbilityCastAnimation"          "ACT_DOTA_GS_SOUL_CHAIN"
+        "AbilityCastGestureSlot"        "DEFAULT"
+        "AbilityCooldown"               "40 35 30"
+        "AbilityCastRange"              "700 800 900"
+        "AbilityCastPoint"              "0.15"
+        "AbilityManaCost"               "150 200 250"
+
+        "AbilityValues"
+		{
+			"chain_duration"		"6 7 8"
+			"chain_latch_radius"
+			{
+				"value"	"800"
+				"affected_by_aoe_increase"	"1"
+			}
+			"chain_break_distance"	"900"
+			"leash_limit_multiplier"	"5.0"
+			"leash_radius_buffer"		"50"
+			"creep_duration_pct"		"50.0"
+			"bonus_reflected_spell_damage"
+			{
+				"value"							"0"
+				"special_bonus_unique_grimstroke_soul_chain_reflect_damage"		"+25.0"
+			}
+		}
+    }
+
+    "templar_assassin_psi_blades_op"
+    {
+        "BaseClass"                     "templar_assassin_psi_blades"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PURE"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+
+        "AbilityTextureName"            "custom/templar_assassin_psi_blades_op"
+
+        "ReduxFlags"                                                           "aoe_attack | attack_modifier"
+        "ReduxPerks"                                                           "attack_modifier | blades"
+        "ReduxCost"                                                            "120"
+        "ReduxBans"                                                            "templar_assassin_psi_blades"
+
+        "AbilityValues"
+		{
+			"bonus_attack_range"
+			{
+				"value"		"100 150 200 250"
+			}
+			"attack_spill_range"
+			{
+				"value"							"600 800 1000 1200"
+			}
+			"attack_spill_width"
+			{
+				"value"		"100"
+				"affected_by_aoe_increase"	"1"
+			}
+			"attack_spill_pct"			"100"
+			"meld_strike_spills"
+			{
+				"value"											"1.0"
+			}
+			"spill_slow_duration"
+			{
+				"value"											"0.0"
+			}
+		}
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_3"
+    }
+
+    "bristleback_warpath_op"
+    {
+        "BaseClass"                     "bristleback_warpath"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+		"IsBreakable"					"1"
+
+        "AbilityTextureName"            "custom/bristleback_warpath_op"
+        "ReduxCost"                                                            "120"
+		"ReduxBans"                                                            "bristleback_warpath"
+
+        "AbilityValues"
+		{
+			"damage_per_stack"
+			{
+				"value"					"15 20 25"
+				"special_bonus_facet_bristleback_berserk"	"=5"
+				"special_bonus_unique_bristleback_3"	"+18"
+				"CalculateSpellDamageTooltip"	"0"
+				"DamageTypeTooltip"	"DAMAGE_TYPE_PHYSICAL"
+			}
+			"aspd_per_stack"
+			{
+				"value"					"0"
+				"special_bonus_facet_bristleback_berserk"	"=10 =15 =20"
+			}
+			"move_speed_per_stack"		"2 2.5 3"
+			"stack_duration"				"25 30 35" // this should be improved
+			"max_stacks"					"9999" // we simulate unlimited stacks
+		}
+    }
+
+    "clinkz_burning_army_op"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "clinkz_burning_army"
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_VECTOR_TARGETING"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_PHYSICAL"
+		"MaxLevel"						"4"
+        "AbilityTextureName"            "custom/clinkz_burning_army_op"
+
+        "ReduxFlags"                                                           "upgradeable | doNotRandom | summon | wtfAutoBan"
+        "ReduxPerks"                                                           "fire | summon_non_ult | undead"
+        "ReduxCost"                                                            "120"
+        "ReduxBans"                                                            "clinkz_burning_army | tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // lag
+
+        "AbilityCastRange"              "3000"
+        "AbilityCastPoint"              "0"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_4"
+        "AbilityCooldown"               "30"
+        "AbilityManaCost"               "150"
+        "AbilityValues"
+		{
+			"range"			"900 1000 1100 1200"
+			"count"			"6 7 8 9"
+			"spawn_interval"			"0.05"
+		}
+    }
+
+    "bounty_hunter_jinada_op"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "bounty_hunter_jinada"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_BUILDING"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "AbilityTextureName"            "custom/bounty_hunter_jinada_op"
+
+		"ReduxFlags"                                                           "attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier | autocast_basic | gold"
+		"ReduxCost"                                                            "120"
+		"ReduxBans"                                                            "bounty_hunter_jinada"
+
+		"AbilityCastRange"				"150"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCastAnimation"      "ACT_DOTA_ATTACK"
+
+        "AbilityValues"
+		{
+			"bonus_damage"
+			{
+				"value"			"80 120 160 200"
+			}
+			"gold_steal"
+			{
+				"value"			"40 80 120 160"
+				"special_bonus_unique_bounty_hunter"		"+50"
+			}
+			"AbilityCooldown"
+			{
+				"value"			"9 7 5 3"
+				"special_bonus_unique_bounty_hunter_jinada_no_cooldown"			"-100%"
+			}
+		}
+    }
+
+    "grimstroke_soul_chain_op"
+    {
+        "BaseClass"                     "grimstroke_soul_chain"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "custom/grimstroke_soul_chain_op"
+
+        "ReduxCost"                                                            "120"
+        "ReduxBans"                                                            "grimstroke_soul_chain"
+
+        "AbilityCastAnimation"          "ACT_DOTA_GS_SOUL_CHAIN"
+        "AbilityCastGestureSlot"        "DEFAULT"
+        "AbilityCooldown"               "15 10 5"
+        "AbilityCastRange"              "1000 2000 3000"
+        "AbilityCastPoint"              "0.15"
+        "AbilityManaCost"               "150 200 250"
+
+        "AbilityValues"
+		{
+			"chain_duration"		"10 15 20"
+			"chain_latch_radius"
+			{
+				"value"	"600"
+				"affected_by_aoe_increase"	"1"
+			}
+			"chain_break_distance"	"700"
+			"leash_limit_multiplier"	"1.3"
+			"leash_radius_buffer"		"500"
+			"creep_duration_pct"		"50.0"
+			"bonus_reflected_spell_damage"
+			{
+				"value"							"0"
+				"special_bonus_unique_grimstroke_soul_chain_reflect_damage"		"+25.0"
+			}
+		}
+    }
+
+    "mars_arena_of_blood_op"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "mars_arena_of_blood"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityTextureName"            "custom/mars_arena_of_blood_op"
+
+        "ReduxCost"                                                            "120"
+        "ReduxPerks"                                                           "enemymoving | blood | undead"
+
+        "AbilityCastRange"              "1000"
+        "AbilityCastPoint"              "0.1"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_1"
+        "AbilityManaCost"               "150 200 250"
+
+        "AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"			"60"
+				"special_bonus_scepter"			"-20"
+			}
+			"duration"
+			{
+				"value"		"9"
+				"special_bonus_scepter"			"+2.0"
+			}
+			"radius"
+			{
+				"value"		"550"
+				"affected_by_aoe_increase"	"1"
+			}
+
+			"width"				"100"
+			"spear_damage"
+			{
+				"value"	"100"
+				"special_bonus_unique_mars_arena_of_blood_damage" "+70"
+			}
+			"formation_time"	"0.1"
+			"spear_distance_from_wall"	"600" // knockback
+			"spear_attack_interval"	"0.1"
+			"warrior_count"		"14" // do not change this
+			"first_warrior_angle"	"0.0"
+			"warrior_fade_min_dist"	"350.0"
+			"warrior_fade_max_dist"	"450.0"
+			"cast_around_self_and_leash"	"0"
+			"obscure_vision"
+			{
+				"value"		"0"
+			}
+			"arena_kill_buff_duration"
+			{
+				"value"				"0"
+				"special_bonus_scepter"			"+20"
+			}
+			"arena_kill_buff_damage_pct"
+			{
+				"value"				"0"
+				"special_bonus_scepter"			"+35"
+			}
+			"arena_kill_buff_heal_pct"
+			{
+				"value"				"0"
+				"special_bonus_scepter"			"+35"
+			}
+			"allied_reduction_pct"
+			{
+				"value"				"0"
+				"special_bonus_scepter"			"+100"
+			}
+			"health_regen"
+			{
+				"special_bonus_unique_mars_arena_of_blood_hp_regen"	"180"
+			}
+			"pierces_debuff_immunity"
+			{
+				"value" "1"
+			}
+		}
+    }
+
+    "faceless_void_chronosphere_redux"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "faceless_void_chronosphere"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityType"                   "ABILITY_TYPE_BASIC"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        "AbilityTextureName"            "custom/faceless_void_chronosphere_redux"
+
+        "ReduxFlags"                                                           "stun | wtfAutoBan"
+        "ReduxCost"                                                            "120"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // trolling
+
+        "AbilityCastRange"              "500"
+        "AbilityCastPoint"              "0.1"
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_4"
+        "MaxLevel"                   "4"
+        "AbilityCooldown"               "60 55 50 45"
+        "AbilityManaCost"               "125 200 275 350"
+
+        "AbilityValues"
+		{
+			"radius"
+			{
+				"value"		"300"
+				"affected_by_aoe_increase"	"1"
+				"special_bonus_unique_faceless_void_2" "+140"
+			}
+			"duration"
+			{
+				"value"			"3.25 3.75 4.25 4.75"
+			}
+			"vision_radius"
+			{
+				"value"	"275"
+				"affected_by_aoe_increase"	"1"
+			}
+			"bonus_attack_speed"
+			{
+				"value" "0"
+				"special_bonus_unique_faceless_void" "+100"
+			}
+		}
+    }
+}

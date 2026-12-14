@@ -1,0 +1,17 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_damage_boost"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/damage_boost.lua"
+        "AbilityTextureName"                                                   "custom/survivor_damage_boost"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "3 6 9 12"
+        }
+
+        "ReduxCost"                                                            "120"
+    }
+}

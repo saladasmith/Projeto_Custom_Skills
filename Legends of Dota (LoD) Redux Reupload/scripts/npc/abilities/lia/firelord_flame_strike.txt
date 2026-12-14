@@ -1,0 +1,40 @@
+"DOTAAbilities"
+{
+    "firelord_flame_strike"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/life_in_arena/flame_strike.lua"
+        "AbilityTextureName"                                                   "custom/firelord_flame_strike"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityUnitTargetTeam"                                                "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"                                                "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "AbilityCastAnimation"                                                 "ACT_DOTA_CAST_ABILITY_4"
+        "AbilityCastRange"                                                     "1000"
+        "AbilityCastPoint"                                                     "0.0"
+        "AbilityCooldown"                                                      "14 13 12 11"
+        "AbilityManaCost"                                                      "100 110 120 130"
+        "AbilityChannelTime"                                                   "0.15"
+
+        "precache"
+        {
+            "particle"                                                     "particles/econ/items/shadow_fiend/sf_fire_arcana/sf_fire_arcana_requiemofsouls_line_ground.vpcf"
+            "particle"                                                     "particles/units/heroes/hero_phoenix/phoenix_fire_spirit_ground.vpcf"
+            "particle"                                                     "particles/units/heroes/hero_lina/lina_spell_light_strike_array_ray.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "radius"				
+            {
+                "value"			"400"
+                "affected_by_aoe_increase"	"1"
+            }
+            "total_damage"  "300 450 600 750" // dps is this / duration
+            "duration" "5"
+            "delay" "0.15" // total delay is AbilityChannelTime + this
+            "interval" "0.25" // damage interval
+        }
+        "ReduxPerks"                                                           "fire | skillshot"
+    }
+}

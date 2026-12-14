@@ -1,0 +1,21 @@
+"DOTAAbilities"
+{
+    "makerangedcreeps_lua"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityTextureName"                                                   "custom/spawnrangedcreep"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "ScriptFile"                                                           "abilities/definitely not dota/makerangedcreeps_lua"
+        "AbilityCastPoint"                                                     "0.0"
+        "AbilityCooldown"                                                      "45 40 35 30"
+        "AbilityManaCost"                                                      "0"
+        "AbilityValues"
+        {
+            "maxrangedcreeps" "1 1 2 3"
+        }
+        "ReduxFlags"                                                           "summon | doNotRandom | wtfAutoBan"
+        "ReduxPerks"                                                           "summon_non_ult"
+        "ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // sitting in fountain and lag
+        "ReduxCost"                                                            "30"
+    }
+}

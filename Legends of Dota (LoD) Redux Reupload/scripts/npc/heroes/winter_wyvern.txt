@@ -1,0 +1,156 @@
+// Abilities for winter wyvern
+"DOTAAbilities"
+{
+	"winter_wyvern_arctic_burn"
+	{
+		"ReduxFlags"                                                           "upgradeable | attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier | dragon | ice"
+		"ReduxCost"                                                            "60"
+	}
+
+	"winter_wyvern_splinter_blast"
+	{
+		"ReduxPerks"                                                           "dragon | ice"
+	}
+
+	"winter_wyvern_cold_embrace"
+	{
+		"ReduxFlags"                                                           "support | wtfAutoBan"
+		"ReduxPerks"                                                           "support | ice"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // trolling
+	}
+
+	"winter_wyvern_winters_curse"
+	{
+		"ReduxFlags"                                                           "stun | wtfAutoBan"
+		"ReduxPerks"                                                           "ice"
+		"ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // trolling and long bkb piercing stun
+	}
+
+	"winter_wyvern_eldwurm_scholar" // old Innate
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "winter_wyvern_winters_curse"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"AbilityValues"
+		{
+			"share_percentage"			"0"
+			"three_tooltip"				"0"
+			"mana_to_xp_percentage"		"25 50 75 100"
+			"xp_gain_range"				"1200"
+		}
+
+		"ReduxFlags"                                                           "doNotRandom | mana | support"
+		"ReduxPerks"                                                           "support"
+	}
+
+	"winter_wyvern_essence_of_the_blueheart" // old Facet
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/winter_wyvern_essence_of_the_blueheart"
+
+		"MaxLevel"                                                             "4"
+
+		"ReduxFlags"                                                           "doNotRandom | mana | support"
+		"ReduxPerks"                                                           "support"
+
+		"AbilityValues"
+		{
+			"restore_pct"			"24 34 44 54"
+		}
+	}
+
+	"winter_wyvern_dragon_sight" // old Facet
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE" // it requires Winters Curse
+		"AbilityTextureName"                                                   "custom/winter_wyvern_dragon_sight"
+
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "dragon"
+	}
+
+	"winter_wyvern_eldwurms_edda" // current Innate
+	{
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxCost"                                                            "30"
+	}
+
+	"winter_wyvern_accelerated_learning" // unknown
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "winter_wyvern_eldwurms_edda"
+
+		"MaxLevel"                                                             "1"
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "doNotRandom"
+
+		"AbilityValues"
+		{
+			"levels_between_upgrades"
+			{
+				"value"				"5"
+			}
+		}
+	}
+
+	"special_bonus_unique_winter_wyvern_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "winter_wyvern_arctic_burn"
+	}
+	"special_bonus_unique_winter_wyvern_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "winter_wyvern_splinter_blast"
+	}
+	"special_bonus_unique_winter_wyvern_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "winter_wyvern_winters_curse"
+	}
+	"special_bonus_unique_winter_wyvern_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "winter_wyvern_splinter_blast"
+	}
+	"special_bonus_unique_winter_wyvern_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "winter_wyvern_cold_embrace"
+	}
+	"special_bonus_unique_winter_wyvern_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "winter_wyvern_arctic_burn"
+	}
+	"special_bonus_unique_winter_wyvern_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "winter_wyvern_splinter_blast"
+	}
+}

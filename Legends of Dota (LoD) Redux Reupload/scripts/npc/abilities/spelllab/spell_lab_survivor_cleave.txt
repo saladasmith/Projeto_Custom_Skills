@@ -1,0 +1,20 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_cleave"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/cleave.lua"
+        "AbilityTextureName"                                                   "custom/survivor_icon_wip"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus" "2.0 4.0 6.0 8.0" // cleave percent
+            "range" "450.0"
+        }
+
+        "ReduxFlags"                                                           "aoe_attack | attack_modifier"
+        "ReduxPerks"                                                           "attack_modifier"
+        "ReduxCost"                                                            "60"
+    }
+}

@@ -1,0 +1,58 @@
+"DOTAAbilities" {
+	"dark_blade"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"					"ability_lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+
+		"AbilityTextureName"				"custom/dark_blade"
+		"ScriptFile"					"abilities/overflow/dark_blade/dark_blade.lua"
+		"HasScepterUpgrade" "1"
+
+		"ReduxFlags"                    "upgradeable"
+		"ReduxPerks"                    "blades"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1200"
+		"AbilityCastPoint"				"0.3"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"80.0 70.0 60.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"150 200 250"
+
+		"precache"
+		{
+			"particle"          "particles/econ/items/terrorblade/terrorblade_back_ti8/terrorblade_sunder_ti8.vpcf"
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "damage" "50 100 150"
+            "aoe_range"
+			{
+				"value"			"800 1000 1200"
+				"affected_by_aoe_increase"	"1"
+			}
+            "damage_delay" "0.25"
+            "chain_fade" "0.30"
+            "magic_armor" "-5"
+            "curse_duration" "7.0 8.0 9.0"
+            "scepter_delay" "0.1"
+            "fade_scepter" "0.05"
+        }
+	}
+}

@@ -1,0 +1,55 @@
+"DOTAAbilities" {
+	"erra_morbid_blade"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"			 "ability_lua"
+		"ScriptFile"			"abilities/dusk/erra_morbid_blade.lua"
+		"AbilityBehavior"			   "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"		 "DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitDamageType"		 "DAMAGE_TYPE_PHYSICAL"
+		"SpellImmunityType"			 "SPELL_IMMUNITY_ENEMIES_NO"
+		"AnimationPlaybackRate"		 "1"
+		"AbilityTextureName"			"custom/erra_morbid_blade"
+
+		"ReduxFlags"					"physical"
+		"ReduxPerks"					"blades | physical"
+		
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"			  "700"
+		"AbilityCastPoint"			  "0.3"
+
+		// Time	 
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"			   "9 8 7 6"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"				 "80 140 200 260"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"			   "70"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "pure_threshold" "50"
+            "radius"
+            {
+                "value"                                           "400"
+                "affected_by_aoe_increase"                        "1"
+            }
+            "lifesteal" "6 9 12 15"
+        }
+
+		"precache"
+		{
+			"soundfile" "soundevents/hero_erra.vsndevts"
+			"particle"  "particles/units/heroes/hero_erra/morbid_blade.vpcf"
+			"particle"  "particles/units/heroes/hero_erra/morbid_blade_below_threshold.vpcf"
+		}
+	}
+}

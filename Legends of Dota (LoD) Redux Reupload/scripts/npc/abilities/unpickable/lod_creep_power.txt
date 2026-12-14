@@ -1,0 +1,16 @@
+"DOTAAbilities" {
+	"lod_creep_power" {
+		"BaseClass" "ability_lua"
+		"AbilityBehavior" "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName" "custom/lod_creep_power"
+		"ScriptFile" "abilities/lod_creep_power.lua"
+
+		"AbilityValues"
+        {
+            "coef" "5"
+            "damage_per_level" "2"
+            "resist_per_level" "0"
+			"health_per_level" "20"
+        }
+	}
+}

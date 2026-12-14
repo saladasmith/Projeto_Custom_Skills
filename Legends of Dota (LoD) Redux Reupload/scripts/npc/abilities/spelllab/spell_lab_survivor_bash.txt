@@ -1,0 +1,21 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_bash"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/bash.lua"
+        "AbilityTextureName"                                                   "custom/survival_bash"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityCooldown"                                                      "1.25"
+
+        "AbilityValues"
+        {
+            "bonus" "2.5 5.0 6.5 8.0" // chance
+            "duration" "0.75"
+        }
+
+        "ReduxFlags"                                                           "bash | attack_modifier"
+        "ReduxPerks"                                                           "attack_modifier"
+        "ReduxCost"                                                            "120"
+    }
+}

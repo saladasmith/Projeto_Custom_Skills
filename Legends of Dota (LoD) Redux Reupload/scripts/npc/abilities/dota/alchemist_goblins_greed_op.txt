@@ -1,0 +1,45 @@
+"DOTAAbilities"
+{
+    "alchemist_goblins_greed_op"
+    {
+        "BaseClass"                                                            "alchemist_goblins_greed"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/alchemist_goblins_greed_op"
+		"MaxLevel"						"4"
+		"Innate"						"0"
+		"IsBreakable"					"1"
+
+        "AbilityValues"
+		{
+			"duration"				"120"
+			"bonus_gold"			"2 3 4 5"
+			"bonus_bonus_gold"		"2 3 4 5"
+			"bonus_gold_per_scepter" "6"
+			"bounty_multiplier"		"2 3 4 5"
+			"damage"
+			{
+				"special_bonus_unique_alchemist_7"	"+3"
+			}
+			"bonus_gold_cap"
+			{
+				"value"				"69420"
+			}
+			"scepter_bonus_damage"
+			{
+				"value"						"25"
+			}
+			"scepter_bonus_damage_tooltip"
+			{
+				"special_bonus_scepter"		"+25"
+			}
+			"scepter_spell_amp"
+			{
+				"special_bonus_scepter"		"0"
+			}
+		}
+
+		"ReduxPerks"                                                           "gold | scientific"
+		"ReduxCost"                                                            "120"
+		"ReduxBans"                                                            "alchemist_goblins_greed"
+    }
+}

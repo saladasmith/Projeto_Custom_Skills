@@ -1,0 +1,626 @@
+"DOTAAbilities"
+{
+    //=================================================================================================================
+    //
+    //
+    //
+    //
+    //
+    //
+    //                                  Sirocco, the Dust Devil
+    //
+    //
+    //
+    //
+    //
+    //
+    //=================================================================================================================
+    //=================================================================================================================
+    // Sirocco - Shifting Sands
+    //=================================================================================================================
+    "sirocco_shifting_sands"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityTextureName"            "custom/shifting_sands"
+
+        "ReduxFlags"                    "stun"
+        "ReduxPerks"                    "earth"
+
+        "precache"
+        {
+            "particle"              "particles/units/heroes/hero_alchemist/alchemist_acid_spray.vpcf"
+            "particle"              "particles/units/heroes/hero_sandking/sandking_sandstorm.vpcf"
+            "particle"              "particles/generic_gameplay/generic_stunned_old.vpcf"
+            "particle"              "particles/units/heroes/hero_sandking/sandking_epicenter.vpcf"
+        }
+
+        "AbilityCastPoint"              "0.12"
+        "AbilityCooldown"               "21.0 19.0 17.0 15.0"
+        "AbilityManaCost"               "125 130 135 140"
+        "AbilityCastRange"              "750"
+
+        "AoERadius"                     "%radius"
+        "AbilityProcsMagicStick"        "1"
+
+        "AbilityValues"
+        {
+            "duration" "6"
+            "eruption_duration" "2"
+            "ministun_duration" "0.7"
+            "damage" "75 100 125 150"
+            "radius"
+            {
+                "value"			"450 500 550 600"
+                "affected_by_aoe_increase"	"1"
+            }
+            "slow_pct" "-20 -25 -30 -35"
+            "duration_2" "6.5"
+        }
+
+        "OnSpellStart"
+        {
+            "CreateThinker"
+            {
+                "ModifierName"  "modifier_shifting_sand"
+                "Target"        "POINT"
+            }
+            "CreateThinker"
+            {
+                "ModifierName"  "modifier_shifting_sand_2"
+                "Target"        "POINT"
+            }
+        }
+
+        "Modifiers"
+        {
+            "modifier_shifting_sand"
+            {
+                "Aura"                  "modifier_shifting_sand_debuff"
+                "Aura_Radius"           "%radius"
+                "Aura_Teams"            "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                "Aura_Types"            "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+                "Duration"              "%duration"
+
+                "OnCreated"
+                {
+                    "FireEffect"
+                    {
+                        "EffectName"        "particles/units/heroes/hero_sandking/sandking_sandstorm.vpcf"
+                        "EffectAttachType"  "follow_origin"
+                        "Target"            "TARGET"
+                        "ControlPoints"
+                        {
+                            "00" "0 0 0"
+                            "01" "%radius %radius %radius"
+                        }
+                    }
+                    "FireSound"
+                    {
+                        "EffectName"    "Ability.SandKing_SandStorm.start"
+                        "Target"        "TARGET"
+                    }
+                }
+            }
+            "modifier_shifting_sand_2"
+            {
+                "Duration"          "%duration_2"
+                "ThinkInterval" "%eruption_duration"
+                "OnIntervalThink"
+                {
+                    "AttachEffect"
+                    {
+                        "EffectName"        "particles/units/heroes/hero_sandking/sandking_epicenter.vpcf"
+                        "EffectAttachType"  "start_at_customorigin"
+                        "Target"            "TARGET"
+                        "ControlPoints"
+                        {
+                            "01"            "%radius %radius %radius"
+                        }
+                    }
+                    "FireSound"
+                    {
+                        "EffectName"    "Hero_Leshrac.Split_Earth"
+                        "Target"        "TARGET"
+                    }
+                    "ApplyModifier"
+                    {
+                        "Target"
+                        {
+                            "Center"        "TARGET"
+                            "Radius"        "%radius"
+                            "Teams"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                            "Types"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                        }
+                        "ModifierName"  "modifier_shifting_sand_stun"
+                    }
+
+                    "Damage"
+                    {
+                        "Target"
+                        {
+                            "Center"        "TARGET"
+                            "Radius"        "%radius"
+                            "Teams"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                            "Types"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                        }
+                        "Type"      "DAMAGE_TYPE_MAGICAL"
+                        "Damage"    "%damage"
+                    }
+                }
+            }
+            "modifier_shifting_sand_debuff"
+            {
+                "IsDebuff"      "1"
+                "Duration"          "0.2"
+
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE"  "%slow_pct"
+                }
+            }
+            "modifier_shifting_sand_stun"
+            {
+                "Duration"                  "%ministun_duration"
+
+                "OverrideAnimation"         "ACT_DOTA_DISABLED"
+                "IsDebuff"                  "1"
+                "IsStunDebuff"              "1"
+                "IsPurgable"                "0"
+
+                "OnCreated"
+                {
+                    "AttachEffect"
+                    {
+                        "EffectName"            "particles/generic_gameplay/generic_stunned_old.vpcf"
+                        "EffectAttachType"      "attach_origin"
+                        "Target"                "TARGET"
+                    }
+                }
+                "States"
+                {
+                    "MODIFIER_STATE_STUNNED"        "MODIFIER_STATE_VALUE_ENABLED"
+                }
+            }
+        }
+    }
+    //=================================================================================================================
+    // Sirocco - Mirage
+    //=================================================================================================================
+    "sirocco_mirage"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_4"
+        "AbilityTextureName"            "custom/mirage"
+
+        "ReduxFlags"                    "illusion | invis"
+        "ReduxPerks"                    "illusion | invis"
+        "ReduxCost"                     "40"
+
+        "AbilityCastRange"              "600 650 700 750"
+        "AbilityCastPoint"              "0.3"
+
+        "AbilityCooldown"               "10 9 8 7"
+        "AbilityProcsMagicStick"        "1"
+
+        "precache"
+        {
+            "model"                     "models/heroes/sand_king/sand_king.vmdl"
+            "particle"                  "particles/econ/items/lina/lina_ti6/lina_ti6_laguna_blade.vpcf"
+            "particle"                  "particles/units/heroes/hero_sandking/sandking_loadout.vpcf"
+        }
+
+        "AbilityDamage"                 "70 140 210 280"
+
+        "AbilityManaCost"               "90 95 100 105"
+
+        "AbilityValues"
+        {
+            "duration" "10"
+            "illusion_taken" "200"
+            "illusion_dealt" "45 55 65 75"
+        }
+
+        "OnSpellStart"
+        {
+            "FireEffect"
+            {
+                "EffectName"            "particles/econ/items/lina/lina_ti6/lina_ti6_laguna_blade.vpcf"
+                "EffectAttachType"      "start_at_customorigin"
+                "ControlPointEntities"
+                {
+                    "TARGET"            "attach_attack1"
+                    "TARGET"            "attach_hitloc"
+                }
+            }
+            "FireEffect"
+            {
+                "EffectName"            "particles/units/heroes/hero_sandking/sandking_loadout.vpcf"
+                "EffectAttachType"      "follow_origin"
+                "Target"                "CASTER"
+            }
+            "FireSound"
+            {
+                "EffectName"    "Hero_Terrorblade.Reflection"
+                "Target"        "TARGET"
+            }
+            "Damage"
+            {
+                "Target"                "TARGET"
+                "Damage"                "%AbilityDamage"
+                "Type"                  "DAMAGE_TYPE_MAGICAL"
+            }
+            "RunScript"
+            {
+                "ScriptFile"            "abilities/nextgeneration/hero_sirocco/mirage.lua"
+                "Function"              "mirage"
+            }
+            "ApplyModifier"
+            {
+                "ModifierName"          "modifier_invisa"
+                "Target"                "CASTER"
+            }
+            "ApplyModifier"
+            {
+                "ModifierName"          "modifier_invisible"
+                "Target"                "CASTER"
+                "duration"              "%duration"
+            }
+        }
+
+        "Modifiers"
+        {
+            "modifier_invisa"
+            {
+                "duration"              "%duration"
+                "IsHidden"              "1"
+                "IsDebuff"              "0"
+                "IsBuff"                "1"
+                "IsPurgable"            "1"
+                "OnAttackLanded"
+                {
+                    "RemoveModifier"
+                    {
+                        "Target"            "CASTER"
+                        "ModifierName"      "modifier_invisa"
+                    }
+                    "RemoveModifier"
+                    {
+                        "Target"            "CASTER"
+                        "ModifierName"      "modifier_invisible"
+                    }
+                }
+                "OnAbilityExecuted"
+                {
+                    "RemoveModifier"
+                    {
+                        "Target"            "CASTER"
+                        "ModifierName"      "modifier_invisa"
+                    }
+                    "RemoveModifier"
+                    {
+                        "Target"            "CASTER"
+                        "ModifierName"      "modifier_invisible"
+                    }
+                }
+                "OnDestroy"
+                {
+                    "RemoveModifier"
+                    {
+                        "Target"
+                        {
+                            "Center"        "CASTER"
+                            "Flags"         "DOTA_UNIT_TARGET_FLAG_DEAD"
+                        }
+                        "ModifierName"      "modifier_invisible"
+                    }
+                }
+                "States"
+                {
+                    "MODIFIER_STATE_NO_UNIT_COLLISION"      "MODIFIER_STATE_VALUE_ENABLED"
+                    "MODIFIER_STATE_INVISIBLE"      "MODIFIER_STATE_VALUE_ENABLED"
+                }
+            }
+        }
+    }
+    //=================================================================================================================
+    // Sirocco - Dehydration Aura
+    //=================================================================================================================
+    "sirocco_dehydration_aura"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityTextureName"            "custom/dehydration_aura"
+
+        "AbilityCastRange"              "%aoe"
+
+        "ReduxPerks"                    "aura"
+
+        "precache"
+        {
+            "particle"  "particles/sirocco_dessication_aura.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "aoe"
+            {
+                "value"			"1200"
+                "affected_by_aoe_increase"	"1"
+            }
+            "resistance_loss" "-4 -5 -6 -7"
+        }
+        "Modifiers"
+        {
+            "modifier_resistance_reduction_aura"
+            {
+                "Passive"               "1"
+                "IsBuff"                "1"
+                "IsPurgable"            "0"
+                "Aura"                  "modifier_reduction_aura"
+                "Aura_Radius"           "%aoe"
+                "Aura_Teams"            "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                "Aura_Types"            "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+            }
+            "modifier_reduction_aura"
+            {
+                "IsHidden"  "1"
+                "IsDebuff"  "1"
+                "ThinkInterval" "0.1"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"            "abilities/nextgeneration/hero_sirocco/dehydration_aura.lua"
+                        "Function"              "aura"
+                        "resistance_loss"               "modifier_resistance_loss"
+                    }
+                }
+            }
+            "modifier_resistance_loss"
+            {
+                "IsHidden"  "0"
+                "IsDebuff"  "1"
+                "IsPurgable"    "0"
+                "EffectName"    "particles/sirocco_dessication_aura.vpcf"
+                "EffectAttachType" "follow_origin"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS"        "%resistance_loss"
+                }
+
+                "ThinkInterval" "0.5"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"            "abilities/nextgeneration/hero_sirocco/dehydration_aura.lua"
+                        "Function"              "stacktrack"
+                    }
+                }
+            }
+        }
+    }
+    //=================================================================================================================
+    // Sirocco - Desert Curse
+    //=================================================================================================================
+    "sirocco_desert_curse"
+    {
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "custom/desert_curse"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_YES"
+
+        "ReduxFlags"                    "mana"
+        "ReduxPerks"                    "earth"
+
+        "AbilityCastRange"              "900"
+        "AbilityCastPoint"              "0.12"
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_2"
+
+        "AbilityCooldown"               "80.0 60.0 40.0"
+        "AbilityManaCost"               "100 150 200"
+        "AbilityProcsMagicStick"        "1"
+        "HasScepterUpgrade"             "1"
+
+        "precache"
+        {
+            "particle"      "particles/sirocco_desert_curse_projectile.vpcf"
+            "particle"      "particles/sirocco_desert_curse.vpcf"
+            "particle"      "particles/generic_gameplay/generic_manaburn.vpcf"
+            "particle"      "particles/units/heroes/hero_lich/lich_frost_nova.vpcf"
+            "particle"      "particles/econ/items/necrolyte/necronub_ambient/necrolyte_ambient_trail_ka_sand.vpcf"
+            "soundfile"     "soundevents/game_sounds_heroes/game_sounds_sirocco.vsndevts"
+        }
+
+        "AbilityValues"
+        {
+            "projectle_speed" "1600"
+            "mana_damage_lost" "50 75 100"
+            "attack_lost" "-40 -60 -80"
+            "damage_multiplier" "16 24 32"
+            "blast_radius"
+            {
+                "value"			"650"
+                "affected_by_aoe_increase"	"1"
+            }
+            "duration" "8"
+            "scepter_duration" "12"
+            "ms_lost" "-10 -15 -20"
+        }
+
+        "OnSpellStart"
+        {
+            "TrackingProjectile"
+            {
+                "Target"            "TARGET"
+                "EffectName"        "particles/sirocco_desert_curse_projectile.vpcf"
+                "Dodgeable"         "1"
+                "ProvidesVision"    "0"
+                "MoveSpeed"         "%projectle_speed"
+                "SourceAttachment"  "DOTA_PROJECTILE_ATTACHMENT_ATTACK_1"
+            }
+        }
+
+        "OnProjectileHitUnit"
+        {
+            "RunScript"
+            {
+                "ScriptFile"            "abilities/nextgeneration/hero_sirocco/desert_curse.lua"
+                "Function"              "ScepterCheck"
+                "plague"                "modifier_plague"
+            }
+            "FireSound"
+            {
+                "EffectName"    "Hero_Sirocco.DesertCurse.Impact"
+                "Target"        "TARGET"
+            }
+        }
+
+        "Modifiers"
+        {
+            "modifier_plague"
+            {
+                "IsHidden"  "0"
+                "IsDebuff"  "1"
+                "IsPurgable"    "0"
+                "EffectName"    "particles/sirocco_desert_curse.vpcf"
+                "EffectAttachType" "follow_overhead"
+
+                "OnAttack"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"            "abilities/nextgeneration/hero_sirocco/desert_curse.lua"
+                        "Function"              "stacks_attack"
+                        "stacks_modifier"       "stacks_modifier"
+                    }
+                    "FireEffect"
+                    {
+                        "EffectName"        "particles/generic_gameplay/generic_manaburn.vpcf"
+                        "EffectAttachType"  "follow_origin"
+                        "Target"            "TARGET"
+                    }
+                }
+                "OnAttacked"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"            "abilities/nextgeneration/hero_sirocco/desert_curse.lua"
+                        "Function"              "stacks_attacked"
+                        "stacks_modifier"       "stacks_modifier"
+                    }
+                    "FireEffect"
+                    {
+                        "EffectName"        "particles/generic_gameplay/generic_manaburn.vpcf"
+                        "EffectAttachType"  "follow_origin"
+                        "Target"            "TARGET"
+                    }
+                }
+                "ThinkInterval"  "2.0"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"            "abilities/nextgeneration/hero_sirocco/desert_curse.lua"
+                        "Function"              "damage_cursed"
+                        "plague"                "modifier_plague"
+                        "plague_shared"         "modifier_plague_shared"
+                    }
+                    "FireSound"
+                    {
+                        "EffectName"    "Hero_Sirocco.DesertCurse.Damage"
+                        "Target"        "TARGET"
+                    }
+                    "FireEffect"
+                    {
+                        "EffectName"        "particles/units/heroes/hero_lich/lich_frost_nova.vpcf"
+                        "EffectAttachType"  "follow_origin"
+                        "Target"            "TARGET"
+                    }
+                }
+                "OnDestroy"
+                {
+                    "RemoveModifier"
+                    {
+                        "ModifierName"  "stacks_modifier"
+                        "Target"        "TARGET"
+                    }
+                }
+            }
+            "modifier_plague_shared"
+            {
+                "Duration"      "3"
+                "IsHidden"      "0"
+                "IsDebuff"      "1"
+                "IsPurgable"    "0"
+                "EffectName"    "particles/sirocco_desert_curse.vpcf"
+                "EffectAttachType" "follow_overhead"
+
+                "OnAttack"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"            "abilities/nextgeneration/hero_sirocco/desert_curse.lua"
+                        "Function"              "stacks_attack"
+                        "stacks_modifier"       "stacks_modifier"
+                    }
+                    "FireEffect"
+                    {
+                        "EffectName"        "particles/generic_gameplay/generic_manaburn.vpcf"
+                        "EffectAttachType"  "follow_origin"
+                        "Target"            "TARGET"
+                    }
+                }
+                "OnAttacked"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"            "abilities/nextgeneration/hero_sirocco/desert_curse.lua"
+                        "Function"              "stacks_attacked"
+                        "stacks_modifier"       "stacks_modifier"
+                    }
+                    "FireEffect"
+                    {
+                        "EffectName"        "particles/generic_gameplay/generic_manaburn.vpcf"
+                        "EffectAttachType"  "follow_origin"
+                        "Target"            "TARGET"
+                    }
+                }
+                "OnDestroy"
+                {
+                    "RemoveModifier"
+                    {
+                        "ModifierName"  "stacks_modifier"
+                        "Target"        "TARGET"
+                    }
+                }
+            }
+            "stacks_modifier"
+            {
+                "Passive"                   "0"
+                "IsHidden"                  "1"
+                "IsDebuff"                  "1"
+                "IsPurgable"                "0"
+                "EffectName"                "particles/econ/items/necrolyte/necronub_ambient/necrolyte_ambient_trail_ka_sand.vpcf"
+                "EffectAttachType"          "follow_origin"
+
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE"  "%attack_lost"
+					"MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT"	"%ms_lost"
+                }
+            }
+        }
+    }
+}

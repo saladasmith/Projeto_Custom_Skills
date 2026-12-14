@@ -1,0 +1,252 @@
+"DOTAAbilities"
+{
+    "imba_roshan_fury"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                                     "ability_datadriven"
+        "AbilityBehavior"                               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitTargetTeam"                         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"                         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"                        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "AbilityUnitDamageType"                         "DAMAGE_TYPE_MAGICAL"
+        "AbilityTextureName"                            "custom/imba_roshan_fury"
+
+        "ReduxFlags"                                                           "stun"
+
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"                               "50 100 150 200"
+
+        "precache"
+        {
+            "soundfile"                                                    "soundevents/game_sounds_roshan_halloween.vsndevts"
+            "particle"                                                     "particles/units/heroes/hero_invoker/invoker_deafening_blast.vpcf"
+        }
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"                              "600"
+        "AbilityCastRangeBuffer"                        "3000"
+        "AbilityCooldown"                               "35.0"
+        "AbilityCastPoint"                              "1.5"
+        "AbilityCastAnimation"                          "ACT_DOTA_CAST_ABILITY_1"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "width" "375"
+            "length" "600 800 1200 1600"
+            "speed" "2000"
+            "base_damage" "80 130 180 230"
+            "stacking_damage" "50"
+            "debuff_duration" "0.5 1.0 1.5 2.0"
+        }
+
+        "OnAbilityPhaseStart"
+        {
+            "FireSound"
+            {
+                "EffectName"                            "RoshanDT.Scream"
+                "Target"                                "CASTER"
+            }
+        }
+
+        "OnSpellStart"
+        {
+            "RunScript"
+            {
+                "ScriptFile"                            "abilities/dota imba/neutral_roshan.lua"
+                "Function"                              "RoshanFury"
+
+                "sound_cast"                            "Hero_Invoker.DeafeningBlast"
+                "particle_fury"                         "particles/units/heroes/hero_invoker/invoker_deafening_blast.vpcf"
+            }
+        }
+
+        "OnProjectileHitUnit"
+        {
+            "DeleteOnHit"                               "0"
+
+            "RunScript"
+            {
+                "ScriptFile"                            "abilities/dota imba/neutral_roshan.lua"
+                "Function"                              "RoshanFuryHit"
+            }
+        }
+    }
+
+    "imba_roshan_fury_op"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                                     "ability_datadriven"
+        "AbilityBehavior"                               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+        "AbilityUnitTargetTeam"                         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"                         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"                        "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "AbilityUnitDamageType"                         "DAMAGE_TYPE_MAGICAL"
+        "AbilityTextureName"                            "custom/imba_roshan_fury_op"
+        "MaxLevel"                                      "1"
+
+        "ReduxCost"                                     "120"
+        "ReduxFlags"                                                           "stun"
+
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"                               "0"
+
+        "precache"
+        {
+            "soundfile"                                                    "soundevents/game_sounds_roshan_halloween.vsndevts"
+            "particle"                                                     "particles/units/heroes/hero_invoker/invoker_deafening_blast.vpcf"
+        }
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastRange"                              "600"
+        "AbilityCastRangeBuffer"                        "3000"
+        "AbilityCooldown"                               "30.0"
+        "AbilityCastPoint"                              "1.2"
+        "AbilityCastAnimation"                          "ACT_DOTA_CAST_ABILITY_1"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "width" "375"
+            "length" "1600"
+            "speed" "2000"
+            "base_damage" "500"
+            "stacking_damage" "250"
+            "debuff_duration" "2.5"
+        }
+
+        "OnAbilityPhaseStart"
+        {
+            "FireSound"
+            {
+                "EffectName"                            "RoshanDT.Scream"
+                "Target"                                "CASTER"
+            }
+        }
+
+        "OnSpellStart"
+        {
+            "RunScript"
+            {
+                "ScriptFile"                            "abilities/dota imba/neutral_roshan.lua"
+                "Function"                              "RoshanFury"
+
+                "sound_cast"                            "Hero_Invoker.DeafeningBlast"
+                "particle_fury"                         "particles/units/heroes/hero_invoker/invoker_deafening_blast.vpcf"
+            }
+        }
+
+        "OnProjectileHitUnit"
+        {
+            "DeleteOnHit"                               "0"
+
+            "RunScript"
+            {
+                "ScriptFile"                            "abilities/dota imba/neutral_roshan.lua"
+                "Function"                              "RoshanFuryHit"
+            }
+        }
+    }
+
+    "imba_ancient_stalwart_defense_op"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                             "ability_datadriven"
+        "AbilityBehavior"                       "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                    "custom/imba_ancient_stalwart_defense_op"
+        "AbilityCastRange"                      "1500"
+
+        "ReduxFlags"                                                           "support"
+        "ReduxPerks"                                                           "support | aura"
+        "ReduxCost"                                     "120"
+
+        "precache"
+        {
+            "particle"                                                     "particles/units/heroes/hero_legion_commander/legion_commander_press.vpcf"
+            "particle"                                                     "particles/units/heroes/hero_legion_commander/legion_commander_press_buff.vpcf"
+        }
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "duration" "3.5"
+            "hp_regen" "6 7 8 9"
+            "damage_reduction" "-25 -30 -35 -40"
+            "radius" "25000"
+        }
+
+        "Modifiers"
+        {
+            "modifier_imba_stalwart_defense"
+            {
+                "Passive"                       "1"
+                "IsHidden"                      "1"
+                "IsBuff"                        "1"
+                "IsPurgable"                    "0"
+
+                "Aura"                          "modifier_imba_stalwart_defense_aura"
+                "Aura_Radius"                   "%radius"
+                "Aura_Teams"                    "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+                "Aura_Types"                    "DOTA_UNIT_TARGET_HERO"
+                "Aura_Flags"                    "DOTA_UNIT_TARGET_FLAG_NOT_ILLUSIONS"
+            }
+
+            "modifier_imba_stalwart_defense_aura"
+            {
+                "Passive"                       "0"
+                "IsHidden"                      "1"
+                "IsBuff"                        "1"
+                "IsPurgable"                    "0"
+
+                "OnDeath"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"            "abilities/dota imba/ancient_abilities.lua"
+                        "Function"              "StalwartDefense"
+
+                        "modifier_buff"         "modifier_imba_stalwart_defense_buff"
+                        "sound_cast"            "Hero_LegionCommander.PressTheAttack"
+                        "particle_hit"          "particles/units/heroes/hero_legion_commander/legion_commander_press.vpcf"
+                        "particle_buff"         "particles/units/heroes/hero_legion_commander/legion_commander_press_buff.vpcf"
+                    }
+                }
+            }
+
+            "modifier_imba_stalwart_defense_buff"
+            {
+                "Passive"                       "0"
+                "IsHidden"                      "0"
+                "IsBuff"                        "1"
+                "IsPurgable"                    "0"
+
+                "Duration"                      "%duration"
+
+                "OnDestroy"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"            "abilities/dota imba/ancient_abilities.lua"
+                        "Function"              "StalwartDefenseParticleEnd"
+                    }
+                }
+
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE"  "%damage_reduction"
+                    "MODIFIER_PROPERTY_HEALTH_REGEN_PERCENTAGE"     "%hp_regen"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,77 @@
+"DOTAAbilities"
+{
+    "angel_arena_shot" // Accurate Shot
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "SpellImmunityType"                                                    "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityTextureName"                                                   "custom/angel_arena_shot"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+
+        "AbilityValues"
+        {
+            "chance" "35 45 55 65"
+            "lifesteal" "20 25 30 35"
+            "damage" "45 60 75 90"
+        }
+        "Modifiers"
+        {
+            "modifier_shot_passive"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "OnAttackStart"
+                {
+                    "RemoveModifier"
+                    {
+                        "ModifierName"                         "modifier_shot_lifesteal_true_strike"
+                        "Target"                               "CASTER"
+                    }
+                    "Random"
+                    {
+                        "Chance"                               "%chance"
+                        "PseudoRandom"                         "DOTA_PSEUDO_RANDOM_JUGG_CRIT"
+                        "OnSuccess"
+                        {
+                            "ApplyModifier"
+                            {
+                                "ModifierName"         "modifier_shot_lifesteal_true_strike"
+                                "Target"               "CASTER"
+                            }
+                        }
+                    }
+                }
+            }
+            "modifier_shot_lifesteal_true_strike"
+            {
+                "IsHidden"                                             "1"
+                "States"
+                {
+                    "MODIFIER_STATE_CANNOT_MISS"                   "MODIFIER_STATE_VALUE_ENABLED"
+                }
+                "OnAttackLanded"
+                {
+                    "Lifesteal"
+                    {
+                        "Target"                               "CASTER"
+                        "LifestealPercent"                     "%lifesteal"
+                    }
+                    "Damage"
+                    {
+                        "Target"                               "TARGET"
+                        "Type"                                 "DAMAGE_TYPE_MAGICAL"
+                        "Damage"                               "%damage"
+                    }
+                    "RemoveModifier"
+                    {
+                        "ModifierName"                         "modifier_shot_lifesteal_true_strike"
+                        "Target"                               "CASTER"
+                    }
+                }
+            }
+        }
+        "ReduxFlags"                                                           "crit | attack_modifier"
+        "ReduxPerks"                                                           "attack_modifier"
+        "ReduxCost"                                                            "30"
+    }
+}

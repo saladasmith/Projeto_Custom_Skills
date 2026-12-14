@@ -1,0 +1,28 @@
+"DOTAAbilities" {
+	"jingtong"	{
+        "BaseClass"                                                            "ability_lua"
+        "AbilityTextureName"                                                   "invoker_invoke"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "ScriptFile"                                                           "abilities/jingtong.lua"
+        "AbilityValues"
+        {
+            "reduce" "10 15 20 25" // stacks with Octarine Core
+        }
+        "ReduxCost"                                                            "20"
+        "ReduxFlags"														    "cooldown"
+	}
+
+    "jingtong_cheat"  {
+        "BaseClass"                                                            "ability_lua"
+        "MaxLevel"  "1"
+        "AbilityTextureName"                                                   "invoker_invoke"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "ScriptFile"                                                           "abilities/jingtong_cheat.lua"
+        "AbilityValues"
+        {
+            "reduce" "100"
+        }
+        "ReduxCost"                                                            "500"
+        "ReduxFlags"                                                            "cooldown"
+    }
+}

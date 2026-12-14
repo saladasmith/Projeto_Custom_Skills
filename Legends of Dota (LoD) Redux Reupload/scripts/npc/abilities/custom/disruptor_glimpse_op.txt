@@ -1,0 +1,44 @@
+"DOTAAbilities"
+{
+    "disruptor_glimpse_OP"
+    {
+        "AbilityTextureName"                                                   "custom/disruptor_glimpse_OP"
+        "BaseClass"                                                            "disruptor_glimpse"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+        "AbilityUnitTargetTeam"                                                "DOTA_UNIT_TARGET_TEAM_ENEMY" // does not work on allies even if changed here
+        "AbilityUnitTargetType"                                                "DOTA_UNIT_TARGET_HERO"
+        "AbilityUnitTargetFlags"                                               "DOTA_UNIT_TARGET_FLAG_NOT_CREEP_HERO"
+        "SpellImmunityType"                                                    "SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"                                                 "SPELL_DISPELLABLE_NO"
+
+        "AbilityCastPoint"                                                     "0.05"
+        "AbilityManaCost"                                                      "70 85 100 115"
+        "AbilityCastRange"                                                     "1200 2000 2800 3600"
+        "AbilityValues"
+		{
+			"backtrack_time"			"4.0"
+			"cast_range"				"1200 2000 2800 3600"
+			"silence_duration"			"0"
+			"AbilityCooldown"
+			{
+				"value"									"18 16 14 12"
+			}
+			"min_damage"				"75 150 225 300"
+			"max_damage"
+			{
+				"value"											"200 300 400 500"
+				"special_bonus_unique_disruptor_9"				"+300"
+			}
+			"damage_to_distance_pct"
+			{
+				"value"					"30 45 60 75"
+				"special_bonus_unique_disruptor_9"				"+15"
+			}
+		}
+
+        "ReduxCost"                                                            "120"
+        "ReduxFlags"                                                           "stun"
+        "ReduxPerks"                                                           "lightning | enemymoving"
+        "ReduxBans"                                                            "disruptor_glimpse"
+    }
+}

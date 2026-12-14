@@ -1,0 +1,23 @@
+"DOTAAbilities" {
+	"garden_pink_blossom" {
+		"BaseClass" "ability_datadriven"
+		"AbilityBehavior" "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+		"AbilityTextureName" "custom/cherub_flower_pink"
+		"MaxLevel" "3"
+		"AOERadius" "%radius"
+
+		"AbilityValues"
+        {
+            "radius" "1000"
+            "targets" "3"
+            "heal_amount" "15 30 45"
+        }
+
+		"OnSpellStart" {
+			"RunScript" {
+				"ScriptFile" "abilities/cherub_flower_garden.lua"
+				"Function" "PlantPink"
+			}
+		}
+	}
+}

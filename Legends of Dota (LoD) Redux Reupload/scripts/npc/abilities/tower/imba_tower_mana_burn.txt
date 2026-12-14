@@ -1,0 +1,38 @@
+"DOTAAbilities"
+{
+    "imba_tower_mana_burn"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityTextureName"                                                   "custom/imba_tower_mana_burn" // "custom/tower_mana_burn"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "IsBreakable"                                                          "1"
+
+        "AbilityValues"
+        {
+            "mana_burn" "50 75 100" // percent of tower's dmg
+        }
+        "Modifiers"
+        {
+            "modifier_imba_tower_mana_burn"
+            {
+                "Passive"                                              "1"
+                "IsHidden"                                             "1"
+                "OnAttackLanded"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/tower_abilities.lua"
+                        "Function"                             "ManaBurn"
+                        "particle_burn"                        "particles/generic_gameplay/generic_manaburn.vpcf"
+                        "sound_burn"                           "Hero_Antimage.ManaBreak"
+                    }
+                }
+            }
+        }
+
+        "ReduxFlags"                                                           "attack_modifier | mana"
+        "ReduxPerks"                                                           "attack_modifier"
+        "ReduxCost"                                                            "120"
+    }
+}

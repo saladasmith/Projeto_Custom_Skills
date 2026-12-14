@@ -1,0 +1,21 @@
+"DOTAAbilities"
+{
+    "makecatapults_lua"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityTextureName"                                                   "custom/spawnseigecreep"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "ScriptFile"                                                           "abilities/definitely not dota/makecatapults_lua"
+        "AbilityCastPoint"                                                     "0.0"
+        "AbilityCooldown"                                                      "90 75 60 45"
+        "AbilityManaCost"                                                      "0"
+        "AbilityValues"
+        {
+            "maxcatapults" "1 1 1 2"
+        }
+        "ReduxFlags"                                                           "summon | doNotRandom | wtfAutoBan"
+        "ReduxPerks"                                                           "summon_non_ult"
+        "ReduxBans"                                                            "tinker_rearm | arc_warden_tempest_double | meepo_divided_we_stand" // sitting in fountain and lag
+        "ReduxCost"                                                            "30"
+    }
+}

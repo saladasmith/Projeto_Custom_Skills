@@ -1,0 +1,108 @@
+"DOTAAbilities"
+{
+    "cherub_explosive_spore"
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_POINT"
+        "AbilityUnitTargetTeam"                                                "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"                                                "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"                                                    "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityTextureName"                                                   "custom/cherub_explosive_spore"
+
+		"ReduxPerks"                                                           "nature | explosive"
+
+        "AbilityCastPoint"                                                     "0.1"
+        "AbilityCastRange"                                                     "300"
+		"AbilityProcsMagicStick"                                               "1"
+        "AbilityCooldown"                                                      "6.0"
+        "AbilityManaCost"                                                      "90 105 120 135"
+
+        "AbilityValues"
+        {
+            "radius"
+            {
+                "value"                                                        "350"
+                "affected_by_aoe_increase"                                     "1"
+            }
+            "delay"                                                            "10.0" // spore duration
+            "damage"                                                           "125 200 275 350"
+            "lifesteal_hero"                                                   "40"
+            "spore_health"                                                     "150" // needs to be changed for explosive_spore unit too
+            "spore_movespeed"                                                  "500" // needs to be changed for explosive_spore unit too
+        }
+        "precache"
+        {
+            "model"                                                            "models/items/pugna/ward/weta_call_of_the_nether_lotus_ward/weta_call_of_the_nether_lotus_ward.vmdl"
+            "particle"                                                         "particles/cherub_explosive_spore.vpcf" // "particles/units/heroes/hero_techies/techies_land_mine_explode.vpcf"
+        }
+        "OnSpellStart"
+        {
+            "RunScript"
+            {
+                "ScriptFile"                                           "abilities/cherub_explosive_spore.lua"
+                "Function"                                             "CreateExplosiveSpore"
+                //"Target"                                               "POINT"
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_explosive_spore"
+            {
+                "Passive"                                              "0"
+                "IsHidden"                                             "0"
+                "IsDebuff"                                             "0"
+				"IsPurgable"                                           "0"
+
+                "States"
+                {
+                    "MODIFIER_STATE_FLYING"                        "MODIFIER_STATE_VALUE_ENABLED"
+                    "MODIFIER_STATE_NO_UNIT_COLLISION"             "MODIFIER_STATE_VALUE_ENABLED"
+                    "MODIFIER_STATE_DISARMED"                      "MODIFIER_STATE_VALUE_ENABLED"
+                }
+
+                "OnDestroy"
+                {
+                    "FireEffect"
+                    {
+                        "EffectName"                           "particles/cherub_explosive_spore.vpcf" //"particles/units/heroes/hero_techies/techies_land_mine_explode.vpcf"
+                        "EffectAttachType"                     "follow_hitloc"
+                        "Target"
+                        {
+                            "Center"                       "TARGET"
+                            "Flags"                        "DOTA_UNIT_TARGET_FLAG_DEAD"
+                        }
+                    }
+                    "FireSound"
+                    {
+                        "EffectName"                           "Hero_Techies.StickyBomb.Detonate"
+                        "Target"
+                        {
+                            "Center"                       "TARGET"
+                            "Flags"                        "DOTA_UNIT_TARGET_FLAG_DEAD"
+                        }
+                    }
+                    "ActOnTargets"
+                    {
+                        "Target"
+                        {
+                            "Center"                       "TARGET"
+                            "Radius"                       "%radius"
+                            "Teams"                        "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                            "Types"                        "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                            "Flags"                        "DOTA_UNIT_TARGET_FLAG_NONE"
+                        }
+                        "Action"
+                        {
+                            "RunScript"
+                            {
+                                "ScriptFile"                           "abilities/cherub_explosive_spore.lua"
+                                "Function"                             "ExplosiveSporeDamageAndHeal"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

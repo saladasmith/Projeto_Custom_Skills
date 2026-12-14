@@ -1,0 +1,34 @@
+"DOTAAbilities"
+{
+    "basic_tenacity_bonus"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/basic_tenacity_bonus.lua"
+        "AbilityTextureName"                                                   "custom/basic_tenacity_bonus"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "status_resist"                                                    "10 15 20 25"
+            "slow_resist"                                                      "10 15 20 25"
+        }
+        "ReduxFlags"                                                           "dota_custom | tank"
+        "ReduxCost"                                                            "0"
+    }
+
+    "basic_tenacity_bonus_op"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/basic_tenacity_bonus.lua"
+        "AbilityTextureName"                                                   "custom/basic_tenacity_bonus_op"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "status_resist"                                                    "25 35 45 55"
+            "slow_resist"                                                      "25 35 45 55"
+        }
+        "ReduxFlags"                                                           "dota_custom | tank"
+        "ReduxCost"                                                            "120"
+    }
+}

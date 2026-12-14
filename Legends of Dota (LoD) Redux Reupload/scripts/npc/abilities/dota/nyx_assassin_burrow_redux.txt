@@ -1,0 +1,37 @@
+"DOTAAbilities" {
+	"nyx_assassin_burrow_redux"
+	{
+		"BaseClass"				"ability_lua"
+		"ScriptFile"					"abilities/nyx_assassin_burrow_redux.lua"
+		"AbilityTextureName"			"custom/nyx_assassin_burrow_redux"
+		"AbilityBehavior" 				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+		"AbilityCastPoint"				"1.5"
+		
+		"ReduxFlags"                    "mana | cooldown | dota_custom | tank"
+		"ReduxPerks"                    "earth | transformation"
+
+		"precache"
+		{
+			"particle"			"particles/units/heroes/hero_nyx_assassin/nyx_assassin_burrow.vpcf"
+			"particle"			"particles/units/heroes/hero_nyx_assassin/nyx_assassin_burrow_exit.vpcf"
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"scarab_metabolism_multiplier"		"3"
+			"damage_reduction"          "10 20 30 40"
+			"cast_range"                "350 400 450 500"
+			"cooldown_reduction"        "10 15 20 25"
+			"carapace_radius"			
+			{
+				"value"                 "350"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+}

@@ -1,0 +1,52 @@
+"DOTAAbilities" {
+	"imba_tower_forest" {
+		"BaseClass" "ability_datadriven"
+		"AbilityBehavior" "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName" "custom/imba_tower_forest"
+		"AbilityCastRange" "%tree_radius"
+		"AbilityCooldown" "9 8 7 6"
+		"IsBreakable"                                                          "1"
+
+		"AbilityValues"
+        {
+            "tree_radius" "650 700 750 800"
+            "tree_duration" "60"
+        }
+
+        "precache"
+        {
+            "model"                                                    "models/props_tree/dire_tree001.vmdl"
+            "model"                                                    "models/props_tree/dire_tree002.vmdl"
+            "model"                                                    "models/props_tree/dire_tree004b_sfm.vmdl"
+            "model"                                                    "models/props_tree/dire_tree007_sfm.vmdl"
+            "model"                                                    "models/props_tree/dire_tree003.vmdl"
+            "model"                                                    "models/props_tree/dire_tree005.vmdl"
+            "model"                                                    "models/props_tree/tree_oak_01_sfm.vmdl"
+            "model"                                                    "models/props_tree/tree_oak_00.vmdl"
+            "model"                                                    "models/props_tree/tree_oak_01b_sfm.vmdl"
+            "model"                                                    "models/props_tree/tree_oak_02_sfm.vmdl"
+            "model"                                                    "models/props_tree/tree_pine_01_sfm.vmdl"
+            "model"                                                    "models/props_tree/tree_pine_02_sfm.vmdl"
+            "model"                                                    "models/props_tree/tree_pine_03b_sfm.vmdl"
+        }
+
+		"Modifiers" {
+			"modifier_imba_tower_forest" {
+				"Passive" "1"
+				"IsHidden" "1"
+				"ThinkInterval" "1.0"
+
+				"OnIntervalThink" {
+					"RunScript" {
+						"ScriptFile" "abilities/tower_abilities.lua"
+						"Function" "Forest"
+						"sound_tree" "Tree.GrowBack"
+					}
+				}
+			}
+		}
+
+		"ReduxFlags"                                                           "doNotRandom"
+		"ReduxPerks"                                                           "nature"
+	}
+}

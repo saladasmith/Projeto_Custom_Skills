@@ -1,0 +1,44 @@
+"DOTAAbilities"
+{
+    "light_blade"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+        "AbilityUnitTargetTeam"                                                "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitTargetType"                                                "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetFlags"                                               "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+        "SpellImmunityType"                                                    "SPELL_IMMUNITY_ENEMIES_NO"
+        "AbilityUnitDamageType"                                                "DAMAGE_TYPE_MAGICAL"
+        "AbilityType"                                                          "ABILITY_TYPE_ULTIMATE"
+        "AbilityTextureName"                                                   "custom/light_blade"
+        "ScriptFile"                                                           "abilities/overflow/light_blade/light_blade.lua"
+        "HasScepterUpgrade"                                                    "1"
+        "AbilityCastRange"                                                     "1200"
+        "AbilityCastPoint"                                                     "0.3"
+        "AbilityCooldown"                                                      "80.0 70.0 60.0"
+        "AbilityManaCost"                                                      "150 200 250"
+
+        "ReduxFlags"                                                           "upgradeable"
+        "ReduxPerks"                                                           "blades | fire"
+
+        "precache"
+        {
+            "particle"                                                         "particles/econ/items/lina/lina_ti6/lina_ti6_laguna_blade.vpcf"
+            "particle"                                                         "particles/units/heroes/hero_phoenix/phoenix_fire_spirit_burn_creep.vpcf"
+        }
+
+        "AbilityValues"
+        {
+            "damage" "5 10 15" // dps is 2x this, dps also increases with each bounce
+            "aoe_range"
+			{
+				"value"			"800 1000 1200"
+				"affected_by_aoe_increase"	"1"
+			}
+            "damage_delay" "0.25"
+            "chain_fade" "0.35"
+            "bonus_scepter" "10"
+            "fade_scepter" "0.05"
+        }
+    }
+}

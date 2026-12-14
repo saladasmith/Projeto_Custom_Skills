@@ -1,0 +1,52 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// ALEXANDER: Godfall
+	//=====================================================================================================
+	"alexander_godfall"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/dusk/alexander_godfall"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
+		"AbilityChannelTime"			"0.5"
+		"AbilityTextureName"			"custom/alexander_godfall"
+
+		"ReduxPerks"					"channeled | light"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0.1"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"30"
+
+		//"HasScepterUpgrade"				"1"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"75"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "30"
+            "damage" "150 225 300"
+        }
+		
+		"precache"
+		{
+			"particle" "particles/units/heroes/hero_keeper_of_the_light/keeper_of_the_light_spirit_form_ambient.vpcf"
+			"particle" "particles/units/heroes/hero_alexander/godfall_start.vpcf"
+			"particle" "particles/units/heroes/hero_alexander/godfall_charged.vpcf"
+			"particle" "particles/units/heroes/hero_alexander/godfall_strike.vpcf"
+			"particle" "particles/units/heroes/hero_alexander/godfall_success.vpcf"
+			"soundfile" "soundevents/hero_alexander.vsndevts"
+		}
+	}
+}

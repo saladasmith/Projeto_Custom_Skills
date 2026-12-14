@@ -1,0 +1,161 @@
+"DOTAAbilities"
+{
+    "angel_arena_rifle_OP" // Toggle Rifle
+    {
+        "BaseClass"                                                            "ability_datadriven"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_TOGGLE"
+        "AbilityTextureName"                                                   "custom/angel_arena_rifle_op"
+        "SpellDispellableType"                                                 "SPELL_DISPELLABLE_NO"
+
+        "AbilityCastPoint"                                                     "0.1"
+
+        "ReduxFlags"                                                           "attack_modifier"
+        "ReduxPerks"                                                           "attack_modifier | scientific"
+        "ReduxCost"                                                            "120"
+
+        "AbilityValues"
+        {
+            "gun_base_attack_time" "0.01"
+            "gun_range" "-50"
+            "gun_range_tooltip" "-50"
+            "gun_bonus_attack" "-85 -80 -75 -70" // percent attack damage reduction
+            "gun_bonus_movespeed" "-20" // flat ms penalty
+            "rifle_bonus_attack" "25 40 55 70" // flat attack dmg bonus
+            "rifle_base_attack_time" "1.5"
+            "rifle_range" "100 200 300 400"
+            "rifle_range_tooltip" "100 200 300 400"
+            "rifle_bonus_movespeed" "25" // flat ms bonus
+        }
+        "OnUpgrade"
+        {
+            "RemoveModifier"
+            {
+                "ModifierName"                                         "modifier_sniper_machine_gun"
+                "Target"
+                {
+                    "Center"                                       "CASTER"
+                    "Flags"                                        "DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD | DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                }
+            }
+            "ApplyModifier"
+            {
+                "ModifierName"                                         "modifier_sniper_rifle"
+                "Target"
+                {
+                    "Center"                                       "CASTER"
+                    "Flags"                                        "DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD | DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                }
+            }
+        }
+        "OnOwnerSpawned"
+        {
+            "RemoveModifier"
+            {
+                "ModifierName"                                         "modifier_sniper_machine_gun"
+                "Target"
+                {
+                    "Center"                                       "CASTER"
+                    "Flags"                                        "DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD | DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                }
+            }
+            "ApplyModifier"
+            {
+                "ModifierName"                                         "modifier_sniper_rifle"
+                "Target"
+                {
+                    "Center"                                       "CASTER"
+                    "Flags"                                        "DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD | DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                }
+            }
+        }
+        "OnToggleOn"
+        {
+            "RemoveModifier"
+            {
+                "ModifierName"                                         "modifier_sniper_rifle"
+                "Target"
+                {
+                    "Center"                                       "CASTER"
+                    "Flags"                                        "DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD | DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                }
+            }
+            "ApplyModifier"
+            {
+                "ModifierName"                                         "modifier_sniper_machine_gun"
+                "Target"
+                {
+                    "Center"                                       "CASTER"
+                    "Flags"                                        "DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD | DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                }
+            }
+        }
+        "OnToggleOff"
+        {
+            "RemoveModifier"
+            {
+                "ModifierName"                                         "modifier_sniper_machine_gun"
+                "Target"
+                {
+                    "Center"                                       "CASTER"
+                    "Flags"                                        "DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD | DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                }
+            }
+            "ApplyModifier"
+            {
+                "ModifierName"                                         "modifier_sniper_rifle"
+                "Target"
+                {
+                    "Center"                                       "CASTER"
+                    "Flags"                                        "DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD | DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                }
+            }
+        }
+        "Modifiers"
+        {
+            "modifier_sniper_machine_gun"
+            {
+                "IsBuff"                                               "1"
+                "IsHidden"                                             "1"
+                "IsPurgable"                                           "0"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE"  "%gun_bonus_attack"
+                    "MODIFIER_PROPERTY_ATTACK_RANGE_BONUS"         "%gun_range"
+                    "MODIFIER_PROPERTY_BASE_ATTACK_TIME_CONSTANT"  "%gun_base_attack_time"
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT"   "%gun_bonus_movespeed"
+                }
+                "ThinkInterval"                                        "0.3"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/angel_arena_reborn/rifle.lua"
+                        "Function"                             "OnIntervalThinkMachine"
+                    }
+                }
+            }
+            "modifier_sniper_rifle"
+            {
+                "IsBuff"                                               "1"
+                "IsHidden"                                             "1"
+                "IsPurgable"                                           "0"
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE"     "%rifle_bonus_attack"
+                    "MODIFIER_PROPERTY_ATTACK_RANGE_BONUS"         "%rifle_range"
+                    "MODIFIER_PROPERTY_BASE_ATTACK_TIME_CONSTANT"  "%rifle_base_attack_time"
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT"   "%rifle_bonus_movespeed"
+                }
+                "ThinkInterval"                                        "0.3"
+                "OnIntervalThink"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"                           "abilities/angel_arena_reborn/rifle.lua"
+                        "Function"                             "OnIntervalThinkRifle"
+                    }
+                }
+            }
+        }
+    }
+}

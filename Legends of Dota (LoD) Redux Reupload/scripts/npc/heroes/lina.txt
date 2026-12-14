@@ -1,0 +1,154 @@
+// Abilities for lina
+"DOTAAbilities"
+{
+	"lina_dragon_slave"
+	{
+		"ReduxPerks"                                                           "dragon | fire | skillshot"
+	}
+
+	"lina_light_strike_array"
+	{
+		"ReduxFlags"                                                           "stun"
+		"ReduxPerks"                                                           "fire | light | skillshot"
+	}
+
+	"lina_fiery_soul"
+	{
+		"ReduxPerks"                                                           "fire"
+		"ReduxCost"                                                            "50"
+	}
+
+	"lina_laguna_blade"
+	{
+		"ReduxPerks"                                                           "blades | lightning"
+	}
+
+	"lina_flame_cloak"
+	{
+		"ReduxFlags"                                                           "mobility | tank | upgradeable"
+		"ReduxPerks"                                                           "fire | mobility"
+
+		"MaxLevel"						"4"
+		"AbilityCooldown"				"25 22 19 16"
+		"AbilityCastPoint"				"0.0"
+		"AbilityManaCost"				"50"
+		"AbilityValues"
+		{
+			"flame_cloak_duration"				"6 7 8 9"
+			"magic_resistance"					"35 40 45 50"
+			"spell_amp"							"30 35 40 45"
+			"visualzdelta"							"100"
+			"zchangespeed"							"350"
+		}
+	}
+
+	//=================================================================================================================
+	// Slow Burn (current Innate)
+	//=================================================================================================================
+	"lina_slow_burn"
+	{
+		"ReduxPerks"                                                           "fire"
+		"ReduxBans"                                                            "batrider_sticky_napalm"
+		"ReduxCost"                                                            "50" // works with all magic spell dmg
+	}
+
+	//=================================================================================================================
+	// Combustion (old Innate)
+	//=================================================================================================================
+	"lina_combustion"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_lina_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "aoe_attack"
+		"ReduxPerks"                                                           "explosive | fire"
+		"ReduxBans"                                                            "batrider_sticky_napalm"
+		"ReduxCost"                                                            "30"
+
+		"AbilityValues"
+		{
+			"damage_threshold"			"175"
+			"damage"
+			{
+				"value"							"15 35 55 75"
+			}
+			"damage_illusions"
+			{
+				"value"							"10 15 20 25"
+			}
+			"damage_aoe"
+			{
+				"value"					"400"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"					"6"
+		}
+	}
+
+	// talents
+	"special_bonus_unique_lina_1"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lina_dragon_slave"
+	}
+
+	"special_bonus_unique_lina_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lina_fiery_soul"
+	}
+
+	"special_bonus_unique_lina_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lina_light_strike_array"
+	}
+
+	"special_bonus_unique_lina_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lina_light_strike_array"
+	}
+
+	"special_bonus_unique_lina_6"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lina_laguna_blade"
+	}
+
+	"special_bonus_unique_lina_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lina_slow_burn"
+	}
+
+	"special_bonus_unique_lina_crit_debuff"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "lina_slow_burn"
+	}
+}

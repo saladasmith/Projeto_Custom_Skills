@@ -1,0 +1,79 @@
+"DOTAAbilities" {
+	"mega_freezing_field"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                     "crystal_maiden_freezing_field"
+        "AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+
+        "MaxLevel"                      "1"
+        "RequiredLevel"                 "24"
+        "ReduxCost"                                                            "120"
+
+        "HasScepterUpgrade"         "1"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityChannelTime"			"10"
+			"AbilityCastPoint"				"0"
+			"AbilityCooldown"				"90"
+			"AbilityDuration"				"10.0"
+			"AbilityManaCost"				"600"
+			"radius" // this should be improved
+			{
+				"value"		"1800"
+				"affected_by_aoe_increase"	"1"
+			}
+			"explosion_radius"
+			{
+				"value"		"320"
+				"affected_by_aoe_increase"	"1"
+			}
+			"explosion_interval"			"0.02" // this should be improved (affects number of explosions)
+			"movespeed_slow"				"-40"
+			"attack_slow"					"-160"
+			"slow_duration"					"1.0"
+			"explosion_min_dist"			"195"
+			"explosion_max_dist" // this should be improved, same or less than radius
+			{
+				"value"	"1800"
+				"affected_by_aoe_increase"	"1"
+			}
+			"damage"
+			{
+				"value"										"250"
+				"special_bonus_unique_crystal_maiden_3"		"+50"
+			}
+			"frostbite_delay"
+			{
+				"value"						"-1"
+				"special_bonus_scepter"		"+3"
+			}
+			"shard_bonus_explosion"
+			{
+				"special_bonus_scepter"		"+20"
+			}
+			"shard_self_movement_speed_slow_pct"
+			{
+				"special_bonus_scepter"		"-75"
+			}
+			"can_move"
+			{
+				"special_bonus_scepter"		"+1"
+			}
+			"self_cast_range_bonus"
+			{
+				"value"						"0"
+			}
+			"aoe_bonus"
+			{
+				"value"						"0"
+			}
+		}
+    }
+}

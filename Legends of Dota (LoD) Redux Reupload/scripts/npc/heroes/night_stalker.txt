@@ -1,0 +1,165 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Night Stalker: Void
+	//=================================================================================================================
+	"night_stalker_void"
+	{
+		"ReduxPerks"                                                           "demon"
+		"ReduxFlags"                                                           "stun | upgradeable"
+	}
+
+	//=================================================================================================================
+	// Night Stalker: Crippling Fear
+	//=================================================================================================================
+	"night_stalker_crippling_fear"
+	{
+		"ReduxFlags"                                                           "silence"
+		"ReduxPerks"                                                           "silence | demon"
+	}
+
+	//=================================================================================================================
+	// Night Stalker: Hunter in the Night (current Innate)
+	//=================================================================================================================
+	"night_stalker_hunter_in_the_night"
+	{
+		"ReduxFlags"                                                           "attack_modifier | mobility"
+		"ReduxPerks"                                                           "attack_modifier | mobility | demon"
+		"ReduxCost"                                                            "40"
+	}
+
+	//=================================================================================================================
+	// Night Stalker: Darkness (Dark Ascension)
+	//=================================================================================================================
+	"night_stalker_darkness"
+	{
+		"ReduxFlags"                                                           "doNotRandom | mobility"
+		"ReduxPerks"                                                           "demon | mobility | transformation"
+	}
+
+	//=================================================================================================================
+	// Night Stalker: Midnight Feast
+	//=================================================================================================================
+	"night_stalker_midnight_feast"
+	{
+		"ReduxFlags"                                                           "attack_modifier | mana"
+		"ReduxPerks"                                                           "attack_modifier | demon | drain"
+	}
+
+	//=================================================================================================================
+	// Ability: Heart of Darkness (old Innate)
+	//=================================================================================================================
+	"night_stalker_heart_of_darkness"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_night_stalker_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "doNotRandom | mana | tank"
+
+		"AbilityValues"
+		{
+			"hp_regen_during_night_pct"
+			{
+				"value"								"20 35 50 65"
+			}
+			"hp_regen_during_day_pct"				"0"
+			"affects_mana_regen"
+			{
+				"special_bonus_shard"				"1"
+			}
+			"nighttime_increase"
+			{
+				"special_bonus_shard"				"45"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Night Reign (old Facet) - do not change, it can mess up Roshan
+	//=================================================================================================================
+	"night_stalker_night_reign"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_night_stalker_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "doNotRandom"
+
+		"AbilityValues"
+		{
+			"daytime_start" 	".75"
+			"daytime_change"	"-15 -30 -45 -60"
+			"roshan_initial_move_timer_override"	"1199" // Have Roshan start moving at 20 minutes instead of at 15.
+			"tooltip_nighttime_change"	"15 30 45 60" // Should match daytime_change, just so we can have different tooltips
+		}
+	}
+
+	// Talents
+	"special_bonus_unique_night_stalker"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "night_stalker_darkness"
+	}
+
+	"special_bonus_unique_night_stalker_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "night_stalker_midnight_feast"
+	}
+
+	"special_bonus_unique_night_stalker_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "night_stalker_darkness"
+	}
+
+	"special_bonus_unique_night_stalker_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "night_stalker_void"
+	}
+
+	"special_bonus_unique_night_stalker_hunter_status_resist"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "night_stalker_hunter_in_the_night"
+	}
+
+	"special_bonus_unique_night_stalker_crippling_fear_damage"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "night_stalker_crippling_fear"
+	}
+
+	"special_bonus_unique_night_stalker_crippling_fear_radius"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "night_stalker_crippling_fear"
+	}
+}

@@ -1,0 +1,18 @@
+"DOTAAbilities"
+{
+    "spell_lab_survivor_tenacity"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "ScriptFile"                                                           "abilities/spell_lab/survivor/tenacity.lua"
+        "AbilityTextureName"                                                   "custom/survival_evasion"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+        "AbilityValues"
+        {
+            "bonus"                                                            "1.0 1.5 2.0 2.5"
+        }
+
+        "ReduxFlags"                                                           "tank"
+        "ReduxCost"                                                            "120"
+    }
+}

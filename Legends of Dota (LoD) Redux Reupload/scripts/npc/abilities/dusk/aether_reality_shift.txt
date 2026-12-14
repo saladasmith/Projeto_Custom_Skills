@@ -1,0 +1,53 @@
+"DOTAAbilities" {
+	//=====================================================================================================
+	// AETHER: Reality Shift
+	//=====================================================================================================
+	"aether_reality_shift"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/dusk/aether_reality_shift"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityTextureName"			"custom/aether_reality_shift"
+
+		"ReduxFlags"                    "stun | support | wtfAutoBan"
+		"ReduxPerks"                    "enemymoving | light | support"
+		"ReduxBans"                     "tinker_rearm | dazzle_bad_juju_redux | arc_warden_tempest_double | meepo_divided_we_stand" // invulnerability and trolling
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"400"
+		"AbilityCastPoint"				"0.0"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"100 80 60"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"150 200 250"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "3"
+            "radius"
+			{
+				"value"			"300"
+				"affected_by_aoe_increase"	"1"
+			}
+            "stun" "2 3 4"
+            "damage" "400 550 700"
+            "predamage" "400 550 700"
+        }
+
+		"precache"
+		{
+			"particle" "particles/units/heroes/hero_aether/aether_reality_shift.vpcf"
+		}
+	}
+}

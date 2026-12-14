@@ -1,0 +1,24 @@
+"DOTAAbilities"
+{
+    "spell_reflect_op"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "ScriptFile"                                                           "abilities/overflow/spell_reflect/passive_op.lua"
+        "AbilityTextureName"                                                   "custom/spell_reflect_op"
+        "AbilityCooldown"                                                      "12.0 9.0 6.0 3.0"
+        "ReduxCost"                                                            "120"
+        "ReduxBans"                                                            "spell_reflect"
+    }
+
+    "spell_reflect_cheat"
+    {
+        "BaseClass"                                                            "ability_lua"
+        "AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "MaxLevel"  "1"
+        "ScriptFile"                                                           "abilities/overflow/spell_reflect/passive_cheat.lua"
+        "AbilityTextureName"                                                   "custom/spell_reflect_op"
+        "AbilityCooldown"                                                      "0"
+        "ReduxCost"                                                            "500"
+    }
+}

@@ -1,0 +1,127 @@
+// Abilities for sven
+"DOTAAbilities"
+{
+	"sven_storm_bolt"
+	{
+		"ReduxFlags"                                                           "stun | upgradeable"
+		"ReduxPerks"                                                           "lightning" // mobility with scepter
+	}
+
+	"sven_great_cleave"
+	{
+		"ReduxFlags"                                                           "aoe_attack | attack_modifier | physical"
+		"ReduxPerks"                                                           "attack_modifier | blades | physical"
+		"ReduxCost"                                                            "10"
+	}
+
+	"sven_warcry"
+	{
+		"ReduxFlags"                                                           "mobility | support | tank"
+		"ReduxPerks"                                                           "mobility | rage | support"
+	}
+
+	"sven_gods_strength"
+	{
+		"ReduxFlags"                                                           "attack_modifier"
+		"ReduxPerks"                                                           "attack_modifier | rage | transformation"
+		"ReduxCost"                                                            "20"
+	}
+
+	//=================================================================================================================
+	// Vanquisher (old Innate)
+	//=================================================================================================================
+	"sven_vanquisher"
+	{
+		"AbilityBehavior"                                                      "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"                                                   "custom/npc_dota_hero_sven_perk"
+
+		"MaxLevel"                                                             "4"
+		"Innate"                                                               "0"
+
+		"ReduxFlags"                                                           "attack_modifier | stun"
+		"ReduxPerks"                                                           "attack_modifier"
+
+		"AbilityValues"
+		{
+			"bonus_damage_pct"
+			{
+				"value"						"20 22 24 26"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Wrath of God (current Innate)
+	//=================================================================================================================
+	"sven_wrath_of_god"
+	{
+		"ReduxFlags"                                                           "attack_modifier | doNotRandom"
+		"ReduxPerks"                                                           "attack_modifier | rage"
+	}
+
+	"special_bonus_unique_sven"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "sven_vanquisher"
+	}
+
+	"special_bonus_unique_sven_2"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "sven_gods_strength"
+	}
+	"special_bonus_unique_sven_3"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "sven_gods_strength"
+	}
+	"special_bonus_unique_sven_4"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "sven_storm_bolt"
+	}
+	"special_bonus_unique_sven_5"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "sven_warcry"
+	}
+	"special_bonus_unique_sven_7"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "sven_warcry"
+	}
+	"special_bonus_unique_sven_8"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "sven_great_cleave"
+	}
+	"special_bonus_unique_sven_gods_strength_slow_resist"
+	{
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+
+		"TalentRequiredAbility"                                                   "sven_gods_strength"
+	}
+}
