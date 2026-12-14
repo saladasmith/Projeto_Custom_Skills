@@ -6,6 +6,7 @@
 --   -aplicar                        aplica a escolha ao heroi do host
 --   -limpar                         limpa a escolha
 --   -testeskills                    aplica a lista de teste ao heroi
+--   -testetroca                     aplica a lista de teste e troca as posicoes 1 e 3
 -- Posicoes: 1=Q, 2=W, 3=E, 4=T, 5=Y, 6=R (ultimate)
 -- Padrao: Original. Quando o painel do Panorama estiver pronto, estes comandos serao substituidos por ele.
 
@@ -60,7 +61,7 @@ function GameMode:OnHordeModeChat(params)
     if not cmd then
         return
     end
-    if cmd ~= "skill" and cmd ~= "troca" and cmd ~= "aplicar" and cmd ~= "limpar" and cmd ~= "testeskills" then
+    if cmd ~= "skill" and cmd ~= "troca" and cmd ~= "aplicar" and cmd ~= "limpar" and cmd ~= "testeskills" and cmd ~= "testetroca" then
         return
     end
 
@@ -86,5 +87,14 @@ function GameMode:OnHordeModeChat(params)
     elseif cmd == "testeskills" then
         local hero = PlayerResource:GetSelectedHeroEntity(params.playerid)
         GameMode:ApplyCustomSkills(hero, CUSTOM_SKILLS_TEST_LIST)
+    elseif cmd == "testetroca" then
+        -- Teste completo em um comando: aplica a lista e troca a posicao 1 com a 3
+        local hero = PlayerResource:GetSelectedHeroEntity(params.playerid)
+        GameMode:ApplyCustomSkills(hero, CUSTOM_SKILLS_TEST_LIST)
+        local lista = {}
+        for i, nome in ipairs(CUSTOM_SKILLS_TEST_LIST) do lista[i] = nome end
+        lista[1], lista[3] = lista[3], lista[1]
+        print("[CustomSkills] Teste de troca: posicao 1 e 3 trocadas.")
+        GameMode:ApplyCustomSkills(hero, lista)
     end
 end
