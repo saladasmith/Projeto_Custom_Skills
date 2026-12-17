@@ -1,156 +1,19 @@
-can't solve quadratic for light 0.000000 0.000000
-[ResourceSystem] Failed loading resource "models/items/legion_commander/demon_sword.vmdl_c" (ERROR_FILEOPEN: File not found)
-[ResourceSystem] Failed loading resource "materials/particle/particle_ring_blurry_generic_projected.vmat_c" (ERROR_FILEOPEN: File not found)
-[ResourceSystem] Failed loading resource "materials/sprites/blueglow1.vmat_c" (ERROR_FILEOPEN: File not found)
-[AnimResource]  models/particle/explosion/fx_explosion_capped_sphere.vmdl : Animations loaded but no animation data found
-[AnimResource]  models/props_structures/xp_shrine/xp_shrine_stones.vmdl : Animations loaded but no animation data found
-[Server] SV:  Spawn Server: Horde_2p
-[Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
-[Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
-[Client] CL:  CWaitForGameServerStartupPrerequisite done waiting for server
-[Client] CL:  CCreateGameClientJob creating client connection to 'loopback'
-[SteamNetSockets] [#2153794892 pipe] connected
-[SteamNetSockets] [#2022924123 pipe] connected
-[Networking] Created poll group for socket 'client'
-[Networking] Connected loopback client=80604d4c@loopback:1 <-> server=78935f5b@loopback:0
-[Client] Tick packet desired receive margin now 5.0ms.  cl_tickpacket_recvmargin_desired=5  cl_tickpacket_desired_queuelength=0.  engine_frametime_warnings_enable=1, cl_async_usercmd_send=1
-[NetSteamConn] Associating NetChan Smith @ loopback:0 (loopback:0) with Steam Net Connection handle #2022924123 (userdata 1)
-[NetSteamConn] Associating NetChan server @ loopback:1 (loopback:1) with Steam Net Connection handle #2153794892 (userdata 0)
-[Client] CL:  Connected to 'loopback:1'
-ClientPutInServer create new player controller [Smith]
-[Server] Client 0 'Smith' setting rate to 80000
-[Client] Game: "Dota 2"
-[Client] Map: "Horde_2p"
-[Client] Players: 1 (0 bots) / 64 humans
-[Client] Build: 10996 (revision 11337872)
-[Client] Server Number: 20
-[SignonState] CL:  CNetworkGameClient::ProcessServerInfo
-ILocalize::AddFile() failed to load file "resource/addon_brazilian.txt".
-[Client] horde_wheel overrides identical base gameevent in 'scripts/custom.gameevents'
-[Client] horde_wheel_alt overrides identical base gameevent in 'scripts/custom.gameevents'
-[Client] update_cosmetic_icon overrides identical base gameevent in 'scripts/custom.gameevents'
-[Client] force_wheel_update overrides identical base gameevent in 'scripts/custom.gameevents'
-[Client] force_wheel_update_2 overrides identical base gameevent in 'scripts/custom.gameevents'
-[Client] Event System loaded 5 events from file: C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/horde_mode_custom_habilities/scripts/custom.gameevents.
-Initializing script VM...
-...done
-C:Gamerules: entering state 'DOTA_GAMERULES_STATE_INIT'
-[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_INIT
-[Client] CDOTA_Hud_Main::DeleteGameEndScreen deleted GameEndContainer
-[Client] CL:  CGameRulesGameSystem::GameInit installed game rules
-ReadSteamRemoteStorageFile( bufOut, "voice_ban.dt" ) -> 0.000561 seconds
-[Client] CNetworkGameClient::ProcessClassInfo: create on client true
-[Client] CNetworkGameClient::ProcessClassInfo: creating client serializers from local server serializers (crc 0, server api exists)
-[Client] Client missing networkable entity class CPhysMagnet
-[Client] Client missing networkable entity class CSpotlightEnd
-[Client] CNetworkGameClientBase::LinkClasses took 132.544 msec
-[ResourceSystem] Failed loading resource "panorama/images/heroes/icons/npc_dota_hero_announcer_killing_spree_png.vtex_c" (ERROR_FILEOPEN: File not found)
-[ResourceSystem] Failed loading resource "panorama/images/heroes/icons/npc_dota_hero_announcer_png.vtex_c" (ERROR_FILEOPEN: File not found)
-[Client] CL:  CGameClientConnectPrerequisite connection succeeded
-ChangeUIState: DOTA_GAME_UI_STATE_LOADING_SCREEN -> DOTA_GAME_UI_STATE_INGAME
-[Server] SV:  IGameSystem::LoopActivateAllSystems {
-[Host] HO:  IGameSystem::LoopActivateAllSystems {
-[Host] HO:  } IGameSystem::LoopActivateAllSystems done
-[Server] SV:  } IGameSystem::LoopActivateAllSystems done
-[Server] Created physics for Horde_2p
-Failed to SetNPCWaypoint to target 'lane_bot_pathcorner_badguys_1', no match found.
-Failed to SetNPCWaypoint to target 'lane_top_pathcorner_badguys_1', no match found.
-Failed to SetNPCWaypoint to target 'map_boss_waypoint_1', no match found.
-Failed to SetNPCWaypoint to target 'map_boss_waypoint_1', no match found.
-CCustomGameEventManager::Script_RegisterListener - Registered setting_vote
-[VScript] [CustomSkills] Modo inicial: Original
-Bot ward spot ward_spot_radiant_jungle_above_mid not found in map; falling back to hardcoded location.
-Bot ward spot ward_spot_radiant_high_point_top not found in map; falling back to hardcoded location.
-Bot ward spot ward_spot_radiant_high_point_mid not found in map; falling back to hardcoded location.
-Bot ward spot ward_spot_radiant_high_point_bottom not found in map; falling back to hardcoded location.
-Bot ward spot ward_spot_dire_high_point_top not found in map; falling back to hardcoded location.
-Bot ward spot ward_spot_dire_high_point_bottom not found in map; falling back to hardcoded location.
-Bot ward spot ward_spot_dire_jungle_below_mid not found in map; falling back to hardcoded location.
-Bot ward spot ward_spot_dire_jungle_top not found in map; falling back to hardcoded location.
-[Server] SV:  64 player server started
-[Server] SV:  addon='horde_mode_custom_habilities'
-[Server] CSource2Server::GameServerSteamAPIActivated()
-[Client] CL:  IGameSystem::LoopActivateAllSystems {
-ReadSteamRemoteStorageFile( bufOut, "scripts/control_groups.txt" ) -> 0.000627 seconds
-ReadSteamRemoteStorageFile( bufOut, "scripts/item_suggest_preference.txt" ) -> 0.000406 seconds
-[Client] CL:  } IGameSystem::LoopActivateAllSystems done
-[HostStateManager] Host activate: Loading (Horde_2p)
-[SignonState] CL:  CNetworkGameClient::OnSwitchLoopModeFinished( game : success )
-[Console] SV: Convar 'dota_taunt_base_cooldown' is cheat protected, change ignored.
-[Console] SV: Convar 'dota_taunt_second_cooldown' is cheat protected, change ignored.
-[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 58.303556ms
-[Server] SV:  Sending full update to client Smith (reason:  initial update)
-[Client] CNetworkGameClientBase::OnReceivedUncompressedPacket(), received full update
-[Prediction] Resetting prediction state because we received a full update
-[Client] Receiving 5.7K non-incremental update from server
-[Client] Created physics for Horde_2p
-DOTABaseGameMode::Spawn()
-[Networking] server @ loopback:1:  NetChan Setting Timeout to 30.00 seconds
-[Client] CL:  Signon traffic "server":  incoming 168.693 KB [14 netframes], outgoing 1.268 KB [13 netframes]
-[Prediction] Added prediction for player slot 0 ()
-[Localization System] CLocalize::FindSafe failed to localize: 'invalid index'
-[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 61.235705ms
-[Server] SV:  "Smith<0><[U:1:67855589]><>" STEAM USERID validated
-[Networking] Smith @ loopback:0:  NetChan Setting Timeout to 20.00 seconds
-[Server] CDOTA_PlayerResource: Adding player SteamID 76561198028121317 to PlayerID 0 FakeClient=0, preferred PlayerID = -1
-[Server] PR:OnFullyJoinedServer 0:[U:1:67855589]
-[Server] PR:SetLeaverStatus 0:[U:1:67855589] DOTA_LEAVER_NONE
-[Server] PR:SetConnectionState 0:[U:1:67855589] DOTA_CONNECTION_STATE_CONNECTED NETWORK_DISCONNECT_INVALID
-S:Gamerules: entering state 'DOTA_GAMERULES_STATE_CUSTOM_GAME_SETUP'
-CCustomGameEventManager::Script_RegisterListener - Registered check_ability
---- Sent CMsgGameServerInfo to GC
-server_public_ip_addr: 3195224638
-server_private_ip_addr: 3232235781
-server_port: 27015
-server_tv_port: 0
-server_key: ""
-server_hibernation: false
-server_type: GAME
-server_region: 0
-server_loadavg: 0.15499
-server_tv_broadcast_time: -120
-server_game_time: -60
-relay_slots_max: 0
-relays_connected: 0
-relay_clients_connected: 0
-tv_secret_code: 7158205626760522606
-server_version: 7030
-server_cluster: 0
-assigned_server_tv_port: 27020
-allow_custom_games: BOTH
-build_version: 7030
-
----
-[Server] PR:SetPlusSubscriptionStatus 0:[U:1:67855589] IsPlusSubscriber:No
-[Server] PR:SetWasMVPLastGame 0:[U:1:67855589] WasMVPLastGame:No
-[Server] PR:SetFavoriteTeamPacked 0:[U:1:67855589] unFavTeamPacked:0
-[Localization System] CLocalize::FindSafe failed to localize: 'invalid index'
-C:Gamerules: entering state 'DOTA_GAMERULES_STATE_CUSTOM_GAME_SETUP'
-[Client] LoadingDisplay changed from LOADING to CUSTOM_GAME_SETUP (map="Horde_2p")
-[Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_CUSTOM_GAME_SETUP
-[GCClient] Send msg 4508 (k_EMsgGCGameServerInfo), 82 bytes
- {
-  category difficulty
-  vote int( 1 = 0x1 )
-}
-[GCClient] Recv msg 24 (k_ESOMsg_CacheSubscribed), 42 bytes
-[GCClient] Recv msg 24 (k_ESOMsg_CacheSubscribed), 20443 bytes
-> dota_launch_custom_game horde_mode_custom_habilities Horde_2p          
+> dota_launch_custom_game horde_mode_custom_habilities Horde_2p; sv_cheats 1
 [Console] Loading custom game "horde_mode_custom_habilities" with map "Horde_2p"
-[HostStateManager] CHostStateMgr::QueueNewRequest( Loading (Horde_2p), 21 )
-[HostStateManager] HostStateRequest::Start(HSR_GAME):  loop(levelload) id(21) addons(horde_mode_custom_habilities) desc(Loading (Horde_2p))
-[EngineServiceManager] SwitchToLoop levelload requested:  id [21] addons [horde_mode_custom_habilities]
+[HostStateManager] CHostStateMgr::QueueNewRequest( Loading (Horde_2p), 2 )
+[HostStateManager] HostStateRequest::Start(HSR_GAME):  loop(levelload) id(2) addons(horde_mode_custom_habilities) desc(Loading (Horde_2p))
+[EngineServiceManager] SwitchToLoop levelload requested:  id [2] addons [horde_mode_custom_habilities]
 [Client] CL:  IGameSystem::LoopDeactivateAllSystems {
-WriteSteamRemoteStorageFileAsync( "scripts/control_groups.txt" ) -> at 4913.474
-WriteSteamRemoteStorageFileAsync( "scripts/item_suggest_preference.txt" ) -> at 4913.474
+WriteSteamRemoteStorageFileAsync( "scripts/control_groups.txt" ) -> at 70.162
+WriteSteamRemoteStorageFileAsync( "scripts/item_suggest_preference.txt" ) -> at 70.162
 [Client] CL:  } IGameSystem::LoopDeactivateAllSystems done
 [Client] Disconnecting from server: NETWORK_DISCONNECT_LOOPDEACTIVATE
-[NetSteamConn] Closing Steam Net Connection on socket 'client' to loopback:1, handle #2153794892 (2055 NETWORK_DISCONNECT_LOOPDEACTIVATE)
-[NetSteamConn] CloseSteamNetConnection handle #2153794892 (userdata 0)
-[NetSteamConn] Disassociating NetChan server @  (unknown) from Steam Net Connection handle #2153794892 (userdata 0)
-[SteamNetSockets] [#2153794892 pipe 'server'] closed by app, linger requested but not needed (2055) NETWORK_DISCONNECT_LOOPDEACTIVATE
-[SteamNetSockets] [#2022924123 pipe 'Smith'] closed by peer (2055): NETWORK_DISCONNECT_LOOPDEACTIVATE
-[NetSteamConn] Removing Steam Net Connection for loopback:1, handle #2153794892
+[NetSteamConn] Closing Steam Net Connection on socket 'client' to loopback:1, handle #1228566561 (2055 NETWORK_DISCONNECT_LOOPDEACTIVATE)
+[NetSteamConn] CloseSteamNetConnection handle #1228566561 (userdata 1)
+[NetSteamConn] Disassociating NetChan server @  (unknown) from Steam Net Connection handle #1228566561 (userdata 1)
+[SteamNetSockets] [#1228566561 pipe 'server'] closed by app, linger requested but not needed (2055) NETWORK_DISCONNECT_LOOPDEACTIVATE
+[SteamNetSockets] [#2213213629 pipe 'Smith'] closed by peer (2055): NETWORK_DISCONNECT_LOOPDEACTIVATE
+[NetSteamConn] Removing Steam Net Connection for loopback:1, handle #1228566561
 [Networking] Closing 'client' poll group
 [Server] SV:  IGameSystem::LoopDeactivateAllSystems {
 [Host] HO:  IGameSystem::LoopDeactivateAllSystems {
@@ -160,54 +23,42 @@ WriteSteamRemoteStorageFileAsync( "scripts/item_suggest_preference.txt" ) -> at 
 [Server] CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
 [Server] Disconnect client 'Smith' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
 [SignonState] Client 0 'Smith' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
-[NetSteamConn] Closing Steam Net Connection on socket 'server' to loopback:0, handle #2022924123 (1001 NETWORK_DISCONNECT_SHUTDOWN)
-[NetSteamConn] CloseSteamNetConnection handle #2022924123 (userdata 1)
-[NetSteamConn] Disassociating NetChan Smith @  (unknown) from Steam Net Connection handle #2022924123 (userdata 1)
-[NetSteamConn] Removing Steam Net Connection for loopback:0, handle #2022924123
+[NetSteamConn] Closing Steam Net Connection on socket 'server' to loopback:0, handle #2213213629 (1001 NETWORK_DISCONNECT_SHUTDOWN)
+[NetSteamConn] CloseSteamNetConnection handle #2213213629 (userdata 0)
+[NetSteamConn] Disassociating NetChan Smith @  (unknown) from Steam Net Connection handle #2213213629 (userdata 0)
+[NetSteamConn] Removing Steam Net Connection for loopback:0, handle #2213213629
 CPlayerVoiceListener::PostSpawnGroupUnload()
-[Server] CSteam3ServerS1::ShutdownGameServer
-[Networking] CNetworkSystem::ShutdownGameServer
-[Networking] Closing 'server' UDP listen socket
-[Networking] Closing 'server' P2P listen socket
 [Networking] Closing 'server' poll group
-[Server] CSource2Server::GameServerSteamAPIDeactivated()
-[stringtables] SV: CNetworkStringTableContainer::RemoveAllTables:  removing 32 tables
-[stringtables] CL: CNetworkStringTableContainer::RemoveAllTables:  removing 32 tables
-ILocalize::AddFile() failed to load file "resource/localization/broadcastfacts_english.txt".
-ILocalize::AddFile() failed to load file "resource/localization/broadcastfacts_brazilian.txt".
-[Client] CL:  CGameRulesGameSystem::GameShutdown uninstalled game rules
-[Client] CL:  CGameRules::CGameRules destructed
-WriteSteamRemoteStorageFileAsync( "voice_ban.dt" ) -> at 4913.858
+[stringtables] SV: CNetworkStringTableContainer::RemoveAllTables:  removing 20 tables
+[stringtables] CL: CNetworkStringTableContainer::RemoveAllTables:  removing 20 tables
+WriteSteamRemoteStorageFileAsync( "voice_ban.dt" ) -> at 70.182
 CPlayerVoiceListener::GameShutdown()
-[Server] SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
-[Server] SV:  CGameRules::CGameRules destructed
-[Client] LoadingDisplay changed from CUSTOM_GAME_SETUP to NONE (map="")
-ChangeUIState: DOTA_GAME_UI_STATE_INGAME -> DOTA_GAME_UI_STATE_LOADING_SCREEN
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting non standard break pad app id: 373300
+[EngineServiceManager] Mounting addon 'horde_mode_custom_habilities'
+ILocalize::AddFile() failed to load file "resource/addon_brazilian.txt".
+ILocalize::AddFile() failed to load file "panorama/localization/addon_brazilian.txt".
+ChangeUIState: DOTA_GAME_UI_STATE_DASHBOARD -> DOTA_GAME_UI_STATE_LOADING_SCREEN
 [Client] LoadingDisplay changed from NONE to LOADING (map="")
-CAsyncWriteInProgress::OnComplete( "scripts/control_groups.txt" ) -> Success at 4913.973
-CAsyncWriteInProgress::OnComplete( "scripts/item_suggest_preference.txt" ) -> Success at 4913.973
-CAsyncWriteInProgress::OnComplete( "voice_ban.dt" ) -> Success at 4913.973
-[NetSteamConn] Steam Net connection #2022924123 pipe 'Smith' closed by peer, reason 2055: NETWORK_DISCONNECT_LOOPDEACTIVATE
-[NetSteamConn] CloseSteamNetConnection handle #2022924123 (userdata -1)
+CAsyncWriteInProgress::OnComplete( "scripts/control_groups.txt" ) -> Success at 70.842
+CAsyncWriteInProgress::OnComplete( "scripts/item_suggest_preference.txt" ) -> Success at 70.842
+CAsyncWriteInProgress::OnComplete( "voice_ban.dt" ) -> Success at 70.842
+[NetSteamConn] Steam Net connection #2213213629 pipe 'Smith' closed by peer, reason 2055: NETWORK_DISCONNECT_LOOPDEACTIVATE
+[NetSteamConn] CloseSteamNetConnection handle #2213213629 (userdata -1)
 [Client] CL:  CLoopModeLevelLoad::MaybeSwitchToGameLoop switching to "game" loopmode with addons (horde_mode_custom_habilities)
-[EngineServiceManager] SwitchToLoop game requested:  id [21] addons [horde_mode_custom_habilities]
-[GCClient] Send msg 2569 (k_EMsgClientToGCEquipItems), 81 bytes
+[EngineServiceManager] SwitchToLoop game requested:  id [2] addons [horde_mode_custom_habilities]
 Cannot open C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota_addons\horde_mode_custom_habilities to calculate addon CRC!
 [Server] SteamGameServer_Init()
 ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
 ResetBreakpadAppId: Setting non standard break pad app id: 373300
 [Server] SteamGameServer_Init() OK, logging on to Steam
 [Networking] CNetworkSystem::InitGameServer: SteamGameServerNetworking() OK
+[SteamNetSockets] src\steamnetworkingsockets\clientlib\steam\csteamnetworkingsockets_steam.cpp(344): Assertion Failed: m_hSteamPipe == 0
 [Server] CNetworkGameServerBase::SetServerState (ss_dead -> ss_waitingforgamesessionmanifest)
 [Server] SV:  maxplayers set to 64
 [Networking] Created poll group for socket 'server'
 [SteamNetSockets] AuthStatus (invalid):  Waiting  (Waiting for Steam login)
 [Networking] Network socket 'server' opened on port 27015
-[Server] horde_wheel overrides identical base gameevent in 'scripts/custom.gameevents'
-[Server] horde_wheel_alt overrides identical base gameevent in 'scripts/custom.gameevents'
-[Server] update_cosmetic_icon overrides identical base gameevent in 'scripts/custom.gameevents'
-[Server] force_wheel_update overrides identical base gameevent in 'scripts/custom.gameevents'
-[Server] force_wheel_update_2 overrides identical base gameevent in 'scripts/custom.gameevents'
 [Server] Event System loaded 5 events from file: C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/horde_mode_custom_habilities/scripts/custom.gameevents.
 Initializing script VM...
 ...done
@@ -216,26 +67,21 @@ Initializing script VM...
 S:Gamerules: entering state 'DOTA_GAMERULES_STATE_INIT'
 [Server] SV:  CGameRulesGameSystem::GameInit installed game rules
 CPlayerVoiceListener::GameInit()
-[GCClient] Recv msg 26 (k_ESOMsg_UpdateMultiple), 236 bytes
-[GCClient] Recv msg 2570 (k_EMsgClientToGCEquipItemsResponse), 26 bytes
 [Server] SV:  Connection to Steam servers successful.
-[Server] SV:  ServerSteamID=[A:1:2355756059:52995] (90299606695017499).
+[Server] SV:  ServerSteamID=[A:1:3743126555:53019] (90299711161603099).
+[STARTUP] {73.508} logged on to Steam
 [GCClient] Logged on to Steam, set GC connection state to NO_SESSION
-[GCClient] Send msg 4007 (k_EMsgGCServerHello), 74 bytes
-[SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90299606695017499
-[SteamNetSockets] AuthStatus (steamid:90299606695017499):  Attempting  (Requesting cert)
+[GCClient] Send msg 4007 (k_EMsgGCServerHello), 22 bytes
+[SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90299711161603099
+[SteamNetSockets] AuthStatus (steamid:90299711161603099):  Attempting  (Requesting cert)
 [GCClient] OnSteamServersConnected()
 [Server] SV:  VAC secure mode disabled.
-**** Panel TimeRangeSlider has fill-parent-flow for width, but isn't in a flowing right layout
-**** Panel TimeScrubSlider has fill-parent-flow for width, but isn't in a flowing right layout
-**** Panel SliderAndMarkers has fill-parent-flow for width, but isn't in a flowing right layout
-**** Panel TimeScrubSlider has fill-parent-flow for width, but isn't in a flowing right layout
-[SteamNetSockets] AuthStatus (steamid:90299606695017499):  OK  (OK)
-[SteamNetSockets] Certificate expires in 47h59m at 1797395853 (current time 1797223058), will renew in 45h59m
+[SteamNetSockets] AuthStatus (steamid:90299711161603099):  OK  (OK)
+[SteamNetSockets] Certificate expires in 47h59m at 1797531675 (current time 1797358885), will renew in 45h59m
 [GCClient] Recv msg 4005 (k_EMsgGCServerWelcome), 26 bytes
 [GCClient] Received server welcome from GC.
 [SOCache] CMsgClientWelcome subscribed: 0 up-to-date, 0 out-of-date
-GC Connection established for server version 7030
+GC Connection established for server version 7034
 Server:  Inactive
 Client:  Disconnected
 [EngineServiceManager] ----- Status -----
@@ -243,7 +89,7 @@ Client:  Disconnected
 [EngineServiceManager] @ Current  :  levelload
 [Client] CL:  CGameClientConnectPrerequisite status
 [Client] CL:  sequential     :  'CGameClientConnectPrerequisite'
-[Client] CL:  pending        :  1/7 [722.888 msec]
+[Client] CL:  pending        :  1/7 [833.476 msec]
 [Client] CL:  prerequisite   :  .'CWaitForGameServerStartupPrerequisite'
 [Client] CL:  waiting        :  ..waiting for IsServerRunning()
 [Client] CL:  pending        :  2/7 [not started]
@@ -312,10 +158,13 @@ CCustomGameEventManager::Script_RegisterListener - Registered count_vote
 [VScript] [VoteKick] Started
 CCustomGameEventManager::Script_RegisterListener - Registered upgrade_building
 [VScript] [BuildingUpgrades] Started
+[VScript] LUA Memory usage warning: The VM has hit a new high usage of 16,777,216 bytes.
+[VScript] LUA Memory usage warning: The VM has hit a new high usage of 50,331,648 bytes.
+[VScript] LUA Memory usage warning: The VM has hit a new high usage of 83,886,080 bytes.
 [VScript] PostInit
-[VScript] 79589.497070313
+[VScript] 79582.2421875
 [VScript] 0
-[VScript] 75461.918945313
+[VScript] 75454.65625
 [VScript] Precaching cosmetic content...
 [VScript] Precaching Horde assets...
 [VScript] Items precached
@@ -325,10 +174,12 @@ CCustomGameEventManager::Script_RegisterListener - Registered upgrade_building
 [RESPONSE_RULES] CResponseSystem: failed to load scripts/talker/response_rules_custom.txt
 [VScript] Bosses precached
 [VScript] Sounds precached
-can't solve quadratic for light 0.000000 0.000000
-can't solve quadratic for light 0.000000 0.000000
-can't solve quadratic for light 0.000000 0.000000
+WriteSteamRemoteStorageFileAsync( "cfg/fantasy_crafting.lst" ) -> at 77.314
+CAsyncWriteInProgress::OnComplete( "cfg/fantasy_crafting.lst" ) -> Success at 77.323
 [ResourceSystem] Failed loading resource "models/items/legion_commander/demon_sword.vmdl_c" (ERROR_FILEOPEN: File not found)
+can't solve quadratic for light 0.000000 0.000000
+can't solve quadratic for light 0.000000 0.000000
+can't solve quadratic for light 0.000000 0.000000
 [ResourceSystem] Failed loading resource "materials/particle/particle_ring_blurry_generic_projected.vmat_c" (ERROR_FILEOPEN: File not found)
 [ResourceSystem] Failed loading resource "materials/sprites/blueglow1.vmat_c" (ERROR_FILEOPEN: File not found)
 [AnimResource]  models/particle/explosion/fx_explosion_capped_sphere.vmdl : Animations loaded but no animation data found
@@ -338,28 +189,23 @@ can't solve quadratic for light 0.000000 0.000000
 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
 [Client] CL:  CWaitForGameServerStartupPrerequisite done waiting for server
 [Client] CL:  CCreateGameClientJob creating client connection to 'loopback'
-[SteamNetSockets] [#922752069 pipe] connected
-[SteamNetSockets] [#1450741894 pipe] connected
+[SteamNetSockets] [#3138457042 pipe] connected
+[SteamNetSockets] [#3935127120 pipe] connected
 [Networking] Created poll group for socket 'client'
-[Networking] Connected loopback client=37001445@loopback:1 <-> server=56789086@loopback:0
+[Networking] Connected loopback client=bb110dd2@loopback:1 <-> server=ea8d4650@loopback:0
 [Client] Tick packet desired receive margin now 5.0ms.  cl_tickpacket_recvmargin_desired=5  cl_tickpacket_desired_queuelength=0.  engine_frametime_warnings_enable=1, cl_async_usercmd_send=1
-[NetSteamConn] Associating NetChan Smith @ loopback:0 (loopback:0) with Steam Net Connection handle #1450741894 (userdata 1)
-[NetSteamConn] Associating NetChan server @ loopback:1 (loopback:1) with Steam Net Connection handle #922752069 (userdata 0)
+[NetSteamConn] Associating NetChan Smith @ loopback:0 (loopback:0) with Steam Net Connection handle #3935127120 (userdata 0)
+[NetSteamConn] Associating NetChan server @ loopback:1 (loopback:1) with Steam Net Connection handle #3138457042 (userdata 1)
 [Client] CL:  Connected to 'loopback:1'
 ClientPutInServer create new player controller [Smith]
 [Server] Client 0 'Smith' setting rate to 80000
 [Client] Game: "Dota 2"
 [Client] Map: "Horde_2p"
 [Client] Players: 1 (0 bots) / 64 humans
-[Client] Build: 10996 (revision 11337872)
-[Client] Server Number: 21
+[Client] Build: 10996 (revision 11341737)
+[Client] Server Number: 2
 [SignonState] CL:  CNetworkGameClient::ProcessServerInfo
 ILocalize::AddFile() failed to load file "resource/addon_brazilian.txt".
-[Client] horde_wheel overrides identical base gameevent in 'scripts/custom.gameevents'
-[Client] horde_wheel_alt overrides identical base gameevent in 'scripts/custom.gameevents'
-[Client] update_cosmetic_icon overrides identical base gameevent in 'scripts/custom.gameevents'
-[Client] force_wheel_update overrides identical base gameevent in 'scripts/custom.gameevents'
-[Client] force_wheel_update_2 overrides identical base gameevent in 'scripts/custom.gameevents'
 [Client] Event System loaded 5 events from file: C:/Program Files (x86)/Steam/steamapps/common/dota 2 beta/game/dota_addons/horde_mode_custom_habilities/scripts/custom.gameevents.
 Initializing script VM...
 ...done
@@ -367,12 +213,13 @@ C:Gamerules: entering state 'DOTA_GAMERULES_STATE_INIT'
 [Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_INIT
 [Client] CDOTA_Hud_Main::DeleteGameEndScreen deleted GameEndContainer
 [Client] CL:  CGameRulesGameSystem::GameInit installed game rules
-ReadSteamRemoteStorageFile( bufOut, "voice_ban.dt" ) -> 0.000609 seconds
+ReadSteamRemoteStorageFile( bufOut, "voice_ban.dt" ) -> 0.000861 seconds
+[ResourceSystem] Failed loading resource "panorama/images/players/0_png.vtex_c" (ERROR_FILEOPEN: File not found)
 [Client] CNetworkGameClient::ProcessClassInfo: create on client true
 [Client] CNetworkGameClient::ProcessClassInfo: creating client serializers from local server serializers (crc 0, server api exists)
 [Client] Client missing networkable entity class CPhysMagnet
 [Client] Client missing networkable entity class CSpotlightEnd
-[Client] CNetworkGameClientBase::LinkClasses took 131.861 msec
+[Client] CNetworkGameClientBase::LinkClasses took 138.521 msec
 [ResourceSystem] Failed loading resource "panorama/images/heroes/icons/npc_dota_hero_announcer_killing_spree_png.vtex_c" (ERROR_FILEOPEN: File not found)
 [ResourceSystem] Failed loading resource "panorama/images/heroes/icons/npc_dota_hero_announcer_png.vtex_c" (ERROR_FILEOPEN: File not found)
 [Client] CL:  CGameClientConnectPrerequisite connection succeeded
@@ -380,6 +227,12 @@ ChangeUIState: DOTA_GAME_UI_STATE_LOADING_SCREEN -> DOTA_GAME_UI_STATE_INGAME
 [Server] SV:  IGameSystem::LoopActivateAllSystems {
 [Host] HO:  IGameSystem::LoopActivateAllSystems {
 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+[Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
 [Server] Created physics for Horde_2p
 Failed to SetNPCWaypoint to target 'lane_bot_pathcorner_badguys_1', no match found.
@@ -387,7 +240,6 @@ Failed to SetNPCWaypoint to target 'lane_top_pathcorner_badguys_1', no match fou
 Failed to SetNPCWaypoint to target 'map_boss_waypoint_1', no match found.
 Failed to SetNPCWaypoint to target 'map_boss_waypoint_1', no match found.
 CCustomGameEventManager::Script_RegisterListener - Registered setting_vote
-[VScript] [CustomSkills] Modo inicial: Original
 Bot ward spot ward_spot_radiant_jungle_above_mid not found in map; falling back to hardcoded location.
 Bot ward spot ward_spot_radiant_high_point_top not found in map; falling back to hardcoded location.
 Bot ward spot ward_spot_radiant_high_point_mid not found in map; falling back to hardcoded location.
@@ -399,26 +251,48 @@ Bot ward spot ward_spot_dire_jungle_top not found in map; falling back to hardco
 [Server] SV:  64 player server started
 [Server] SV:  addon='horde_mode_custom_habilities'
 [Server] CSource2Server::GameServerSteamAPIActivated()
+--- Sent CMsgGameServerInfo to GC
+server_public_ip_addr: 3195224638
+server_private_ip_addr: 3232235781
+server_port: 27015
+server_tv_port: 0
+server_key: ""
+server_hibernation: false
+server_type: GAME
+server_region: 0
+server_loadavg: 0.24336192
+server_tv_broadcast_time: -120
+server_game_time: 0
+relay_slots_max: 0
+relays_connected: 0
+relay_clients_connected: 0
+tv_secret_code: 5790418972575528049
+server_version: 7034
+server_cluster: 0
+assigned_server_tv_port: 27020
+allow_custom_games: BOTH
+build_version: 7034
+
+---
 [Client] CL:  IGameSystem::LoopActivateAllSystems {
-ReadSteamRemoteStorageFile( bufOut, "scripts/control_groups.txt" ) -> 0.000565 seconds
-ReadSteamRemoteStorageFile( bufOut, "scripts/item_suggest_preference.txt" ) -> 0.000434 seconds
+ReadSteamRemoteStorageFile( bufOut, "scripts/control_groups.txt" ) -> 0.000578 seconds
+ReadSteamRemoteStorageFile( bufOut, "scripts/item_suggest_preference.txt" ) -> 0.000379 seconds
 [Client] CL:  } IGameSystem::LoopActivateAllSystems done
 [HostStateManager] Host activate: Loading (Horde_2p)
 [SignonState] CL:  CNetworkGameClient::OnSwitchLoopModeFinished( game : success )
-[Console] SV: Convar 'dota_taunt_base_cooldown' is cheat protected, change ignored.
-[Console] SV: Convar 'dota_taunt_second_cooldown' is cheat protected, change ignored.
-[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 54.839755ms
+[Server] SV:  "Smith<0><[U:1:67855589]><>" STEAM USERID validated
+[GCClient] Send msg 4508 (k_EMsgGCGameServerInfo), 82 bytes
 [Server] SV:  Sending full update to client Smith (reason:  initial update)
 [Client] CNetworkGameClientBase::OnReceivedUncompressedPacket(), received full update
 [Prediction] Resetting prediction state because we received a full update
-[Client] Receiving 6.1K non-incremental update from server
+[Client] Receiving 6.2K non-incremental update from server
 [Client] Created physics for Horde_2p
 DOTABaseGameMode::Spawn()
 [Networking] server @ loopback:1:  NetChan Setting Timeout to 30.00 seconds
-[Client] CL:  Signon traffic "server":  incoming 168.934 KB [14 netframes], outgoing 1.268 KB [13 netframes]
+[Client] CL:  Signon traffic "server":  incoming 168.746 KB [15 netframes], outgoing 1.296 KB [14 netframes]
 [Prediction] Added prediction for player slot 0 ()
-[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 58.678856ms
-[Server] SV:  "Smith<0><[U:1:67855589]><>" STEAM USERID validated
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 62.438193ms
+[GCClient] Recv msg 24 (k_ESOMsg_CacheSubscribed), 20444 bytes
 [Networking] Smith @ loopback:0:  NetChan Setting Timeout to 20.00 seconds
 [Server] CDOTA_PlayerResource: Adding player SteamID 76561198028121317 to PlayerID 0 FakeClient=0, preferred PlayerID = -1
 [Server] PR:OnFullyJoinedServer 0:[U:1:67855589]
@@ -435,18 +309,18 @@ server_key: ""
 server_hibernation: false
 server_type: GAME
 server_region: 0
-server_loadavg: 0.104855642
+server_loadavg: 0.161774233
 server_tv_broadcast_time: -120
-server_game_time: -60
+server_game_time: -15
 relay_slots_max: 0
 relays_connected: 0
 relay_clients_connected: 0
-tv_secret_code: 7158205626760522606
-server_version: 7030
+tv_secret_code: 5790418972575528049
+server_version: 7034
 server_cluster: 0
 assigned_server_tv_port: 27020
 allow_custom_games: BOTH
-build_version: 7030
+build_version: 7034
 
 ---
 [Server] PR:SetPlusSubscriptionStatus 0:[U:1:67855589] IsPlusSubscriber:No
@@ -456,17 +330,41 @@ build_version: 7030
 C:Gamerules: entering state 'DOTA_GAMERULES_STATE_CUSTOM_GAME_SETUP'
 [Client] LoadingDisplay changed from LOADING to CUSTOM_GAME_SETUP (map="Horde_2p")
 [Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_CUSTOM_GAME_SETUP
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 60.014229ms
+[GCClient] Recv msg 24 (k_ESOMsg_CacheSubscribed), 42 bytes
 [GCClient] Send msg 4508 (k_EMsgGCGameServerInfo), 82 bytes
  {
   category difficulty
   vote int( 1 = 0x1 )
 }
-[GCClient] Recv msg 24 (k_ESOMsg_CacheSubscribed), 42 bytes
-[GCClient] Recv msg 24 (k_ESOMsg_CacheSubscribed), 20445 bytes
+[SceneSystem] Too many non-culled draws (alloc 128, need 234), resizing!
 S:Gamerules: entering state 'DOTA_GAMERULES_STATE_HERO_SELECTION'
 Muted Players: 
 [GCClient] Send msg 8870 (k_EMsgServerToGCLobbyInitialized), 8 bytes
 [VScript] Script Runtime Error: scripts\vscripts\internal\web_server.lua:48: attempt to index local 'request' (a nil value)
+--- Sent CMsgGameServerInfo to GC
+server_public_ip_addr: 3195224638
+server_private_ip_addr: 3232235781
+server_port: 27015
+server_tv_port: 0
+server_key: ""
+server_hibernation: false
+server_type: GAME
+server_region: 0
+server_loadavg: 0.198030025
+server_tv_broadcast_time: -120
+server_game_time: -45
+relay_slots_max: 0
+relays_connected: 0
+relay_clients_connected: 0
+tv_secret_code: 5790418972575528049
+server_version: 7034
+server_cluster: 0
+assigned_server_tv_port: 27020
+allow_custom_games: BOTH
+build_version: 7034
+
+---
 C:Gamerules: entering state 'DOTA_GAMERULES_STATE_HERO_SELECTION'
 [Client] LoadingDisplay changed from CUSTOM_GAME_SETUP to NONE (map="Horde_2p")
 [Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_HERO_SELECTION
@@ -475,33 +373,37 @@ C:Gamerules: entering state 'DOTA_GAMERULES_STATE_HERO_SELECTION'
 Blessing row starting at 'cast_range_1' doesn't match the first row's costs; the cost header won't line up
 [SndOperators] Operator Error: Event valve_dota_001.music.ui_hero_select: CSosOperatorConvar
 [SndOperators] Warning: Unable to acquire convar value: dota_music_enable_spectator_mode
+[GCClient] Send msg 4508 (k_EMsgGCGameServerInfo), 82 bytes
+Job EconItemSearch has spent >3.000ms without yielding: 62.116ms
 **** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
-Job EconItemSearch has spent >3.000ms without yielding: 58.597ms
-Job EconItemSearch has spent >3.000ms without yielding: 10.014ms
-[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 52.059846ms
-[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 51.065905ms
-[VScript] [CustomSkills] Modo definido: Custom Skills
-[Server] PR:NotePlayerCommsTime 0:[U:1:67855589] communicated at 17.933334
-[Localization System] CLocalize::FindSafe failed to localize: '#npc_dota_hero_sniper_npedesc2'
-[Server] PR:SetPossibleHeroSelection 0:[U:1:67855589] npc_dota_hero_sniper(35)
-[Server] PR:SetSelectedHero 0:[U:1:67855589] npc_dota_hero_sniper(35)
+Job EconItemSearch has spent >3.000ms without yielding: 10.007ms
+Job EconItemSearch has spent >3.000ms without yielding: 10.006ms
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 51.206263ms
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 52.418372ms
+[Localization System] CLocalize::FindSafe failed to localize: '#npc_dota_hero_spectre_npedesc2'
+[Server] PR:SetPossibleHeroSelection 0:[U:1:67855589] npc_dota_hero_spectre(67)
+[Server] PR:SetSelectedHero 0:[U:1:67855589] npc_dota_hero_spectre(67)
 S:Gamerules: entering state 'DOTA_GAMERULES_STATE_STRATEGY_TIME'
 C:Gamerules: entering state 'DOTA_GAMERULES_STATE_STRATEGY_TIME'
 [Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_STRATEGY_TIME
 [Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_STRATEGY_TIME
 [GCClient] Send msg 8330 (k_EMsgServerToGCRequestPlayerRecentAccomplishments), 24 bytes
-[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 58.988674ms
 [GCClient] Recv msg 8331 (k_EMsgServerToGCRequestPlayerRecentAccomplishmentsResponse), 19 bytes
+[WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 63.304950ms
+[GCClient] Send msg 8729 (k_EMsgClientToGCRequestAccountGuildPersonaInfoBatch), 233 bytes
+[Localization System] CLocalize::CompileString failed to localize: '#DOTA_Tooltip_CurrentStats_Header'
 [Entity System] Entity hero_camera [point_camera]: unrecognized parent "loadout_camera_model"
-[Server] PR:SetSelectedHeroFacet 0:[U:1:67855589] (npc_dota_hero_sniper:(null))
+[GCClient] Recv msg 8730 (k_EMsgClientToGCRequestAccountGuildPersonaInfoBatchResponse), 445 bytes
+[Server] PR:SetSelectedHeroFacet 0:[U:1:67855589] (npc_dota_hero_spectre:(null))
 S:Gamerules: entering state 'DOTA_GAMERULES_STATE_WAIT_FOR_MAP_TO_LOAD'
 S:Gamerules: entering state 'DOTA_GAMERULES_STATE_PRE_GAME'
-m_flPreGameStartTime set to 30.93
-m_flStateTransitionTime set to 70.93
+m_flPreGameStartTime set to 23.93
+m_flStateTransitionTime set to 63.93
 C:Gamerules: entering state 'DOTA_GAMERULES_STATE_PRE_GAME'
 [Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_PRE_GAME
 [Client] PregameHud - eGameState is now DOTA_GAMERULES_STATE_PRE_GAME
 **** Panel Hint has fill-parent-flow for width, but isn't in a flowing right layout
+[SceneSystem] Too many non-culled draws (alloc 256, need 436), resizing!
  {
   playerid int( 0 = 0x0 )
   key k
@@ -510,13 +412,13 @@ C:Gamerules: entering state 'DOTA_GAMERULES_STATE_PRE_GAME'
   playerid int( 0 = 0x0 )
   key l
 }
-CGameParticleManager::SetParticleControlEnt: Unable to lookup attachment "attach_hitloc" on model "" for entity "npc_dota_hero_sniper"
+CGameParticleManager::SetParticleControlEnt: Unable to lookup attachment "attach_hitloc" on model "" for entity "npc_dota_hero_spectre"
+WriteSteamRemoteStorageFileAsync( "cfg/dotakeys_personal.lst" ) -> at 106.397
+[RenderSystem] Saved video settings config to 'cfg\video.txt'
+[RenderSystem] Saved video settings config to 'cfg\video.txt'
 [SndOperators] Operator Error: Event valve_dota_001.music.ui_hero_select: CSosOperatorConvar
 [SndOperators] Warning: Unable to acquire convar value: dota_music_enable_spectator_mode
-WriteSteamRemoteStorageFileAsync( "cfg/dotakeys_personal.lst" ) -> at 4953.632
-[RenderSystem] Saved video settings config to 'cfg\video.txt'
-[RenderSystem] Saved video settings config to 'cfg\video.txt'
-CAsyncWriteInProgress::OnComplete( "cfg/dotakeys_personal.lst" ) -> Success at 4953.697
+CAsyncWriteInProgress::OnComplete( "cfg/dotakeys_personal.lst" ) -> Success at 106.471
 [SplitScreen] Writing configuration for slot 0
 [SplitScreen] Saved 'user_keys.vcfg' to SteamRemoteStorage, 54 bytes OK
 [SplitScreen] Saved user config file 'cfg/user_keys_0_slot0.vcfg': type 1
@@ -531,6 +433,10 @@ CAsyncWriteInProgress::OnComplete( "cfg/dotakeys_personal.lst" ) -> Success at 4
 [SplitScreen] Saved 'user_convars.vcfg' to SteamRemoteStorage, 12480 bytes OK
 [SplitScreen] Saved user config file 'cfg/user_convars_0_slot0.vcfg': type 1
 [SplitScreen] Saved user config file 'cfg/user_convars_0_slot0.vcfg_lastclouded': type 3
+[SoundSystem] Opened Audio Input Device:
+	Channel Count:	2
+	Sample Rate:	48000
+	Buffer Size:	488
  {
   playerid int( 0 = 0x0 )
   value int( 1 = 0x1 )
@@ -555,9 +461,9 @@ CAsyncWriteInProgress::OnComplete( "cfg/dotakeys_personal.lst" ) -> Success at 4
   playerid int( 0 = 0x0 )
   value int( 1 = 0x1 )
 }
-WriteSteamRemoteStorageFileAsync( "cfg/dotakeys_personal.lst" ) -> at 4953.752
+WriteSteamRemoteStorageFileAsync( "cfg/dotakeys_personal.lst" ) -> at 106.599
 [RenderSystem] Saved video settings config to 'cfg\video.txt'
-CAsyncWriteInProgress::OnComplete( "cfg/dotakeys_personal.lst" ) -> Success at 4953.773
+CAsyncWriteInProgress::OnComplete( "cfg/dotakeys_personal.lst" ) -> Success at 106.623
 [SplitScreen] Writing configuration for slot 0
 [SplitScreen] Saved 'user_keys.vcfg' to SteamRemoteStorage, 54 bytes OK
 [SplitScreen] Saved user config file 'cfg/user_keys_0_slot0.vcfg': type 1
@@ -566,20 +472,49 @@ CAsyncWriteInProgress::OnComplete( "cfg/dotakeys_personal.lst" ) -> Success at 4
 [SplitScreen] Saved user config file 'cfg/user_convars_0_slot0.vcfg': type 1
 [SplitScreen] Saved user config file 'cfg/user_convars_0_slot0.vcfg_lastclouded': type 3
 [Client] PregameHud - SetPreGameVisible 0
-[VScript] [CustomSkills] Slots aplicados: 0=pudge_meat_hook | 1=sven_storm_bolt | 2=crystal_maiden_frostbite | 3=zuus_arc_lightning | 4=axe_berserkers_call | 5=lion_finger_of_death
-[VScript] [CustomSkills] Teste de troca: posicao 1 e 3 trocadas.
-[VScript] [CustomSkills] Slots aplicados: 0=crystal_maiden_frostbite | 1=sven_storm_bolt | 2=pudge_meat_hook | 3=zuus_arc_lightning | 4=axe_berserkers_call | 5=lion_finger_of_death
-[Server] PR:NotePlayerCommsTime 0:[U:1:67855589] communicated at 38.466667
-[Localization System] CLocalize::CompileString failed to localize: '#DOTA_Tooltip_CurrentStats_Header'
-[Localization System] CLocalize::ConstructString failed to localize: '#DOTA_Tooltip_Ability_zuus_arc_lightning_SummaryDescription'
-CGameParticleManager::SetParticleControlEnt: Unable to lookup attachment "attach_weapon_chain_rt" on model "models/heroes/sniper/sniper.vmdl" for entity "npc_dota_hero_sniper"
-Attempting to use invalid particle definition "particles/units/heroes/hero_pudge/pudge_meathook.vpcf"!
-CGameParticleManager::SetParticleControlEnt: Unable to lookup attachment "attach_weapon_chain_rt" on model "models/heroes/sniper/sniper.vmdl" for entity "npc_dota_hero_sniper"
-CGameParticleManager::SetParticleControlEnt: Unable to lookup attachment "attach_weapon_chain_rt" on model "models/heroes/sniper/sniper.vmdl" for entity "npc_dota_hero_sniper"
-CGameParticleManager::SetParticleControlEnt: Unable to lookup attachment "attach_mouth" on model "models/heroes/sniper/sniper.vmdl" for entity "npc_dota_hero_sniper"
-Attempting to use invalid particle definition "particles/units/heroes/hero_axe/axe_beserkers_call_owner.vpcf"!
+[Localization System] CLocalize::ConstructString failed to localize: '#DOTA_Tooltip_Ability_spectre_spectral_dagger_SummaryDescription'
+[Localization System] CLocalize::ConstructString failed to localize: '#DOTA_Tooltip_Ability_spectre_dispersion_SummaryDescription'
+[Localization System] CLocalize::ConstructString failed to localize: '#DOTA_Tooltip_Ability_horde_spray_SummaryDescription'
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel DeathCost has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel DeathTime has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel BuybackCost has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel CooldownReady has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel CooldownNotReady has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel BuybackGold has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel QuickbuyGold has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel QuickbuyAndBuybackGold has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel  has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel DeathCost has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel DeathTime has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel BuybackCost has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel CooldownReady has fill-parent-flow for width, but isn't in a flowing right layout
+**** Panel BuybackGold has fill-parent-flow for width, but isn't in a flowing right layout
+[SceneSystem] Too many non-culled draws (alloc 512, need 513), resizing!
+ChangeUIState: DOTA_GAME_UI_STATE_INGAME -> DOTA_GAME_UI_STATE_DASHBOARD
+[GCClient] Send msg 7197 (k_EMsgGCMatchmakingStatsRequest), 8 bytes
+can't solve quadratic for light 20.000000 20.000000
+can't solve quadratic for light 20.000000 20.000000
+can't solve quadratic for light 20.000000 20.000000
+[GCClient] Recv msg 7198 (k_EMsgGCMatchmakingStatsResponse), 308 bytes
+[ResourceSystem] Failed loading resource "panorama/images/heroes/icons/npc_dota_loadout_generic_png.vtex_c" (ERROR_FILEOPEN: File not found)
+ChangeUIState: DOTA_GAME_UI_STATE_DASHBOARD -> DOTA_GAME_UI_STATE_INGAME
+[RenderSystem] Discarding abandoned streaming texture load for models/heroes/undying/undying_flesh_golem/undying_flesh_golem_model_vmorf.vtex
+[RenderSystem] Deleting texture with outstanding streaming request (models/heroes/undying/undying_flesh_golem/undying_flesh_golem_model_vmorf.vtex)
+[RenderSystem] Discarding abandoned streaming texture load for materials/models/heroes/undying/undying_golem_detailmask_tga_1005774d.vtex
+[RenderSystem] Deleting texture with outstanding streaming request (materials/models/heroes/undying/undying_golem_detailmask_tga_1005774d.vtex)
+[RenderSystem] Discarding abandoned streaming texture load for materials/models/heroes/undying/undying_golem_color_psd_223b1cc.vtex
+[RenderSystem] Deleting texture with outstanding streaming request (materials/models/heroes/undying/undying_golem_color_psd_223b1cc.vtex)
+[RenderSystem] Discarding abandoned streaming texture load for materials/models/heroes/undying/undying_armor_detailmask_tga_e05921f9.vtex
+[RenderSystem] Deleting texture with outstanding streaming request (materials/models/heroes/undying/undying_armor_detailmask_tga_e05921f9.vtex)
+[RenderSystem] Discarding abandoned streaming texture load for materials/particle/projected_groundcracks_02_light_color_psd_75c0991e.vtex
+[RenderSystem] Deleting texture with outstanding streaming request (materials/particle/projected_groundcracks_02_light_color_psd_75c0991e.vtex)
+[ResourceSystem] Failed loading resource "panorama/images/players/0_png.vtex_c" (ERROR_FILEOPEN: File not found)
 S:Gamerules: entering state 'DOTA_GAMERULES_STATE_GAME_IN_PROGRESS'
-m_flGameStartTime set to 70.97
+m_flGameStartTime set to 63.93
+[Localization System] CLocalize::FindSafe failed to localize: '<font class='UnlockHeroBadgeTier GoldTier'>[NOTICE]:</font> <font color='#ff402e'>Cheats are enabled, no stats will be recorded.</font>'
 C:Gamerules: entering state 'DOTA_GAMERULES_STATE_GAME_IN_PROGRESS'
 [Client] CDOTA_Hud_Main::EventGameRulesStateChanged DOTA_GAMERULES_STATE_GAME_IN_PROGRESS
 [Client] CDOTA_Hud_Main::DeleteGameEndScreen deleted GameEndContainer
@@ -592,18 +527,22 @@ server_key: ""
 server_hibernation: false
 server_type: GAME
 server_region: 0
-server_loadavg: 0.208208457
+server_loadavg: 0.666501522
 server_tv_broadcast_time: -120
 server_game_time: 0.0333328247
 relay_slots_max: 0
 relays_connected: 0
 relay_clients_connected: 0
-tv_secret_code: 7158205626760522606
-server_version: 7030
+tv_secret_code: 5790418972575528049
+server_version: 7034
 server_cluster: 0
 assigned_server_tv_port: 27020
 allow_custom_games: BOTH
-build_version: 7030
+build_version: 7034
 
 ---
 [GCClient] Send msg 4508 (k_EMsgGCGameServerInfo), 82 bytes
+[GCClient] Recv msg 7273 (k_EMsgGCChatMessage), 48 bytes
+[VScript] LUA Memory usage warning: The VM has hit a new high usage of 117,440,512 bytes.
+[GCClient] Recv msg 7273 (k_EMsgGCChatMessage), 48 bytes
+[GCClient] Recv msg 7273 (k_EMsgGCChatMessage), 48 bytes
