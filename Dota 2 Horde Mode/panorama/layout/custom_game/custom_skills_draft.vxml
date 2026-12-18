@@ -1,0 +1,54 @@
+<root>
+    <styles>
+        <include src="file://{resources}/styles/custom_game/custom_skills_draft.css" />
+    </styles>
+    <Panel class="CustomSkillsDraftHost" hittest="false">
+    <Button id="OpenSkillOrderButton" class="OpenSkillOrderButton" visibility="collapse" onactivate="CustomSkillsUI.ToggleOrderPanel()">
+        <Label id="OpenSkillOrderLabel" text="ORDENAR SKILLS" />
+    </Button>
+    <Panel id="CustomSkillsDraftRoot" class="CustomSkillsDraftRoot" hittest="true" visibility="collapse">
+        <Panel class="DraftWindow">
+            <Panel class="DraftHeader">
+                <Panel class="DraftTitleGroup">
+                    <Label id="DraftTitle" class="DraftTitle" text="CUSTOM SKILLS" />
+                    <Label id="DraftSubtitle" class="DraftSubtitle" text="Escolha até 6 habilidades. Espaços vazios serão completados com habilidades do seu herói." />
+                </Panel>
+                <Panel class="DraftTimerGroup">
+                    <Label id="DraftTimer" class="DraftTimer" text="05:00" />
+                    <Label text="TEMPO PARA ESCOLHER" class="DraftTimerCaption" />
+                </Panel>
+            </Panel>
+            <Panel class="DraftBody">
+                <Panel class="DraftBrowser">
+                    <Panel class="DraftTabs" id="DraftTabs">
+                        <Button class="DraftTab Selected" id="tab_all" onactivate="CustomSkillsUI.SetTab('all')"><Label text="TODAS" /></Button>
+                        <Button class="DraftTab" id="tab_heroes" onactivate="CustomSkillsUI.SetTab('heroes')"><Label text="HERÓIS" /></Button>
+                        <Button class="DraftTab" id="tab_neutrals" onactivate="CustomSkillsUI.SetTab('neutrals')"><Label text="NEUTRAS" /></Button>
+                        <Button class="DraftTab" id="tab_magical" onactivate="CustomSkillsUI.SetTab('magical')"><Label text="MÁGICAS" /></Button>
+                        <Button class="DraftTab" id="tab_physical" onactivate="CustomSkillsUI.SetTab('physical')"><Label text="FÍSICAS" /></Button>
+                        <Button class="DraftTab" id="tab_pure" onactivate="CustomSkillsUI.SetTab('pure')"><Label text="PURAS" /></Button>
+                        <Button class="DraftTab" id="tab_summons" onactivate="CustomSkillsUI.SetTab('summons')"><Label text="INVOCADORES" /></Button>
+                        <Button class="DraftTab" id="tab_passives" onactivate="CustomSkillsUI.SetTab('passives')"><Label text="PASSIVAS" /></Button>
+                    </Panel>
+                    <TextEntry id="SkillSearch" class="SkillSearch" placeholder="Buscar em todas as habilidades..." ontextentrychange="CustomSkillsUI.OnSearchChanged()" />
+                    <Panel id="HeroFilters" class="HeroFilters" visibility="collapse" />
+                    <Panel id="SkillList" class="SkillList" />
+                    <Label id="SkillEmpty" class="SkillEmpty" text="Nenhuma habilidade encontrada." visibility="collapse" />
+                </Panel>
+                <Panel class="DraftSelection">
+                    <Label id="DraftHeroName" class="ChosenHeroName" text="SEU HERÓI" />
+                    <Panel id="ChosenSkills" class="ChosenSkills" />
+                    <Label id="DraftInstructions" class="DraftInstructions" text="Clique em um espaço vazio e depois em uma habilidade. Você pode trocar a ordem livremente." />
+                    <Panel class="ReadyRow">
+                        <Button id="ReadyButton" class="ReadyButton" onactivate="CustomSkillsUI.ToggleReady()"><Label id="ReadyText" text="CONFIRMAR PRONTO" /></Button>
+                    </Panel>
+                    <Panel id="DraftPlayers" class="DraftPlayers" />
+                </Panel>
+            </Panel>
+            <Panel class="DraftFooter">
+                <Label text="Quando todos confirmarem, a partida começa. Se o tempo acabar, as escolhas feitas são mantidas." />
+            </Panel>
+        </Panel>
+    </Panel>
+    </Panel>
+</root>

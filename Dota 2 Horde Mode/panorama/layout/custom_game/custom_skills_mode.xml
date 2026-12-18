@@ -1,0 +1,22 @@
+<root>
+    <styles>
+        <include src="file://{resources}/styles/custom_game/custom_skills_mode.css" />
+    </styles>
+    <Panel class="CustomSkillsModeHost" hittest="false">
+      <Panel id="CustomSkillsModeRoot" class="CustomSkillsModeRoot" hittest="false">
+        <Panel id="ModeCard" class="ModeCard" hittest="true">
+            <Label class="ModeTitle" text="MODO DA PARTIDA" />
+            <Label id="ModeStatus" class="ModeStatus" text="Modo normal" />
+            <Label id="ModeHostNote" class="ModeNote" text="Apenas quem criou a sala pode escolher." />
+            <Panel id="ModeButtons" class="ModeButtons">
+                <Button id="NormalModeButton" class="ModeButton" onactivate="CustomSkillsUI.SetMode('normal')">
+                    <Label text="NORMAL" />
+                </Button>
+                <Button id="CustomModeButton" class="ModeButton" onactivate="CustomSkillsUI.SetMode('custom')">
+                    <Label text="CUSTOM SKILLS" />
+                </Button>
+            </Panel>
+        </Panel>
+      </Panel>
+    </Panel>
+</root>

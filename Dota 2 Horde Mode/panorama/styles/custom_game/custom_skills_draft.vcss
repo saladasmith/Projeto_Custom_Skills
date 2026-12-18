@@ -1,0 +1,78 @@
+.CustomSkillsDraftRoot {
+    width: 100%; height: 100%; horizontal-align: center; vertical-align: center;
+    background-color: #000000bb; z-index: 10000;
+}
+.DraftWindow {
+    width: 92%; height: 88%; horizontal-align: center; vertical-align: center;
+    flow-children: down; background-color: gradient(linear, 0% 0%, 0% 100%, from(#1b252dfc), to(#0c1218fc));
+    border: 2px solid #988253; box-shadow: #000000dd 0px 8px 30px 0px;
+}
+.DraftHeader { width: 100%; height: 86px; flow-children: right; padding: 14px 20px; background-color: #293640; }
+.DraftTitleGroup { width: fill-parent-flow(1); flow-children: down; }
+.DraftTitle { color: #eadcb8; font-size: 30px; font-weight: bold; letter-spacing: 2px; }
+.DraftSubtitle { color: #aebdc5; font-size: 15px; margin-top: 3px; }
+.DraftTimerGroup { width: 200px; flow-children: down; horizontal-align: right; }
+.DraftTimer { horizontal-align: right; color: #f0d480; font-size: 34px; font-weight: bold; }
+.DraftTimerCaption { horizontal-align: right; color: #9eabb0; font-size: 11px; letter-spacing: 1px; }
+.DraftBody { width: 100%; height: fill-parent-flow(1); flow-children: right; padding: 14px; }
+.DraftBrowser { width: fill-parent-flow(1); height: 100%; flow-children: down; margin-right: 14px; }
+.DraftTabs { width: 100%; height: 40px; flow-children: right; }
+.DraftTab { height: 36px; width: fill-parent-flow(1); margin-right: 3px; background-color: #29353c; border-bottom: 2px solid #69767a; }
+.DraftTab Label { horizontal-align: center; vertical-align: center; color: #b9c5c8; font-size: 12px; font-weight: bold; }
+.DraftTab.Selected { background-color: #574d34; border-bottom-color: #e3c26e; }
+.DraftTab.Selected Label { color: #fff0c0; }
+.DraftTab:hover { brightness: 1.3; }
+.SkillSearch { width: 100%; height: 34px; margin-top: 7px; padding: 6px 10px; color: #e4e7e7; background-color: #0b1116; border: 1px solid #52616a; font-size: 15px; }
+.HeroFilters { width: 100%; height: 54px; margin-top: 6px; flow-children: right; overflow: squish scroll; }
+.HeroFilterButton { width: 48px; height: 48px; margin-right: 4px; border: 1px solid #44515a; }
+.HeroFilterButton.Selected { border: 2px solid #e7c96f; }
+.HeroNameFilter { width: 74px; background-color: #29353c; }
+.HeroNameFilter Label { horizontal-align: center; vertical-align: center; color: #cbd5d7; font-size: 12px; font-weight: bold; }
+.SkillList { width: 100%; height: fill-parent-flow(1); margin-top: 8px; flow-children: down; overflow: squish scroll; padding-right: 6px; }
+.SkillCard { width: 100%; min-height: 58px; margin-bottom: 4px; padding: 5px; flow-children: right; background-color: #182128; border: 1px solid #39474e; }
+.SkillCard:hover { background-color: #2e3b43; border-color: #b59b5b; }
+.SkillCard.Unavailable { saturation: 0.2; wash-color: #777777; }
+.SkillCard.Unavailable:hover { background-color: #182128; border-color: #39474e; }
+.SkillIcon { width: 46px; height: 46px; margin-right: 10px; }
+.SkillCardText { width: fill-parent-flow(1); flow-children: down; vertical-align: center; }
+.SkillName { color: #dfe6e6; font-size: 16px; font-weight: bold; }
+.SkillSource { color: #899ba2; font-size: 12px; margin-top: 2px; }
+.SkillAdd { width: 34px; height: 34px; vertical-align: center; margin-right: 8px; background-color: #465b45; }
+.SkillAdd Label { horizontal-align: center; vertical-align: center; color: #dff0d0; font-size: 23px; }
+.SkillEmpty { horizontal-align: center; vertical-align: center; color: #89949a; font-size: 18px; }
+.DraftSelection { width: 390px; height: 100%; flow-children: down; padding: 12px; background-color: #111920; border: 1px solid #4c5b63; }
+.ChosenHeroName { color: #e3d4aa; font-size: 20px; font-weight: bold; letter-spacing: 1px; }
+.ChosenSkills { width: 100%; flow-children: down; margin-top: 10px; }
+.ChosenSkill { width: 100%; height: 55px; flow-children: right; margin-bottom: 5px; padding: 4px; background-color: #222e36; border: 1px solid #40505a; }
+.ChosenSkill.Selected { border: 2px solid #e4c56b; }
+.ChosenSkill.Empty { background-color: #11171d; }
+.ChosenSkillIndex { width: 28px; color: #82929a; font-size: 15px; vertical-align: center; text-align: center; }
+.ChosenSkillIcon { width: 44px; height: 44px; margin-right: 8px; }
+.ChosenSkillName { width: fill-parent-flow(1); color: #d6dfdf; font-size: 14px; vertical-align: center; }
+.MoveButton { width: 26px; height: 26px; margin-left: 3px; background-color: #37464e; }
+.MoveButton Label { horizontal-align: center; vertical-align: center; color: #d9dfe0; font-size: 13px; }
+.DraftInstructions { color: #98a8ae; font-size: 13px; margin-top: 6px; }
+.ReadyRow { width: 100%; margin-top: 8px; }
+.ReadyButton { width: 100%; height: 42px; background-color: #426145; border: 1px solid #79a27b; }
+.ReadyButton.Ready { background-color: #765a36; border-color: #c49b59; }
+.ReadyButton Label { horizontal-align: center; vertical-align: center; color: #eff3df; font-weight: bold; font-size: 15px; }
+.DraftPlayers { width: 100%; height: fill-parent-flow(1); flow-children: down; margin-top: 10px; border-top: 1px solid #36434a; padding-top: 8px; }
+.DraftPlayer { width: 100%; height: 42px; flow-children: right; margin-bottom: 3px; }
+.DraftPlayerHero { width: 38px; height: 38px; margin-right: 7px; }
+.DraftPlayerName { color: #c2ccce; font-size: 13px; vertical-align: center; width: fill-parent-flow(1); }
+.DraftPlayerReady { color: #a8cf8b; font-size: 13px; vertical-align: center; }
+.DraftFooter { width: 100%; height: 32px; padding: 6px 18px; background-color: #11181d; }
+.DraftFooter Label { color: #89989e; font-size: 12px; horizontal-align: center; }
+.OpenSkillOrderButton { horizontal-align: right; vertical-align: bottom; margin-right: 340px; margin-bottom: 155px; width: 190px; height: 38px; background-color: #293b48ee; border: 1px solid #d0b96d; z-index: 10001; }
+.OpenSkillOrderButton Label { horizontal-align: center; vertical-align: center; color: #f0dfaa; font-size: 14px; font-weight: bold; }
+.CustomSkillsDraftRoot.InGameOrder .DraftBrowser,
+.CustomSkillsDraftRoot.InGameOrder .DraftTimerGroup,
+.CustomSkillsDraftRoot.InGameOrder .ReadyRow,
+.CustomSkillsDraftRoot.InGameOrder .DraftPlayers,
+.CustomSkillsDraftRoot.InGameOrder .DraftFooter { visibility: collapse; }
+.CustomSkillsDraftRoot.InGameOrder .DraftWindow { width: 440px; height: 500px; horizontal-align: right; vertical-align: bottom; margin-right: 320px; margin-bottom: 200px; }
+.CustomSkillsDraftRoot.InGameOrder .DraftHeader { height: 58px; }
+.CustomSkillsDraftRoot.InGameOrder .DraftTitle { font-size: 20px; }
+.CustomSkillsDraftRoot.InGameOrder .DraftSelection { width: 100%; }
+.CustomSkillsDraftRoot.InGameOrder .ChosenSkills { height: fill-parent-flow(1); }
+.CustomSkillsDraftRoot.InGameOrder .ChosenSkill { height: 58px; }

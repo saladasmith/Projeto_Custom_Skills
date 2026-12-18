@@ -1,0 +1,45 @@
+"SpecialCreeps"
+{
+	"horde_special_troll_heal"
+	{
+		"ID" "99947"
+		"BaseClass" "forest_troll_high_priest_heal"
+		"MaxLevel" "1"
+		"AbilityValues"
+		{
+			"health" "50"
+		}
+	}
+	"horde_special_troll_heal_amp_aura"
+	{
+		"ID" "99949"
+		"BaseClass" "forest_troll_high_priest_heal_amp_aura"
+		"MaxLevel" "1"
+		"AbilityValues"
+		{
+			"heal_amp" "7.5"
+		}
+	}
+	"horde_special_troll_mana_aura"
+	{
+		"ID" "99948"
+		"BaseClass" "forest_troll_high_priest_mana_aura"
+		"MaxLevel" "1"
+		"AbilityValues"
+		{
+			"mana_regen" "0.875"
+			"radius" "1200"
+		}
+	}
+	"horde_special_troll_unholy_aura"
+	{
+		"ID" "99951"
+		"BaseClass" "satyr_hellcaller_unholy_aura"
+		"MaxLevel" "1"
+		"AbilityValues"
+		{
+			"health_regen" "1.5"
+			"radius" "1200"
+		}
+	}
+}

@@ -1,0 +1,81 @@
+<!-- xml reconstructed by Source 2 Viewer 21.2.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/vote_kick/vote_kick.css" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/scripts/custom_game/util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/vote_kick/vote_kick.js" />
+	</scripts>
+	<snippets>
+		<snippet name="Player">
+			<Panel class="Player">
+				<Panel id="PlayerColor" />
+				<DOTAAvatarImage id="PlayerAvatar" />
+				<Image id="HeroIcon" />
+				<DOTAUserName id="PlayerNameScoreboard" />
+				<Button id="KickPlayer">
+					<Label id="KickPlayerLabel" text="Kick" />
+				</Button>
+			</Panel>
+		</snippet>
+		<snippet name="Votekick">
+			<Panel>
+				<Panel id="VoteHeader">
+					<Panel id="ActiveVoteHeader">
+						<Label id="VoteStarter" text="" />
+						<Image id="StarterIcon" />
+						<DOTAUserName id="StarterName" />
+					</Panel>
+					<Panel id="FinishedVoteHeader">
+						<Label id="VoteResult" text="Vote Passed!" />
+					</Panel>
+				</Panel>
+				<Panel id="VoteInfo">
+					<Panel id="KickInfo">
+						<Label id="KickLabel" text="" />
+						<Panel id="TargetInfo">
+							<Image id="TargetIcon" />
+							<DOTAUserName id="TargetName" />
+							<Label id="QuestionMark" text="?" />
+						</Panel>
+					</Panel>
+					<Panel id="VoteProgress">
+						<Panel id="Agree">
+							<Image id="AgreeIcon" src="s2r://panorama/images/custom_game/accept_png.vtex" />
+							<Label id="AgreeCount" text="1" />
+						</Panel>
+						<Panel id="Disagree">
+							<Image id="DisagreeIcon" src="s2r://panorama/images/custom_game/decline_png.vtex" />
+							<Label id="DisagreeCount" text="1" />
+						</Panel>
+					</Panel>
+				</Panel>
+				<Panel id="VoteChoice">
+					<Panel id="ActiveVote">
+						<Button id="VoteYes">
+							<Label id="YesLabel" text="" />
+						</Button>
+						<Button id="VoteNo">
+							<Label id="NoLabel" text="" />
+						</Button>
+					</Panel>
+					<Panel id="HasVoted">
+						<Label id="LocalVote" text="You voted:" />
+						<Label id="LocalChoice" text="yes" />
+					</Panel>
+				</Panel>
+			</Panel>
+		</snippet>
+	</snippets>
+	<Panel class="UpperPanel" hittest="false">
+		<Panel id="VoteInProgress" />
+		<Panel id="InitiateVote">
+			<Label id="VoteKickLabel" text="" />
+			<Button id="ClosePanel" onactivate="ToggleVote()" />
+			<Panel id="PlayerContainer" />
+			<Label id="ErrorLabel" text="" />
+		</Panel>
+	</Panel>
+</root>

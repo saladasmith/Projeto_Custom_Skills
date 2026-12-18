@@ -8,6 +8,7 @@
 #base "horde_abilities/creature_modifiers.txt"
 #base "horde_abilities/creature_modifiers_datadriven.txt"
 #base "horde_abilities/friendly_creeps_modifiers.txt"
+#base "horde_abilities/special_troll.txt"
 #base "horde_abilities/datadriven_abilities.txt"
 #base "horde_abilities/endless_abilities.txt"
 

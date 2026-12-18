@@ -1,0 +1,45 @@
+<!-- xml reconstructed by Source 2 Viewer 21.2.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/styles/hudstyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/chat_wheel/dota_hud_chat_wheel.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/scripts/custom_game/util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/common/utils.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/chat_wheel/dota_hud_chat_wheel.vjs_c" />
+	</scripts>
+	<snippets>
+		<snippet name="Phrase">
+			<Panel>
+				<Panel class="Phrase">
+					<Panel class="ChatWheelSoundIcon" />
+					<Label text="{s:phrase}" />
+				</Panel>
+			</Panel>
+		</snippet>
+		<snippet name="SliceBackground">
+			<Panel class="SliceBackground" />
+		</snippet>
+	</snippets>
+	<Panel hittest="false" class="MyWheel">
+		<Panel id="ChatWheelBackgroundScrim" hittest="false" />
+		<Panel id="Wheel">
+			<Panel id="Arrow" class="Hidden" />
+			<Panel id="PointerContainer">
+				<Panel id="WheelPointer" />
+			</Panel>
+			<Panel id="WheelBG">
+				<Panel id="WheelCenter">
+					<Panel id="WheelBG2" />
+				</Panel>
+			</Panel>
+		</Panel>
+		<Panel id="Bubble">
+			<DOTAHeroImage id="HeroImage" heroimagestyle="icon" />
+		</Panel>
+		<Panel hittest="false" id="PhrasesContainer" />
+		<Label id="WHTooltip" text="#whtooltip" class="MyTooltip" />
+	</Panel>
+</root>

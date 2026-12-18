@@ -1,0 +1,49 @@
+<!-- xml reconstructed by Source 2 Viewer 21.2.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/hero_select/hero_select.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/scripts/custom_game/util.vjs_c" />
+		<include src="s2r://panorama/layout/custom_game/hero_select/hero_select.vjs_c" />
+	</scripts>
+	<snippets>
+		<snippet name="HeroCard">
+			<Panel />
+		</snippet>
+		<snippet name="HeroInfo">
+			<Panel>
+				<Panel id="HeroHeader">
+					<Panel id="AttributeIcon" />
+					<Label id="HeroName" text="" />
+				</Panel>
+				<Panel id="HeroModel" />
+				<Panel id="HeroAttributes" />
+				<Panel id="AbilityPanel" />
+				<Button id="SelectHero">
+					<Label id="PickTitle" text="lock in" />
+					<Label id="PickHeroName" text="" />
+				</Button>
+				<Label id="PatreonSubInfo" class="PatreonInfo" tabindex="auto" text="#ArcaneTierHero" html="true" />
+				<TextButton id="PatreonSubLink" class="SubButton" onactivate="$.DispatchEvent(&apos;ExternalBrowserGoToURL&apos;, &apos;https://www.patreon.com/Dota2HordeMode&apos;); Game.EmitSound(&apos;Draft.PickMade&apos;)">
+					<Label text="#DOTA_PlusUpsell_SubscribeNow" />
+				</TextButton>
+			</Panel>
+		</snippet>
+	</snippets>
+	<Panel hittest="false" class="Wrapper">
+		<Panel style="visibility: collapse;" class="Precache" hittest="false" />
+		<Panel class="InfoContainer">
+			<Label text="" id="DifficultyInfo" />
+		</Panel>
+		<Button text="" id="HeroMenuButton" onactivate="ToggleHeroMenu()">
+			<Label id="HeroMenuText" text="CUSTOM HEROES" />
+		</Button>
+		<Panel hittest="true" id="CustomHeroPanel">
+			<Button class="CloseHeroMenu" onactivate="ToggleHeroMenu()" />
+			<Panel id="HeroList" />
+			<Panel id="HeroInfo" />
+		</Panel>
+	</Panel>
+</root>

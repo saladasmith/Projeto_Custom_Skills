@@ -136,6 +136,7 @@ g_ModelPrecache =
 	"models/creeps/neutral_creeps/n_creep_gnoll/n_creep_gnoll_frost.vmdl",
 	"models/items/pudge/arcana/pudge_arcana_base.vmdl",
 	"models/props_gameplay/dummy/dummy_large.vmdl",
+	"models/creeps/lane_creeps/creep_radiant_ranged/radiant_ranged_mega.vmdl",
 }
 
 
@@ -323,6 +324,7 @@ g_ParticleFolderPrecache =
 g_SoundPrecache =
 {
 	"soundevents/game_sounds_custom.vsndevts",
+	"soundevents/horde_special_creeps.vsndevts",
 	"soundevents/game_sounds/jungle_commander.vsndevts",
 	"soundevents/game_sounds/inner_demon.vsndevts",
 	"soundevents/game_sounds/skeleton_boss.vsndevts",

@@ -14,5 +14,6 @@
 		"better_cooldowns_cdr",
 		"demo_table",
 		"vector_targeting",
+		"custom_skills",
   ]
 }

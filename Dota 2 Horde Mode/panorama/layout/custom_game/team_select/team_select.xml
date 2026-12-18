@@ -1,0 +1,62 @@
+<!-- xml reconstructed by Source 2 Viewer 21.2.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/styles/play.vcss_c" />
+		<include src="s2r://panorama/layout/custom_game/team_select/team_select.vcss_c" />
+	</styles>
+	<scripts>
+		<include src="s2r://panorama/layout/custom_game/team_select/team_select.vjs_c" />
+	</scripts>
+	<Panel hittest="false" class="TeamSelect">
+		<Panel hittest="false" id="TeamSelectContainer" selectionpos="auto">
+			<Panel hittest="false" id="TeamsSelectEmptySpace" />
+			<Panel id="GameAndPlayersRoot">
+				<Panel id="GameInfoPanel">
+					<Panel id="CustomGameModeName">
+						<Label id="GameModeNameLabel" text="#addon_game_name" />
+					</Panel>
+					<Panel id="MapInfo">
+						<Label id="MapInfoLabel" text="#LoadingScreenMapInfo" />
+					</Panel>
+					<Panel id="StartGameCountdownTimer">
+						<Image id="TimerBg" src="s2r://panorama/images/custom_game/loading_screen/timer_background_png.vtex" />
+						<Image id="TimerRing" src="s2r://panorama/images/custom_game/loading_screen/timer_ring_png.vtex" />
+						<Label id="TeamSelectTimer" text="#custom_game_team_select_timer" />
+						<Panel id="TimerLabelBox">
+							<Label id="TimerLabelAutoStart" text="#custom_game_team_select_auto_start" />
+							<Label id="TimerLabelGameStart" text="#custom_game_team_select_starting" />
+						</Panel>
+					</Panel>
+				</Panel>
+				<Panel id="CustomGameCurrDiff">
+					<Label class="CustomGameSettingsTitle" hittest="false" text="Current difficulty:" />
+					<Panel class="CustomGameSettingPanelDivider" hittest="false" />
+					<Label id="CustomGameCurrDiffText" hittest="false" text="Easy" />
+				</Panel>
+				<Panel class="ContainerCustomGameSettingsPanels" hittest="false">
+					<Panel class="ContainerCustomGameSettingsTitle" hittest="false" />
+					<Panel id="CustomSettingPanel" class="CustomSettingPanel" hittest="false">
+						<Panel class="ContainerCustomDifficultyTitle" hittest="false">
+							<Label class="CustomGameSettingsTitle" id="CustomGameLengthTitle1" hittest="false" text="Difficulty" />
+							<Panel id="DifficultyHelpIcon" class="DifficultyHelpIconCanVote" />
+						</Panel>
+						<Panel class="CustomGameSettingPanelDivider" hittest="false" />
+						<Panel class="ContainerCustomGameSettingOptions" hittest="false" onload="OnVoteLoadingDone()">
+							<RadioButton id="easySelect" class="CGSRadio" group="Difficulty" text="Easy" onactivate="OnVoteButtonPressed(&apos;difficulty&apos;, 0)" />
+							<RadioButton id="mediumSelect" class="CGSRadio" group="Difficulty" text="Medium" onactivate="OnVoteButtonPressed(&apos;difficulty&apos;, 1)" />
+							<RadioButton id="hardSelect" class="CGSRadio" group="Difficulty" text="Hard" onactivate="OnVoteButtonPressed(&apos;difficulty&apos;, 2)" />
+							<RadioButton id="ultraSelect" class="CGSRadio" group="Difficulty" text="Ultra" onactivate="OnVoteButtonPressed(&apos;difficulty&apos;, 3)" />
+						</Panel>
+					</Panel>
+				</Panel>
+				<Button id="LockAndStartButton" class="PlayButton" onactivate="OnLockAndStartPressed()">
+					<Label text="#custom_game_team_select_lock_start" />
+				</Button>
+				<Button id="CancelAndUnlockButton" class="PlayButton" onactivate="OnCancelAndUnlockPressed()">
+					<Label text="#custom_game_team_select_cancel_unlock" />
+				</Button>
+			</Panel>
+		</Panel>
+	</Panel>
+</root>

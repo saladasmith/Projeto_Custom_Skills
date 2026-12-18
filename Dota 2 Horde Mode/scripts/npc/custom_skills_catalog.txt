@@ -1,0 +1,6227 @@
+"CustomSkillsCatalog"
+{
+    "creep_piercing"
+    {
+        "sources" "npc_dota_neutral_gnoll_assassin;npc_dota_neutral_ghost;npc_dota_neutral_dark_troll;npc_dota_neutral_forest_troll_berserker;npc_dota_neutral_forest_troll_high_priest;npc_dota_neutral_harpy_scout;npc_dota_neutral_harpy_storm;npc_dota_neutral_gnoll_assassin_gold"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "slark_pounce"
+    {
+        "sources" "slark"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "life_stealer_rage"
+    {
+        "sources" "life_stealer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "spirit_breaker_horde_greater_bash"
+    {
+        "sources" "spirit_breaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "broodmother_spin_web"
+    {
+        "sources" "broodmother"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "warlock_rain_of_chaos"
+    {
+        "sources" "warlock"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "shadow_demon_shadow_poison"
+    {
+        "sources" "shadow_demon"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "kobold_disarm"
+    {
+        "sources" "npc_dota_neutral_kobold_tunneler;npc_dota_neutral_kobold_tunneler_gold"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "ursa_earthshock"
+    {
+        "sources" "ursa"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "abaddon_death_coil"
+    {
+        "sources" "abaddon"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "wisp_overcharge"
+    {
+        "sources" "wisp"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "marci_bodyguard"
+    {
+        "sources" "marci"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "faceless_void_time_walk"
+    {
+        "sources" "faceless_void"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "tidehunter_kraken_shell"
+    {
+        "sources" "tidehunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "hoodwink_horde_sharpshooter"
+    {
+        "sources" "hoodwink"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "kez_echo_slash"
+    {
+        "sources" "kez"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "bounty_hunter_horde_jinada"
+    {
+        "sources" "bounty_hunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "jakiro_macropyre"
+    {
+        "sources" "jakiro"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "phantom_assassin_horde_fan_of_knives"
+    {
+        "sources" "phantom_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "pudge_rot"
+    {
+        "sources" "pudge"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "undying_bite"
+    {
+        "sources" "undying"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "naga_siren_ensnare"
+    {
+        "sources" "naga_siren"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "shadow_shaman_mass_serpent_ward"
+    {
+        "sources" "shadow_shaman"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "1"
+    }
+    "primal_beast_onslaught"
+    {
+        "sources" "primal_beast"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "chaos_knight_chaos_bolt"
+    {
+        "sources" "chaos_knight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "puck_waning_rift"
+    {
+        "sources" "puck"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "beastmaster_summon_razorback"
+    {
+        "sources" "beastmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "1"
+    }
+    "skywrath_mage_concussive_shot_lua"
+    {
+        "sources" "skywrath_mage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "phantom_assassin_phantom_strike"
+    {
+        "sources" "phantom_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "bristleback_prickly"
+    {
+        "sources" "bristleback"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "furion_sprout"
+    {
+        "sources" "furion"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "nevermore_shadowraze3"
+    {
+        "sources" "nevermore"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "necrolyte_heartstopper_aura"
+    {
+        "sources" "necrolyte"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "grimstroke_ink_creature"
+    {
+        "sources" "grimstroke"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "windrunner_shackleshot"
+    {
+        "sources" "windrunner"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "leshrac_split_earth"
+    {
+        "sources" "leshrac"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "1"
+    }
+    "undying_soul_rip"
+    {
+        "sources" "undying"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "mars_bulwark"
+    {
+        "sources" "mars"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "arc_warden_flux"
+    {
+        "sources" "arc_warden"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "centaur_horde_double_edge"
+    {
+        "sources" "centaur"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "sandking_epicenter"
+    {
+        "sources" "sand_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "gyrocopter_call_down"
+    {
+        "sources" "gyrocopter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "windrunner_powershot"
+    {
+        "sources" "windrunner"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "spirit_breaker_planar_pocket"
+    {
+        "sources" "spirit_breaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "razor_storm_surge"
+    {
+        "sources" "razor"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "giant_wolf_intimidate"
+    {
+        "sources" "npc_dota_neutral_giant_wolf"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "naga_siren_horde_ensnare"
+    {
+        "sources" "naga_siren"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "chaos_knight_phantasm"
+    {
+        "sources" "chaos_knight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "clinkz_searing_arrows"
+    {
+        "sources" "clinkz"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "furion_curse_of_the_forest"
+    {
+        "sources" "furion"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "riki_backstab"
+    {
+        "sources" "riki"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "sniper_assassinate"
+    {
+        "sources" "sniper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "enchantress_enchant"
+    {
+        "sources" "enchantress"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "grimstroke_horde_spirit_walk"
+    {
+        "sources" "grimstroke"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "bloodseeker_blood_bath"
+    {
+        "sources" "bloodseeker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "zuus_heavenly_jump"
+    {
+        "sources" "zuus"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "doom_bringer_doom"
+    {
+        "sources" "doom_bringer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "beastmaster_primal_roar"
+    {
+        "sources" "beastmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "keeper_of_the_light_spirit_form"
+    {
+        "sources" "keeper_of_the_light"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "antimage_mana_break"
+    {
+        "sources" "antimage"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "ringmaster_spotlight"
+    {
+        "sources" "ringmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "clinkz_wind_walk"
+    {
+        "sources" "clinkz"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "pugna_horde_nether_ward"
+    {
+        "sources" "pugna"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "spectre_dispersion"
+    {
+        "sources" "spectre"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "slark_saltwater_shiv"
+    {
+        "sources" "slark"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "wisp_tether"
+    {
+        "sources" "wisp"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "storm_spirit_electric_vortex"
+    {
+        "sources" "storm_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "centaur_return"
+    {
+        "sources" "centaur"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "pangolier_swashbuckle"
+    {
+        "sources" "pangolier"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "dawnbreaker_fire_wreath"
+    {
+        "sources" "dawnbreaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "ursa_fury_swipes"
+    {
+        "sources" "ursa"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "rubick_arcane_supremacy"
+    {
+        "sources" "rubick"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "templar_assassin_psionic_trap"
+    {
+        "sources" "templar_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "centaur_work_horse"
+    {
+        "sources" "centaur"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "abaddon_horde_death_coil"
+    {
+        "sources" "abaddon"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "disruptor_horde_glimpse"
+    {
+        "sources" "disruptor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ancient_rock_golem_weakening_aura"
+    {
+        "sources" "npc_dota_neutral_rock_golem"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "lina_horde_light_strike_array"
+    {
+        "sources" "lina"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "radigull_eggstremism"
+    {
+        "sources" "npc_dota_neutral_radigull"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "brewmaster_liquid_courage"
+    {
+        "sources" "brewmaster"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "shadow_shaman_fowl_play"
+    {
+        "sources" "shadow_shaman"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "treant_leech_seed"
+    {
+        "sources" "treant"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "snapfire_spit_creep"
+    {
+        "sources" "snapfire"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lycan_howl"
+    {
+        "sources" "lycan"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "puck_phase_shift"
+    {
+        "sources" "puck"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "oracle_rain_of_destiny"
+    {
+        "sources" "oracle"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dawnbreaker_luminosity"
+    {
+        "sources" "dawnbreaker"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "faceless_void_time_lock"
+    {
+        "sources" "faceless_void"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "riki_blink_strike"
+    {
+        "sources" "riki"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "mirana_leap"
+    {
+        "sources" "mirana"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "gyrocopter_flak_cannon"
+    {
+        "sources" "gyrocopter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "venomancer_snakebite"
+    {
+        "sources" "venomancer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "huskar_burning_spear"
+    {
+        "sources" "huskar"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "slardar_sprint"
+    {
+        "sources" "slardar"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "alpha_wolf_critical_strike"
+    {
+        "sources" "npc_dota_neutral_alpha_wolf;npc_dota_neutral_alpha_wolf_gold"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "pangolier_horde_lucky_shot"
+    {
+        "sources" "pangolier"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "lina_flame_cloak"
+    {
+        "sources" "lina"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "antimage_mana_void"
+    {
+        "sources" "antimage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "phoenix_fire_spirits"
+    {
+        "sources" "phoenix"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "vengefulspirit_horde_wave_of_terror"
+    {
+        "sources" "vengefulspirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "tidehunter_gush"
+    {
+        "sources" "tidehunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "kobold_taskmaster_speed_aura"
+    {
+        "sources" "npc_dota_neutral_kobold_taskmaster"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "disruptor_static_storm"
+    {
+        "sources" "disruptor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "kunkka_return_lua"
+    {
+        "sources" "kunkka"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "arc_warden_horde_flux"
+    {
+        "sources" "arc_warden"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "huskar_berserkers_blood"
+    {
+        "sources" "huskar"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "axe_horde_battle_rage"
+    {
+        "sources" "axe"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "neutral_gold_upgrade_ability"
+    {
+        "sources" "npc_dota_neutral_kobold_tunneler_gold;npc_dota_neutral_gnoll_assassin_gold;npc_dota_neutral_alpha_wolf_gold;npc_dota_neutral_mud_golem_gold;npc_dota_neutral_enraged_wildkin_gold;npc_dota_neutral_polar_furbolg_champion_gold"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "grimstroke_spirit_walk"
+    {
+        "sources" "grimstroke"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "templar_assassin_meld"
+    {
+        "sources" "templar_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "skywrath_mage_concussive_shot"
+    {
+        "sources" "skywrath_mage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "slark_horde_pounce"
+    {
+        "sources" "slark"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "techies_land_mines"
+    {
+        "sources" "techies"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "kunkka_x_marks_the_spot"
+    {
+        "sources" "kunkka"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "satyr_soulstealer_mana_burn"
+    {
+        "sources" "npc_dota_neutral_satyr_soulstealer"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "ogre_magi_fireblast"
+    {
+        "sources" "ogre_magi"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "sven_gods_strength"
+    {
+        "sources" "sven"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "forest_troll_high_priest_mana_aura"
+    {
+        "sources" "npc_dota_neutral_satyr_soulstealer"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "earthshaker_aftershock"
+    {
+        "sources" "earthshaker"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "elder_titan_echo_stomp"
+    {
+        "sources" "elder_titan"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "tidehunter_horde_kraken_shell"
+    {
+        "sources" "tidehunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "lion_horde_voodoo"
+    {
+        "sources" "lion_holdout"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "riki_horde_blink_strike"
+    {
+        "sources" "riki"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "enraged_wildkin_toughness_aura"
+    {
+        "sources" "npc_dota_neutral_enraged_wildkin;npc_dota_neutral_enraged_wildkin_gold"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "brewmaster_drunken_brawler"
+    {
+        "sources" "brewmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "harpy_scout_take_off"
+    {
+        "sources" "npc_dota_neutral_harpy_scout"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "nevermore_dark_lord"
+    {
+        "sources" "nevermore"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "treant_leech_seed_nb2017"
+    {
+        "sources" "treant"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "spirit_breaker_bulldoze"
+    {
+        "sources" "spirit_breaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "drow_ranger_marksmanship"
+    {
+        "sources" "drow_ranger"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "undying_decay"
+    {
+        "sources" "undying"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "zuus_lightning_hands"
+    {
+        "sources" "zuus"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dragon_knight_dragon_tail"
+    {
+        "sources" "dragon_knight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "mars_spear"
+    {
+        "sources" "mars"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "tusk_tag_team"
+    {
+        "sources" "tusk"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "axe_horde_counter_helix"
+    {
+        "sources" "axe"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "silencer_horde_global_silence"
+    {
+        "sources" "silencer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "treant_living_armor"
+    {
+        "sources" "treant"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "lich_frost_nova"
+    {
+        "sources" "lich"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "muerta_pierce_the_veil"
+    {
+        "sources" "muerta"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "visage_summon_familiars"
+    {
+        "sources" "visage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "1"
+    }
+    "magnataur_empower"
+    {
+        "sources" "magnataur"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "disruptor_glimpse"
+    {
+        "sources" "disruptor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dazzle_shallow_grave"
+    {
+        "sources" "dazzle"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "shredder_whirling_death"
+    {
+        "sources" "shredder"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "enchantress_impetus"
+    {
+        "sources" "enchantress"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "night_stalker_void"
+    {
+        "sources" "night_stalker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dark_willow_bedlam"
+    {
+        "sources" "dark_willow"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "forest_troll_high_priest_heal_amp_aura"
+    {
+        "sources" "npc_dota_neutral_forest_troll_high_priest"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "spectre_horde_haunt"
+    {
+        "sources" "spectre_holdout"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "enchantress_horde_impetus"
+    {
+        "sources" "enchantress"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "bounty_hunter_horde_shuriken_toss"
+    {
+        "sources" "bounty_hunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "phantom_lancer_spirit_lance"
+    {
+        "sources" "phantom_lancer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dazzle_nothl_projection"
+    {
+        "sources" "dazzle"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "faceless_void_time_dilation"
+    {
+        "sources" "faceless_void"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "windrunner_focusfire_cooldown_talent"
+    {
+        "sources" "windrunner"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "techies_sticky_bomb"
+    {
+        "sources" "techies"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dark_seer_surge"
+    {
+        "sources" "dark_seer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "silencer_horde_brain_drain"
+    {
+        "sources" "silencer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "clinkz_strafe"
+    {
+        "sources" "clinkz"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "wisp_spirits"
+    {
+        "sources" "wisp"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "antimage_blink"
+    {
+        "sources" "antimage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "vengefulspirit_wave_of_terror"
+    {
+        "sources" "vengefulspirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "void_spirit_dissimilate"
+    {
+        "sources" "void_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "leshrac_lightning_storm"
+    {
+        "sources" "leshrac"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "kez_kazurai_katana"
+    {
+        "sources" "kez"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "frostbitten_golem_time_warp_aura"
+    {
+        "sources" "npc_dota_neutral_frostbitten_golem"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "void_spirit_resonant_pulse_lua"
+    {
+        "sources" "void_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "eimermole_miners_slam"
+    {
+        "sources" "npc_dota_neutral_eimermole_foreman"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "earth_spirit_boulder_smash"
+    {
+        "sources" "earth_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "rubick_spell_steal"
+    {
+        "sources" "rubick"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "techies_reactive_tazer"
+    {
+        "sources" "techies"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "phantom_lancer_juxtapose"
+    {
+        "sources" "phantom_lancer"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "earthshaker_enchant_totem"
+    {
+        "sources" "earthshaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "primal_beast_horde_uproar"
+    {
+        "sources" "primal_beast"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "muerta_the_calling"
+    {
+        "sources" "muerta"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "centaur_khan_endurance_aura"
+    {
+        "sources" "npc_dota_neutral_polar_furbolg_champion;npc_dota_neutral_polar_furbolg_champion_gold"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "mars_horde_spear"
+    {
+        "sources" "mars"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "skeleton_king_hellfire_blast"
+    {
+        "sources" "skeleton_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "1"
+    }
+    "rattletrap_hookshot"
+    {
+        "sources" "rattletrap"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "big_thunder_lizard_wardrums_aura"
+    {
+        "sources" "npc_dota_neutral_small_thunder_lizard"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "nevermore_shadowraze2"
+    {
+        "sources" "nevermore"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "morphling_replicate"
+    {
+        "sources" "morphling"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "tusk_walrus_punch"
+    {
+        "sources" "tusk"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "morphling_waveform"
+    {
+        "sources" "morphling"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dark_troll_warlord_raise_dead"
+    {
+        "sources" "npc_dota_neutral_dark_troll_warlord"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "dark_willow_pixie_dust"
+    {
+        "sources" "dark_willow"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "ancient_apparition_horde_cold_feet"
+    {
+        "sources" "ancient_apparition"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "pudge_meat_hook"
+    {
+        "sources" "pudge"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "furbolg_enrage_damage"
+    {
+        "sources" "npc_dota_neutral_polar_furbolg_ursa_warrior"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "axe_battle_hunger"
+    {
+        "sources" "axe"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "dark_willow_cursed_crown"
+    {
+        "sources" "dark_willow"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "kunkka_x_marks_the_spot_lua"
+    {
+        "sources" "kunkka"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "sven_horde_storm_bolt"
+    {
+        "sources" "sven"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "largo_catchy_lick"
+    {
+        "sources" "largo"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "puck_puckish"
+    {
+        "sources" "puck"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "legion_commander_horde_duel"
+    {
+        "sources" "legion_commander"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ogre_magi_multicast"
+    {
+        "sources" "ogre_magi"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "earthshaker_echo_slam"
+    {
+        "sources" "earthshaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lone_druid_savage_roar"
+    {
+        "sources" "lone_druid"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "jakiro_ice_path"
+    {
+        "sources" "jakiro"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "alchemist_horde_unstable_concoction"
+    {
+        "sources" "alchemist"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "spectre_haunt"
+    {
+        "sources" "spectre"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "axe_counter_helix"
+    {
+        "sources" "axe"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "centaur_khan_war_stomp"
+    {
+        "sources" "npc_dota_neutral_centaur_khan"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "oracle_false_promise"
+    {
+        "sources" "oracle"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "spirit_breaker_horde_bulldoze_talent"
+    {
+        "sources" "spirit_breaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "viper_predator"
+    {
+        "sources" "viper"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "bane_nightmare"
+    {
+        "sources" "bane"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "primal_beast_trample"
+    {
+        "sources" "primal_beast"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "keeper_of_the_light_illuminate"
+    {
+        "sources" "keeper_of_the_light"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "phantom_assassin_horde_stifling_dagger"
+    {
+        "sources" "phantom_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "huskar_horde_burning_spear"
+    {
+        "sources" "huskar"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "death_prophet_silence_datadriven"
+    {
+        "sources" "death_prophet"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "marci_unleash"
+    {
+        "sources" "marci"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "monkey_king_wukongs_command"
+    {
+        "sources" "monkey_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "pugna_nether_blast"
+    {
+        "sources" "pugna"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "bex_cosmic_horrors"
+    {
+        "sources" "bex"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "shadow_shaman_ether_shock"
+    {
+        "sources" "shadow_shaman"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "shadow_shaman_horde_shackles"
+    {
+        "sources" "shadow_shaman_holdout"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "nyx_assassin_horde_spiked_carapace"
+    {
+        "sources" "nyx_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "terrorblade_zeal_datadriven"
+    {
+        "sources" "terrorblade"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "razor_static_link"
+    {
+        "sources" "razor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "enigma_black_hole"
+    {
+        "sources" "enigma"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "primal_beast_uproar"
+    {
+        "sources" "primal_beast"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "oracle_diviners_deck"
+    {
+        "sources" "oracle"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "vengefulspirit_magic_missile"
+    {
+        "sources" "vengefulspirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "tinker_deploy_turrets"
+    {
+        "sources" "tinker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "satyr_hellcaller_shockwave"
+    {
+        "sources" "npc_dota_neutral_satyr_hellcaller"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "sniper_concussive_grenade"
+    {
+        "sources" "sniper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "axe_horde_culling_blade"
+    {
+        "sources" "axe"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "morphling_horde_adaptive_strike_agi"
+    {
+        "sources" "morphling"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "nevermore_horde_dark_lord"
+    {
+        "sources" "nevermore"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "largo_frogstomp"
+    {
+        "sources" "largo"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "viper_poison_attack"
+    {
+        "sources" "viper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "broodmother_incapacitating_bite"
+    {
+        "sources" "broodmother"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "chen_zealot"
+    {
+        "sources" "chen"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "death_prophet_spirit_siphon"
+    {
+        "sources" "death_prophet"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "riki_smoke_screen"
+    {
+        "sources" "riki"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "chaos_knight_chaos_strike"
+    {
+        "sources" "chaos_knight"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "bex_howling_mass"
+    {
+        "sources" "bex"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "nyx_assassin_spiked_carapace"
+    {
+        "sources" "nyx_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "drow_ranger_glacier"
+    {
+        "sources" "drow_ranger"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "venomancer_noxious_plague"
+    {
+        "sources" "venomancer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "storm_spirit_ball_lightning"
+    {
+        "sources" "storm_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lycan_shapeshift"
+    {
+        "sources" "lycan"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "weaver_time_lapse"
+    {
+        "sources" "weaver"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "juggernaut_blade_dance"
+    {
+        "sources" "juggernaut"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "shadow_demon_demonic_purge"
+    {
+        "sources" "shadow_demon"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "abyssal_underlord_dark_portal"
+    {
+        "sources" "abyssal_underlord"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "pugna_life_drain"
+    {
+        "sources" "pugna"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lina_light_strike_array"
+    {
+        "sources" "lina"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "skeleton_king_reincarnation"
+    {
+        "sources" "skeleton_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "abaddon_aphotic_shield"
+    {
+        "sources" "abaddon"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "satyr_hellcaller_unholy_aura"
+    {
+        "sources" "npc_dota_neutral_satyr_hellcaller"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "dazzle_shadow_wave"
+    {
+        "sources" "dazzle"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "riki_tricks_of_the_trade"
+    {
+        "sources" "riki"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "tiny_avalanche"
+    {
+        "sources" "tiny"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "skeleton_king_bone_guard"
+    {
+        "sources" "skeleton_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "1"
+    }
+    "viper_nethertoxin"
+    {
+        "sources" "viper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "omniknight_purification"
+    {
+        "sources" "omniknight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "furion_wrath_of_nature"
+    {
+        "sources" "furion"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "undying_tombstone"
+    {
+        "sources" "undying"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "1"
+    }
+    "vengefulspirit_nether_swap"
+    {
+        "sources" "vengefulspirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "necrolyte_death_pulse"
+    {
+        "sources" "necrolyte"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "skywrath_mage_ancient_seal"
+    {
+        "sources" "skywrath_mage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ancient_apparition_horde_ice_blast"
+    {
+        "sources" "ancient_apparition"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "meepo_horde_earthbind"
+    {
+        "sources" "meepo"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "invoker_quas"
+    {
+        "sources" "invoker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "invoker_exort"
+    {
+        "sources" "invoker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "batrider_firefly"
+    {
+        "sources" "batrider"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "phoenix_icarus_dive"
+    {
+        "sources" "phoenix"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "broodmother_spawn_spiderlings"
+    {
+        "sources" "broodmother"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "1"
+    }
+    "abaddon_frostmourne"
+    {
+        "sources" "abaddon"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "warpine_raider_seed_shot"
+    {
+        "sources" "npc_dota_neutral_warpine_raider;npc_dota_neutral_odobenus_frostmage"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dawnbreaker_celestial_hammer"
+    {
+        "sources" "dawnbreaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "bounty_hunter_track"
+    {
+        "sources" "bounty_hunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "dark_troll_warlord_ensnare"
+    {
+        "sources" "npc_dota_neutral_dark_troll"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "enchantress_natures_attendants"
+    {
+        "sources" "enchantress"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "enraged_wildkin_hurricane"
+    {
+        "sources" "npc_dota_neutral_enraged_wildkin;npc_dota_neutral_enraged_wildkin_gold"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "frogmen_arm_of_the_deep"
+    {
+        "sources" "npc_dota_neutral_froglet"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "kunkka_torrent"
+    {
+        "sources" "kunkka"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "obsidian_destroyer_astral_imprisonment"
+    {
+        "sources" "obsidian_destroyer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "phoenix_supernova"
+    {
+        "sources" "phoenix"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "chen_holy_persuasion"
+    {
+        "sources" "chen"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "phantom_assassin_coup_de_grace"
+    {
+        "sources" "phantom_assassin"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "bloodseeker_bloodrage"
+    {
+        "sources" "bloodseeker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "invoker_wex"
+    {
+        "sources" "invoker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "weaver_geminate_attack"
+    {
+        "sources" "weaver"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "bristleback_quill_spray"
+    {
+        "sources" "bristleback"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "drow_ranger_multishot"
+    {
+        "sources" "drow_ranger"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "grimstroke_horde_soul_chain"
+    {
+        "sources" "grimstroke"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "pangolier_shield_crash_lua"
+    {
+        "sources" "pangolier"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "batrider_flamebreak"
+    {
+        "sources" "batrider"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "doom_bringer_devour"
+    {
+        "sources" "doom_bringer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "mirana_horde_invis"
+    {
+        "sources" "mirana"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "obsidian_destroyer_sanity_eclipse"
+    {
+        "sources" "obsidian_destroyer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "techies_horde_suicide"
+    {
+        "sources" "techies"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "viper_corrosive_skin"
+    {
+        "sources" "viper"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "beastmaster_wild_axes"
+    {
+        "sources" "beastmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "bex_eldritch_grasp"
+    {
+        "sources" "bex"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "drow_ranger_wave_of_silence"
+    {
+        "sources" "drow_ranger"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "mirana_starfall"
+    {
+        "sources" "mirana"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "tidehunter_horde_blubber"
+    {
+        "sources" "tidehunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "nyx_assassin_vendetta"
+    {
+        "sources" "nyx_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "night_stalker_crippling_fear"
+    {
+        "sources" "night_stalker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "pudge_flesh_heap"
+    {
+        "sources" "pudge"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "pangolier_lucky_shot"
+    {
+        "sources" "pangolier"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "hoodwink_acorn_shot"
+    {
+        "sources" "hoodwink"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "bristleback_bristleback"
+    {
+        "sources" "bristleback"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "juggernaut_healing_ward"
+    {
+        "sources" "juggernaut"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ancient_apparition_cold_feet"
+    {
+        "sources" "ancient_apparition"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "morphling_morph_agi"
+    {
+        "sources" "morphling"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "drow_ranger_frost_arrows"
+    {
+        "sources" "drow_ranger"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "warlock_upheaval"
+    {
+        "sources" "warlock"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "silencer_curse_of_the_silent"
+    {
+        "sources" "silencer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "monkey_king_boundless_strike"
+    {
+        "sources" "monkey_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "bounty_hunter_horde_big_game_hunter"
+    {
+        "sources" "bounty_hunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "sniper_shrapnel"
+    {
+        "sources" "sniper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "pudge_horde_meat_hook"
+    {
+        "sources" "pudge"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "sniper_take_aim"
+    {
+        "sources" "sniper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "bounty_hunter_big_game_hunter"
+    {
+        "sources" "bounty_hunter"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "templar_assassin_refraction"
+    {
+        "sources" "templar_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "ringmaster_tame_the_beasts"
+    {
+        "sources" "ringmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "ursa_overpower"
+    {
+        "sources" "ursa"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "vengefulspirit_command_aura"
+    {
+        "sources" "vengefulspirit"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "brewmaster_primal_split"
+    {
+        "sources" "brewmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "magnataur_shockwave"
+    {
+        "sources" "magnataur"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "night_stalker_horde_void"
+    {
+        "sources" "night_stalker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "faceless_void_horde_time_walk_reverse"
+    {
+        "sources" "faceless_void"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "legion_commander_horde_overwhelming_odds"
+    {
+        "sources" "legion_commander"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "snapfire_scatterblast"
+    {
+        "sources" "snapfire"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "life_stealer_infest"
+    {
+        "sources" "life_stealer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "visage_soul_assumption"
+    {
+        "sources" "visage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "terrorblade_sunder"
+    {
+        "sources" "terrorblade"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "tinker_march_of_the_machines"
+    {
+        "sources" "tinker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "slardar_amplify_damage"
+    {
+        "sources" "slardar"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "muerta_dead_shot"
+    {
+        "sources" "muerta"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "bane_enfeeble"
+    {
+        "sources" "bane"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "polar_furbolg_ursa_warrior_thunder_clap"
+    {
+        "sources" "npc_dota_neutral_polar_furbolg_ursa_warrior"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dark_seer_ion_shell"
+    {
+        "sources" "dark_seer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "oracle_fortunes_end"
+    {
+        "sources" "oracle"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "spawnlord_master_freeze"
+    {
+        "sources" "npc_dota_neutral_prowler_shaman"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "1"
+    }
+    "ancient_apparition_ice_blast"
+    {
+        "sources" "ancient_apparition"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "visage_horde_gravekeepers_cloak"
+    {
+        "sources" "visage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "viper_horde_poison_attack"
+    {
+        "sources" "viper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "terrorblade_dark_unity"
+    {
+        "sources" "terrorblade"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "dark_seer_wall_of_replica_nb2017"
+    {
+        "sources" "dark_seer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "spirit_breaker_nether_strike"
+    {
+        "sources" "spirit_breaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "bloodseeker_rupture"
+    {
+        "sources" "bloodseeker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "bristleback_viscous_nasal_goo"
+    {
+        "sources" "bristleback"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "legion_commander_moment_of_courage"
+    {
+        "sources" "legion_commander"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "lone_druid_spirit_bear"
+    {
+        "sources" "lone_druid"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "spectre_spectral_dagger"
+    {
+        "sources" "spectre"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "jakiro_liquid_ice"
+    {
+        "sources" "jakiro"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "frogmen_water_bubble_medium"
+    {
+        "sources" "npc_dota_neutral_grown_frog_mage"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "bloodseeker_horde_bloodrage"
+    {
+        "sources" "bloodseeker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "rattletrap_armor_power"
+    {
+        "sources" "rattletrap"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "sniper_assassinate_dm2017"
+    {
+        "sources" "sniper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "night_stalker_midnight_feast"
+    {
+        "sources" "night_stalker"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "leshrac_pulse_nova"
+    {
+        "sources" "leshrac"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "mudgolem_cloak_aura"
+    {
+        "sources" "npc_dota_neutral_centaur_outrunner"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "terrorblade_metamorphosis"
+    {
+        "sources" "terrorblade"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "snapfire_mortimer_kisses"
+    {
+        "sources" "snapfire"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "chaos_knight_reality_rift"
+    {
+        "sources" "chaos_knight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ogre_bruiser_ogre_smash"
+    {
+        "sources" "npc_dota_neutral_ogre_mauler"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "centaur_hoof_stomp"
+    {
+        "sources" "centaur"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "sven_storm_bolt"
+    {
+        "sources" "sven"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "slardar_bash"
+    {
+        "sources" "slardar"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "silencer_glaives_of_wisdom"
+    {
+        "sources" "silencer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "kez_switch_weapons"
+    {
+        "sources" "kez"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "rattletrap_rocket_flare"
+    {
+        "sources" "rattletrap"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "nevermore_requiem"
+    {
+        "sources" "nevermore"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "earth_spirit_geomagnetic_grip"
+    {
+        "sources" "earth_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "witch_doctor_horde_paralyzing_cask"
+    {
+        "sources" "witch_doctor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "life_stealer_open_wounds"
+    {
+        "sources" "life_stealer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "vengefulspirit_horde_magic_missile"
+    {
+        "sources" "vengefulspirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "phantom_lancer_phantom_edge"
+    {
+        "sources" "phantom_lancer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "mirana_arrow"
+    {
+        "sources" "mirana"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "terrorblade_conjure_image"
+    {
+        "sources" "terrorblade"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "lion_finger_of_death"
+    {
+        "sources" "lion"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "nevermore_frenzy"
+    {
+        "sources" "nevermore"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "shadow_demon_disseminate"
+    {
+        "sources" "shadow_demon"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "monkey_king_jingu_mastery"
+    {
+        "sources" "monkey_king"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "bane_horde_enfeeble"
+    {
+        "sources" "bane"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ogre_magi_frost_armor"
+    {
+        "sources" "npc_dota_neutral_ogre_magi"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "phantom_lancer_doppelwalk"
+    {
+        "sources" "phantom_lancer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "keeper_of_the_light_chakra_magic"
+    {
+        "sources" "keeper_of_the_light"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "pangolier_gyroshell"
+    {
+        "sources" "pangolier"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "witch_doctor_death_ward"
+    {
+        "sources" "witch_doctor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "1"
+    }
+    "spectre_shadow_step"
+    {
+        "sources" "spectre"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "snapfire_horde_buckshot"
+    {
+        "sources" "snapfire"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "legion_commander_overwhelming_odds"
+    {
+        "sources" "legion_commander"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "night_stalker_darkness"
+    {
+        "sources" "night_stalker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "ancient_apparition_horde_chilling_touch"
+    {
+        "sources" "ancient_apparition"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "troll_warlord_berserkers_rage"
+    {
+        "sources" "troll_warlord"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "earthshaker_fissure"
+    {
+        "sources" "earthshaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "obsidian_destroyer_horde_arcane_orb"
+    {
+        "sources" "obsidian_destroyer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "viper_viper_strike"
+    {
+        "sources" "viper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "obsidian_destroyer_horde_astral_imprisonment"
+    {
+        "sources" "obsidian_destroyer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "gyrocopter_rocket_barrage"
+    {
+        "sources" "gyrocopter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "mud_golem_hurl_boulder"
+    {
+        "sources" "npc_dota_neutral_mud_golem_split;npc_dota_neutral_mud_golem_split_doom"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lich_chain_frost"
+    {
+        "sources" "lich"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "big_thunder_lizard_slam"
+    {
+        "sources" "npc_dota_neutral_big_thunder_lizard"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "sven_great_cleave"
+    {
+        "sources" "sven"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "lich_sinister_gaze"
+    {
+        "sources" "lich"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "bane_brain_sap"
+    {
+        "sources" "bane"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "frogmen_riverborn_aura"
+    {
+        "sources" "npc_dota_neutral_tadpole;npc_dota_neutral_froglet;npc_dota_neutral_grown_frog;npc_dota_neutral_ancient_frog;npc_dota_neutral_froglet_mage;npc_dota_neutral_grown_frog_mage;npc_dota_neutral_ancient_frog_mage"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "hoodwink_horde_sharpshooter_release"
+    {
+        "sources" "hoodwink"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "bloodseeker_horde_blood_mist"
+    {
+        "sources" "bloodseeker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "silencer_horde_glaives_of_wisdom"
+    {
+        "sources" "silencer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "vengefulspirit_horde_nether_swap"
+    {
+        "sources" "vengefulspirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "abyssal_underlord_pit_of_malice"
+    {
+        "sources" "abyssal_underlord"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "eimermole_miners_aura"
+    {
+        "sources" "npc_dota_neutral_eimermole"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "furion_teleportation"
+    {
+        "sources" "furion"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "doom_bringer_infernal_blade"
+    {
+        "sources" "doom_bringer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "windrunner_windrun"
+    {
+        "sources" "windrunner"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "primal_beast_colossal"
+    {
+        "sources" "primal_beast"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "skywrath_mage_horde_arcane_bolt"
+    {
+        "sources" "skywrath_mage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "muerta_spectral_slug"
+    {
+        "sources" "muerta"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "harpy_storm_chain_lightning"
+    {
+        "sources" "npc_dota_neutral_harpy_storm"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "crystal_maiden_freezing_field"
+    {
+        "sources" "crystal_maiden"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "mars_arena_of_blood"
+    {
+        "sources" "mars"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "largo_amphibian_rhapsody"
+    {
+        "sources" "largo"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "undying_ceaseless_dirge"
+    {
+        "sources" "undying"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "razor_eye_of_the_storm"
+    {
+        "sources" "razor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "luna_lucent_beam"
+    {
+        "sources" "luna"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "juggernaut_bladeform"
+    {
+        "sources" "juggernaut"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "zuus_horde_heavenly_jump"
+    {
+        "sources" "zuus"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "weaver_shukuchi"
+    {
+        "sources" "weaver"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "alchemist_chemical_rage"
+    {
+        "sources" "alchemist"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "rubick_fade_bolt"
+    {
+        "sources" "rubick"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "earth_spirit_rolling_boulder"
+    {
+        "sources" "earth_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "tidehunter_dead_in_the_water"
+    {
+        "sources" "tidehunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "furion_force_of_nature"
+    {
+        "sources" "furion"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "abyssal_underlord_atrophy_aura"
+    {
+        "sources" "abyssal_underlord"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "lone_druid_entangle"
+    {
+        "sources" "lone_druid"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "queenofpain_scream_of_pain"
+    {
+        "sources" "queenofpain"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "juggernaut_blade_fury"
+    {
+        "sources" "juggernaut"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "snapfire_lil_shredder"
+    {
+        "sources" "snapfire"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "lina_laguna_blade"
+    {
+        "sources" "lina"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "spirit_breaker_horde_charge_of_darkness"
+    {
+        "sources" "spirit_breaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "witch_doctor_horde_voodoo_switcheroo"
+    {
+        "sources" "witch_doctor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "obsidian_destroyer_horde_sanity_eclipse"
+    {
+        "sources" "obsidian_destroyer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "storm_spirit_overload"
+    {
+        "sources" "storm_spirit"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "queenofpain_blink"
+    {
+        "sources" "queenofpain"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "centaur_horsepower"
+    {
+        "sources" "centaur"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "meepo_divided_we_stand"
+    {
+        "sources" "meepo"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "1"
+    }
+    "death_prophet_exorcism"
+    {
+        "sources" "death_prophet"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "elder_titan_earth_splitter"
+    {
+        "sources" "elder_titan"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "1"
+    }
+    "viper_horde_viper_strike"
+    {
+        "sources" "viper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "enchantress_untouchable"
+    {
+        "sources" "enchantress"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "silencer_global_silence"
+    {
+        "sources" "silencer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "slardar_slithereen_crush"
+    {
+        "sources" "slardar"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "wisp_relocate"
+    {
+        "sources" "wisp"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ogre_seal_pup_disapproval_aura"
+    {
+        "sources" "npc_dota_neutral_ogre_seal_pup"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "ogre_magi_bloodlust"
+    {
+        "sources" "ogre_magi"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "pangolier_shield_crash"
+    {
+        "sources" "pangolier"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "shadow_shaman_shackles"
+    {
+        "sources" "shadow_shaman"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "jakiro_liquid_fire"
+    {
+        "sources" "jakiro"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "clinkz_burning_barrage"
+    {
+        "sources" "clinkz"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "sven_warcry"
+    {
+        "sources" "sven"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "troll_warlord_switch_stance"
+    {
+        "sources" "troll_warlord"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "tidehunter_anchor_smash"
+    {
+        "sources" "tidehunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "axe_berserkers_call"
+    {
+        "sources" "axe"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "tusk_ice_shards"
+    {
+        "sources" "tusk"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "death_prophet_carrion_swarm"
+    {
+        "sources" "death_prophet"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "alchemist_acid_spray"
+    {
+        "sources" "alchemist"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "batrider_smoldering_resin"
+    {
+        "sources" "batrider"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "tusk_snowball"
+    {
+        "sources" "tusk"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dark_willow_terrorize"
+    {
+        "sources" "dark_willow"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "gyrocopter_homing_missile"
+    {
+        "sources" "gyrocopter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "jakiro_dual_breath"
+    {
+        "sources" "jakiro"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "rattletrap_horde_battery_assault"
+    {
+        "sources" "rattletrap"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "hoodwink_scurry"
+    {
+        "sources" "hoodwink"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "clinkz_death_pact"
+    {
+        "sources" "clinkz"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "leshrac_defilement"
+    {
+        "sources" "leshrac"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "naga_siren_rip_tide"
+    {
+        "sources" "naga_siren"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "alpha_wolf_command_aura"
+    {
+        "sources" "npc_dota_neutral_alpha_wolf;npc_dota_neutral_alpha_wolf_gold"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "sandking_sand_storm"
+    {
+        "sources" "sand_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dark_willow_shadow_realm"
+    {
+        "sources" "dark_willow"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "frogmen_tendrils_of_the_deep"
+    {
+        "sources" "npc_dota_neutral_grown_frog"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "tusk_drinking_buddies"
+    {
+        "sources" "tusk"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "mars_gods_rebuke"
+    {
+        "sources" "mars"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "morphling_horde_replicate"
+    {
+        "sources" "morphling"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "gnoll_assassin_envenomed_weapon"
+    {
+        "sources" "npc_dota_neutral_gnoll_assassin;npc_dota_neutral_gnoll_assassin_gold"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "zuus_lightning_bolt"
+    {
+        "sources" "zuus"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "legion_commander_press_the_attack"
+    {
+        "sources" "legion_commander"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ember_spirit_fire_remnant"
+    {
+        "sources" "ember_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "tinker_eureka"
+    {
+        "sources" "tinker"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "brewmaster_cinder_brew"
+    {
+        "sources" "brewmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "mirana_horde_arrow"
+    {
+        "sources" "mirana"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "phantom_assassin_stifling_dagger"
+    {
+        "sources" "phantom_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "sniper_horde_headshot"
+    {
+        "sources" "sniper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "slardar_horde_bash"
+    {
+        "sources" "slardar"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "marci_grapple"
+    {
+        "sources" "marci"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "satyr_trickster_purge"
+    {
+        "sources" "npc_dota_neutral_satyr_trickster"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "ringmaster_the_box"
+    {
+        "sources" "ringmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "meepo_poof"
+    {
+        "sources" "meepo"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "ringmaster_horde_impalement"
+    {
+        "sources" "ringmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "chen_divine_favor"
+    {
+        "sources" "chen"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ghost_frost_attack"
+    {
+        "sources" "npc_dota_neutral_ghost"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "axe_culling_blade"
+    {
+        "sources" "axe"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "treant_great_protector"
+    {
+        "sources" "treant"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "lina_fiery_soul"
+    {
+        "sources" "lina"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "lion_mana_drain"
+    {
+        "sources" "lion"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "spawnlord_aura"
+    {
+        "sources" "npc_dota_neutral_prowler_acolyte"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "1"
+    }
+    "dazzle_poison_touch"
+    {
+        "sources" "dazzle"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "beastmaster_summon_thunderhide"
+    {
+        "sources" "beastmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "enchantress_little_friends"
+    {
+        "sources" "enchantress"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "kobold_tunneler_prospecting"
+    {
+        "sources" "npc_dota_neutral_kobold"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "faceless_void_horde_time_lock"
+    {
+        "sources" "faceless_void"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "nyx_assassin_horde_mind_flare"
+    {
+        "sources" "nyx_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "skywrath_mage_arcane_bolt"
+    {
+        "sources" "skywrath_mage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "ogre_seal_flop"
+    {
+        "sources" "npc_dota_neutral_ogre_seal"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "terrorblade_terror_wave"
+    {
+        "sources" "terrorblade"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "luna_eclipse"
+    {
+        "sources" "luna"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "naga_siren_mirror_image"
+    {
+        "sources" "naga_siren"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "huskar_blood_magic"
+    {
+        "sources" "huskar"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "troll_warlord_whirling_axes_melee"
+    {
+        "sources" "troll_warlord"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "keeper_of_the_light_blinding_light"
+    {
+        "sources" "keeper_of_the_light"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "zuus_arc_lightning"
+    {
+        "sources" "zuus"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "morphling_morph_str"
+    {
+        "sources" "morphling"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "clinkz_burning_army"
+    {
+        "sources" "clinkz"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "grimstroke_soul_chain"
+    {
+        "sources" "grimstroke"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "marci_companion_run"
+    {
+        "sources" "marci"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "spirit_breaker_horde_nether_strike"
+    {
+        "sources" "spirit_breaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "enigma_demonic_conversion"
+    {
+        "sources" "enigma"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "antimage_horde_mana_break"
+    {
+        "sources" "antimage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "odobenus_blight"
+    {
+        "sources" "npc_dota_neutral_odobenus_footman"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "kez_raptor_dance"
+    {
+        "sources" "kez"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "witch_doctor_maledict"
+    {
+        "sources" "witch_doctor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "bloodseeker_blood_frenzy_lua"
+    {
+        "sources" "bloodseeker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ember_spirit_searing_chains"
+    {
+        "sources" "ember_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "chen_hand_of_god"
+    {
+        "sources" "chen"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "witch_doctor_gris_gris"
+    {
+        "sources" "witch_doctor"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "void_spirit_horde_aether_remnant"
+    {
+        "sources" "void_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "dark_seer_wall_of_replica"
+    {
+        "sources" "dark_seer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "treant_overgrowth"
+    {
+        "sources" "treant"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "black_dragon_fireball"
+    {
+        "sources" "npc_dota_neutral_black_dragon"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lina_horde_laguna_blade"
+    {
+        "sources" "lina"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "faceless_void_chronosphere"
+    {
+        "sources" "faceless_void"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "hoodwink_sharpshooter"
+    {
+        "sources" "hoodwink"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "gyrocopter_horde_rocket_barrage"
+    {
+        "sources" "gyrocopter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "pudge_horde_flesh_heap"
+    {
+        "sources" "pudge"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "omniknight_martyr"
+    {
+        "sources" "omniknight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "juggernaut_omni_slash"
+    {
+        "sources" "juggernaut"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "huskar_life_break_lua"
+    {
+        "sources" "huskar"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "spirit_breaker_charge_of_darkness"
+    {
+        "sources" "spirit_breaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "granite_golem_hp_aura"
+    {
+        "sources" "npc_dota_neutral_granite_golem"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "skeleton_king_mortal_strike"
+    {
+        "sources" "skeleton_king"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "1"
+    }
+    "witch_doctor_horde_death_ward"
+    {
+        "sources" "witch_doctor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "legion_commander_duel"
+    {
+        "sources" "legion_commander"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "batrider_sticky_napalm"
+    {
+        "sources" "batrider"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "storm_spirit_horde_galvanized"
+    {
+        "sources" "storm_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "storm_spirit_galvanized"
+    {
+        "sources" "storm_spirit"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "ursa_enrage"
+    {
+        "sources" "ursa"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "storm_spirit_static_remnant"
+    {
+        "sources" "storm_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "earthshaker_slugger"
+    {
+        "sources" "earthshaker"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "tiny_grow"
+    {
+        "sources" "tiny"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "void_spirit_aether_remnant"
+    {
+        "sources" "void_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "shadow_shaman_voodoo"
+    {
+        "sources" "shadow_shaman"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "obsidian_destroyer_objurgation"
+    {
+        "sources" "obsidian_destroyer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "monkey_king_tree_dance"
+    {
+        "sources" "monkey_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "slark_horde_essence_shift"
+    {
+        "sources" "slark"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "nyx_assassin_impale"
+    {
+        "sources" "nyx_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "naga_siren_song_of_the_siren"
+    {
+        "sources" "naga_siren"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "lion_voodoo"
+    {
+        "sources" "lion"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "troll_warlord_battle_trance"
+    {
+        "sources" "troll_warlord"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "witch_doctor_paralyzing_cask"
+    {
+        "sources" "witch_doctor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lina_horde_fiery_soul"
+    {
+        "sources" "lina"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "weaver_the_swarm"
+    {
+        "sources" "weaver"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "monkey_king_horde_jingu_mastery"
+    {
+        "sources" "monkey_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "undying_horde_decay"
+    {
+        "sources" "undying"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "disruptor_kinetic_field"
+    {
+        "sources" "disruptor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "morphling_adaptive_strike_agi"
+    {
+        "sources" "morphling"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lycan_summon_wolves"
+    {
+        "sources" "lycan"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "rubick_telekinesis"
+    {
+        "sources" "rubick"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "abaddon_borrowed_time"
+    {
+        "sources" "abaddon"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "meepo_earthbind"
+    {
+        "sources" "meepo"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "bane_fiends_grip"
+    {
+        "sources" "bane"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "drow_ranger_horde_frost_arrows"
+    {
+        "sources" "drow_ranger"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "silencer_last_word"
+    {
+        "sources" "silencer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "shadow_demon_disruption"
+    {
+        "sources" "shadow_demon"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "omniknight_hammer_of_purity"
+    {
+        "sources" "omniknight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "lina_horde_dragon_slave"
+    {
+        "sources" "lina"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "abyssal_underlord_firestorm"
+    {
+        "sources" "abyssal_underlord"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "riki_horde_innate_backstab"
+    {
+        "sources" "riki"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "omniknight_horde_hammer_of_purity"
+    {
+        "sources" "omniknight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "medusa_split_shot"
+    {
+        "sources" "medusa"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "centaur_stampede"
+    {
+        "sources" "centaur"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dawnbreaker_solar_guardian"
+    {
+        "sources" "dawnbreaker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "undying_flesh_golem"
+    {
+        "sources" "undying"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "1"
+    }
+    "spirit_breaker_greater_bash"
+    {
+        "sources" "spirit_breaker"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "mirana_invis"
+    {
+        "sources" "mirana"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "shadow_shaman_horde_voodoo"
+    {
+        "sources" "shadow_shaman_holdout"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "medusa_mystic_snake"
+    {
+        "sources" "medusa"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dark_seer_vacuum"
+    {
+        "sources" "dark_seer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "luna_moon_glaive"
+    {
+        "sources" "luna"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "queenofpain_succubus"
+    {
+        "sources" "queenofpain"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "sandking_horde_burrowstrike"
+    {
+        "sources" "sand_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "warlock_fatal_bonds"
+    {
+        "sources" "warlock"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "dark_seer_horde_normal_punch"
+    {
+        "sources" "dark_seer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "oracle_prognosticate"
+    {
+        "sources" "oracle"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "bounty_hunter_shuriken_toss"
+    {
+        "sources" "bounty_hunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "chaos_knight_chaos_bolt_lua"
+    {
+        "sources" "chaos_knight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "omniknight_guardian_angel"
+    {
+        "sources" "omniknight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "beastmaster_summon_raptor"
+    {
+        "sources" "beastmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "1"
+    }
+    "pudge_dismember"
+    {
+        "sources" "pudge"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "zuus_thundergods_wrath"
+    {
+        "sources" "zuus"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "skywrath_mage_mystic_flare"
+    {
+        "sources" "skywrath_mage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "enigma_horde_malefice"
+    {
+        "sources" "enigma"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "mirana_celestial_quiver"
+    {
+        "sources" "mirana"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "medusa_stone_gaze"
+    {
+        "sources" "medusa"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "chaos_knight_armageddon"
+    {
+        "sources" "chaos_knight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "bane_horde_brain_sap"
+    {
+        "sources" "bane"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "necrolyte_horde_reapers_scythe"
+    {
+        "sources" "necrolyte"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "venomancer_venomous_gale"
+    {
+        "sources" "venomancer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "crystal_maiden_crystal_nova"
+    {
+        "sources" "crystal_maiden"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "enigma_malefice"
+    {
+        "sources" "enigma"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "life_stealer_feast"
+    {
+        "sources" "life_stealer"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "bounty_hunter_jinada"
+    {
+        "sources" "bounty_hunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "fel_beast_haunt"
+    {
+        "sources" "npc_dota_neutral_fel_beast"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "rattletrap_jetpack_toggle"
+    {
+        "sources" "rattletrap"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "arc_warden_spark_wraith"
+    {
+        "sources" "arc_warden"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "tinker_rearm"
+    {
+        "sources" "tinker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "razor_unstable_current"
+    {
+        "sources" "razor"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "queenofpain_shadow_strike"
+    {
+        "sources" "queenofpain"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "ancient_apparition_ice_vortex"
+    {
+        "sources" "ancient_apparition"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "luna_lunar_orbit"
+    {
+        "sources" "luna"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "frogmen_congregation_of_the_deep"
+    {
+        "sources" "npc_dota_neutral_ancient_frog"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "witch_doctor_voodoo_restoration"
+    {
+        "sources" "witch_doctor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "rattletrap_battery_assault"
+    {
+        "sources" "rattletrap"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "sniper_headshot"
+    {
+        "sources" "sniper"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "shredder_chakram"
+    {
+        "sources" "shredder"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "nyx_assassin_jolt"
+    {
+        "sources" "nyx_assassin"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "queenofpain_sonic_wave"
+    {
+        "sources" "queenofpain"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "lone_druid_spirit_link"
+    {
+        "sources" "lone_druid"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "visage_soul_assumption_datadriven"
+    {
+        "sources" "visage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "elder_titan_ancestral_spirit"
+    {
+        "sources" "elder_titan"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "bounty_hunter_horde_track"
+    {
+        "sources" "bounty_hunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "muerta_gunslinger"
+    {
+        "sources" "muerta"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "wraith_king_wraithfire_blast_lua"
+    {
+        "sources" "skeleton_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "lina_dragon_slave"
+    {
+        "sources" "lina"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "void_spirit_resonant_pulse"
+    {
+        "sources" "void_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "slark_shadow_dance"
+    {
+        "sources" "slark"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ancient_apparition_chilling_touch"
+    {
+        "sources" "ancient_apparition"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "void_spirit_astral_step"
+    {
+        "sources" "void_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "winter_wyvern_cold_embrace"
+    {
+        "sources" "winter_wyvern"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "bounty_hunter_wind_walk"
+    {
+        "sources" "bounty_hunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "lycan_pack_hunter"
+    {
+        "sources" "lycan"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "crystal_maiden_frostbite"
+    {
+        "sources" "crystal_maiden"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "mud_golem_rock_destroy"
+    {
+        "sources" "npc_dota_neutral_mud_golem;npc_dota_neutral_mud_golem_gold"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "queenofpain_horde_shadow_strike"
+    {
+        "sources" "queenofpain"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "mud_golem_hurl_big_boulder"
+    {
+        "sources" "npc_dota_neutral_mud_golem;npc_dota_neutral_mud_golem_gold"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "pugna_nether_ward"
+    {
+        "sources" "pugna"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "batrider_flaming_lasso"
+    {
+        "sources" "batrider"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dragon_knight_breathe_fire"
+    {
+        "sources" "dragon_knight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "puck_illusory_orb"
+    {
+        "sources" "puck"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "obsidian_destroyer_arcane_orb"
+    {
+        "sources" "obsidian_destroyer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "ringmaster_impalement"
+    {
+        "sources" "ringmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "shredder_timber_chain"
+    {
+        "sources" "shredder"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "magnataur_horde_skewer"
+    {
+        "sources" "magnataur_holdout"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "hoodwink_bushwhack"
+    {
+        "sources" "hoodwink"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "pugna_decrepify"
+    {
+        "sources" "pugna"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "kunkka_ghostship"
+    {
+        "sources" "kunkka"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "ice_shaman_incendiary_bomb"
+    {
+        "sources" "npc_dota_neutral_ice_shaman"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "enraged_wildkin_tornado"
+    {
+        "sources" "npc_dota_neutral_wildkin"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "medusa_gorgon_grasp"
+    {
+        "sources" "medusa"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "kez_grappling_claw"
+    {
+        "sources" "kez"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ancient_apparition_horde_ice_vortex"
+    {
+        "sources" "ancient_apparition"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "shredder_reactive_armor"
+    {
+        "sources" "shredder"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "winter_wyvern_winters_curse"
+    {
+        "sources" "winter_wyvern"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "grimstroke_dark_artistry"
+    {
+        "sources" "grimstroke"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "phoenix_sun_ray"
+    {
+        "sources" "phoenix"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "tinker_laser"
+    {
+        "sources" "tinker"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "skywrath_mage_horde_ancient_seal"
+    {
+        "sources" "skywrath_mage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "alchemist_horde_unstable_concoction_throw"
+    {
+        "sources" "alchemist"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "snapfire_horde_lil_shredder"
+    {
+        "sources" "snapfire"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "chen_penitence"
+    {
+        "sources" "chen"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "alchemist_unstable_concoction"
+    {
+        "sources" "alchemist"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "ancient_apparition_horde_bone_chill"
+    {
+        "sources" "ancient_apparition"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ringmaster_wheel"
+    {
+        "sources" "ringmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "visage_grave_chill"
+    {
+        "sources" "visage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "razor_plasma_field"
+    {
+        "sources" "razor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "kunkka_tidebringer"
+    {
+        "sources" "kunkka"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "warlock_shadow_word"
+    {
+        "sources" "warlock"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "black_dragon_splash_attack"
+    {
+        "sources" "npc_dota_neutral_black_dragon"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "dark_willow_bramble_maze"
+    {
+        "sources" "dark_willow"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lone_druid_true_form"
+    {
+        "sources" "lone_druid"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "black_dragon_dragonhide_aura"
+    {
+        "sources" "npc_dota_neutral_black_dragon"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "arc_warden_magnetic_field"
+    {
+        "sources" "arc_warden"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "death_prophet_silence"
+    {
+        "sources" "death_prophet"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "elder_titan_natural_order"
+    {
+        "sources" "elder_titan"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "lich_frost_shield"
+    {
+        "sources" "lich"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "visage_silent_as_the_grave"
+    {
+        "sources" "visage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "bloodseeker_thirst"
+    {
+        "sources" "bloodseeker"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "centaur_double_edge"
+    {
+        "sources" "centaur"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "treant_natures_grasp"
+    {
+        "sources" "treant"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "ogre_magi_ignite"
+    {
+        "sources" "ogre_magi"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lion_to_hell_and_back"
+    {
+        "sources" "lion"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "rattletrap_power_cogs"
+    {
+        "sources" "rattletrap"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "crystal_maiden_brilliance_aura"
+    {
+        "sources" "crystal_maiden"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "necrolyte_reapers_scythe"
+    {
+        "sources" "necrolyte"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "terrorblade_sunder_datadriven"
+    {
+        "sources" "terrorblade"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "naga_siren_eelskin"
+    {
+        "sources" "naga_siren"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "bex_shriek"
+    {
+        "sources" "bex"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "meepo_ransack"
+    {
+        "sources" "meepo"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "drow_ranger_horde_marksmanship"
+    {
+        "sources" "drow_ranger"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "huskar_life_break"
+    {
+        "sources" "huskar"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "frogmen_water_bubble_large"
+    {
+        "sources" "npc_dota_neutral_ancient_frog_mage"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "zeus_celestial_tempest"
+    {
+        "sources" "zuus"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "tiny_toss"
+    {
+        "sources" "tiny"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "terrorblade_reflection"
+    {
+        "sources" "terrorblade"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "troll_warlord_whirling_axes_ranged"
+    {
+        "sources" "troll_warlord"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "puck_horde_phase_shift_talent"
+    {
+        "sources" "puck"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "oracle_fates_edict"
+    {
+        "sources" "oracle"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "bristleback_warpath"
+    {
+        "sources" "bristleback"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "necrolyte_ghost_shroud"
+    {
+        "sources" "necrolyte"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "faceless_void_horde_time_walk"
+    {
+        "sources" "faceless_void"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "ember_spirit_sleight_of_fist"
+    {
+        "sources" "ember_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "snapfire_firesnap_cookie"
+    {
+        "sources" "snapfire"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "frogmen_water_bubble_small"
+    {
+        "sources" "npc_dota_neutral_froglet_mage"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lina_horde_slow_burn"
+    {
+        "sources" "lina"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "antimage_counterspell"
+    {
+        "sources" "antimage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "forest_troll_high_priest_heal"
+    {
+        "sources" "npc_dota_neutral_forest_troll_high_priest"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "broodmother_insatiable_hunger"
+    {
+        "sources" "broodmother"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "puck_dream_coil"
+    {
+        "sources" "puck"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "troll_warlord_fervor"
+    {
+        "sources" "troll_warlord"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "doom_bringer_scorched_earth"
+    {
+        "sources" "doom_bringer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "tiny_tree_grab"
+    {
+        "sources" "tiny"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "slark_dark_pact"
+    {
+        "sources" "slark"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "oracle_purifying_flames"
+    {
+        "sources" "oracle"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "lion_horde_finger_of_death"
+    {
+        "sources" "lion_holdout"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "borrowed_time_enhancer"
+    {
+        "sources" "abaddon"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "skywrath_mage_mystic_flare_lua"
+    {
+        "sources" "skywrath_mage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "pugna_horde_life_drain"
+    {
+        "sources" "pugna"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "viper_nose_dive"
+    {
+        "sources" "viper"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "phantom_assassin_immaterial"
+    {
+        "sources" "phantom_assassin"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "alchemist_corrosive_weaponry"
+    {
+        "sources" "alchemist"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "leshrac_diabolic_edict"
+    {
+        "sources" "leshrac"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "tidehunter_ravage"
+    {
+        "sources" "tidehunter"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "sandking_scorpion_strike"
+    {
+        "sources" "sand_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "0"
+    }
+    "disruptor_thunder_strike"
+    {
+        "sources" "disruptor"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "templar_assassin_psi_blades"
+    {
+        "sources" "templar_assassin"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "pure"
+        "summon" "0"
+    }
+    "largo_croak_of_genius"
+    {
+        "sources" "largo"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "sandking_burrowstrike"
+    {
+        "sources" "sand_king"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "venomancer_horde_venomous_gale"
+    {
+        "sources" "venomancer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "keeper_of_the_light_bright_speed"
+    {
+        "sources" "keeper_of_the_light"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "ancient_apparition_horde_ice_blast_release"
+    {
+        "sources" "ancient_apparition"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "big_thunder_lizard_frenzy"
+    {
+        "sources" "npc_dota_neutral_big_thunder_lizard"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "lion_impale"
+    {
+        "sources" "lion"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "winter_wyvern_splinter_blast"
+    {
+        "sources" "winter_wyvern"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "earth_spirit_magnetize"
+    {
+        "sources" "earth_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "bane_horde_fiends_grip"
+    {
+        "sources" "bane"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "furbolg_enrage_attack_speed"
+    {
+        "sources" "npc_dota_neutral_polar_furbolg_champion;npc_dota_neutral_polar_furbolg_champion_gold"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "arc_warden_tempest_double"
+    {
+        "sources" "arc_warden"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "1"
+    }
+    "enigma_midnight_pulse"
+    {
+        "sources" "enigma"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "windrunner_focusfire"
+    {
+        "sources" "windrunner"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "techies_suicide"
+    {
+        "sources" "techies"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dragon_knight_elder_dragon_form"
+    {
+        "sources" "dragon_knight"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "nevermore_shadowraze1"
+    {
+        "sources" "nevermore"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "magnataur_skewer"
+    {
+        "sources" "magnataur"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "gyrocopter_side_gunner_spawn_ability"
+    {
+        "sources" "gyrocopter"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "physical"
+        "summon" "1"
+    }
+    "primal_beast_pulverize"
+    {
+        "sources" "primal_beast"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "huskar_inner_fire"
+    {
+        "sources" "huskar"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "spawnlord_master_stomp"
+    {
+        "sources" "npc_dota_neutral_prowler_shaman"
+        "source_kinds" "neutral"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "1"
+    }
+    "venomancer_plague_ward"
+    {
+        "sources" "venomancer"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "physical"
+        "summon" "1"
+    }
+    "black_drake_magic_amplification_aura"
+    {
+        "sources" "npc_dota_neutral_black_drake"
+        "source_kinds" "neutral"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "visage_gravekeepers_cloak"
+    {
+        "sources" "visage"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "ember_spirit_flame_guard"
+    {
+        "sources" "ember_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "winter_wyvern_arctic_burn"
+    {
+        "sources" "winter_wyvern"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "storm_spirit_horde_overload"
+    {
+        "sources" "storm_spirit"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "lycan_feral_impulse"
+    {
+        "sources" "lycan"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" ""
+        "summon" "0"
+    }
+    "skywrath_mage_horde_shield_of_the_scion"
+    {
+        "sources" "skywrath_mage"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" ""
+        "summon" "0"
+    }
+    "magnataur_reverse_polarity"
+    {
+        "sources" "magnataur"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "brewmaster_thunder_clap"
+    {
+        "sources" "brewmaster"
+        "source_kinds" "hero"
+        "passive" "0"
+        "damage" "magical"
+        "summon" "0"
+    }
+    "dragon_knight_wyrms_wrath"
+    {
+        "sources" "dragon_knight"
+        "source_kinds" "hero"
+        "passive" "1"
+        "damage" "magical"
+        "summon" "0"
+    }
+}

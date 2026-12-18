@@ -1,0 +1,22 @@
+<root>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/custom_skills_legacy_loader.js" />
+        <include src="file://{resources}/scripts/custom_game/custom_skills_catalog.js" />
+        <include src="file://{resources}/scripts/custom_game/custom_skills.js" />
+    </scripts>
+    <Panel>
+        <CustomUIElement type="GameSetup" layoutfile="file://{resources}/layout/custom_game/team_select/team_select.xml" />
+        <CustomUIElement type="GameSetup" layoutfile="file://{resources}/layout/custom_game/custom_skills_mode.xml" />
+        <CustomUIElement type="HeroSelection" layoutfile="file://{resources}/layout/custom_game/hero_select/hero_select.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/notifications/barebones_notifications.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/leaderboards/boards.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/battlepass/battlepass.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/demo_controls/hud_hero_demo.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/vote_kick/vote_kick.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/chat_wheel/dota_hud_chat_wheel.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/upgrade_hud/upgrade_hud.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/custom_skills_draft.xml" />
+        <CustomUIElement type="Hud" layoutfile="file://{resources}/layout/custom_game/end_screen/end_screen.xml" />
+        <CustomUIElement type="EndScreen" layoutfile="file://{resources}/layout/custom_game/end_screen/end_screen_2.xml" />
+    </Panel>
+</root>

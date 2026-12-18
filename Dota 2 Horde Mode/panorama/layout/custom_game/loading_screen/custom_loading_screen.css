@@ -1,0 +1,153 @@
+/* Prettified by Source 2 Viewer 21.2.0.0 - https://valveresourceformat.github.io */
+
+.Hoard_ModeLoadingRoot
+{
+	width: 100%;
+	height: 100%;
+	background-color: black;
+}
+
+#GameModeDescription
+{
+	font-size: 27px;
+	text-transform: uppercase;
+	color: #cccccc;
+}
+
+#GameModeHints
+{
+	margin: 10px;
+	font-size: 18px;
+	color: #8f9092;
+}
+
+#GameModeImage
+{
+	horizontal-align: center;
+	width: 200px;
+	height: 150px;
+	box-shadow: black 0.4% 0px 150px 0px;
+}
+
+#TitlePanel
+{
+	horizontal-align: left;
+	vertical-align: bottom;
+	margin-bottom: 150px;
+	margin-left: 100px;
+	flow-children: right;
+}
+
+#OverthrowIcon
+{
+	width: 80px;
+	height: 80px;
+	vertical-align: center;
+	margin-right: 15px;
+}
+
+#Hoard_ModeTitle
+{
+	margin-bottom: -15px;
+	vertical-align: center;
+	text-transform: uppercase;
+	font-size: 80px;
+	color: #cccccc;
+	text-shadow: 2px 2px 2px #000000;
+}
+
+#Hoard_TipOfTheDay
+{
+	width: 1300px;
+	height: 80px;
+	margin-top: 120px;
+	margin-left: 80px;
+	font-size: 20px;
+	flow-children: right;
+}
+
+.AspectRatio4x3 #Hoard_TipOfTheDay
+{
+	width: 1000px;
+	height: 100px;
+	margin-left: 20px;
+}
+
+.AspectRatio16x10 #Hoard_TipOfTheDay
+{
+	margin-left: 20px;
+}
+
+#Hoard_TipOfTheDay_Container
+{
+	width: 1150px;
+	margin-left: 20px;
+	margin-right: 20px;
+	position: 20px 0px 0px;
+	padding: 5px;
+	height: 75px;
+	border-radius: 20px;
+	background-color: rgba(0, 0, 0, 0.93);
+}
+
+.AspectRatio4x3 #Hoard_TipOfTheDay_Container
+{
+	width: 850px;
+	height: 95px;
+}
+
+#Hoard_TipOfTheDay_Text
+{
+	width: 90%;
+	text-align: center;
+	horizontal-align: center;
+	vertical-align: center;
+	color: white;
+}
+
+#Hoard_TipOfTheDay_LeftArrow,#Hoard_TipOfTheDay_RightArrow
+{
+	width: 25px;
+	height: 35px;
+	vertical-align: center;
+}
+
+#Hoard_TipOfTheDay_LeftArrow:active
+{
+	wash-color: #daa520ff;
+	sound: "ui.browser_click_left";
+}
+
+#Hoard_TipOfTheDay_RightArrow:active
+{
+	wash-color: #daa520ff;
+	sound: "ui.browser_click_right";
+}
+
+.SeqImg
+{
+	background-repeat: no-repeat;
+	background-position: 50% 50%;
+	background-size: 100% 100%;
+}
+
+.SeqBg
+{
+	background-repeat: no-repeat;
+	background-position: 50% 50%;
+	background-size: 100% 100%;
+}
+
+#seq_bg
+{
+	animation-name: seq_bg_anim;
+	animation-duration: 30s;
+	animation-timing-function: linear;
+	animation-iteration-count: 1;
+	margin-left: 0px;
+}
+
+@keyframes 'seq_bg_anim'
+{
+}
+

@@ -1,0 +1,515 @@
+/* Prettified by Source 2 Viewer 21.2.0.0 - https://valveresourceformat.github.io */
+
+.UpperPanel
+{
+	width: 100%;
+	height: 100%;
+}
+
+#VoteKickButton
+{
+	vertical-align: top;
+	horizontal-align: left;
+	width: 150px;
+	height: 25px;
+	background-color: rgba(255, 83, 71, 0.6);
+	border-radius: 5px;
+	margin-top: 40px;
+	margin-left: 45px;
+	opacity: 0.65;
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	transition-property: opacity;
+	transition-duration: 0.2s;
+}
+
+#VoteKickButton:hover
+{
+	opacity: 1;
+}
+
+#VoteKickButtonLabel
+{
+	vertical-align: center;
+	horizontal-align: center;
+	text-transform: uppercase;
+	color: white;
+	letter-spacing: 1px;
+	font-weight: semi-bold;
+}
+
+#VoteInProgress
+{
+	vertical-align: center;
+	horizontal-align: left;
+	width: 400px;
+	height: 300px;
+}
+
+#Votekick
+{
+	height: 100%;
+	width: 100%;
+	background-color: gradient( linear, 0% 0%, 0% 25%, from( #232326 ), to( #1c1d20 ) );
+	box-shadow: #00000099 0px 0px 8px 0px;
+	border: 2px solid #32383677;
+	border-left: 0px;
+	flow-children: down;
+	opacity: 0;
+	transform: translateX(-400px);
+	transition-property: opacity, transform;
+	transition-duration: 0.15s;
+}
+
+#VoteHeader
+{
+	margin-top: 1px;
+	margin-bottom: 1px;
+	width: 100%;
+	height: 50px;
+	background-color:gradient( linear, 0% 0%, 100% 50%, from( #444444aa ), to( #1c1d20 ) );
+	flow-children: right;
+}
+
+#ActiveVoteHeader
+{
+	flow-children: right;
+	width: 100%;
+	height: 50px;
+}
+
+#ActiveVoteHeader > Label
+{
+	margin-left: 10px;
+	vertical-align: center;
+	font-size: 25px;
+	font-weight: semi-bold;
+	color: white;
+}
+
+#FinishedVoteHeader
+{
+	visibility: collapse;
+	width: 100%;
+	height: 50px;
+}
+
+#FinishedVoteHeader > Label
+{
+	margin-left: 10px;
+	vertical-align: center;
+	font-size: 25px;
+	font-weight: semi-bold;
+	color: white;
+}
+
+#StarterIcon
+{
+	width: 60px;
+	height: 32px;
+	vertical-align: center;
+	background-color: rgba(0, 0, 0, 0.87);
+	border: 1px solid #000;
+	margin-left: 8px;
+	margin-right: 5px;
+}
+
+#StarterName
+{
+	vertical-align: center;
+	width: 250px;
+	font-size: 22px;
+	letter-spacing: 1px;
+	text-overflow: shrink;
+	white-space: nowrap;
+}
+
+#VoteInfo
+{
+	width: 100%;
+	height: 200px;
+	padding: 15px;
+	padding-top: 5px;
+	flow-children: down;
+}
+
+#KickInfo
+{
+	width: 100%;
+	flow-children: down;
+}
+
+#KickLabel
+{
+	width: 120px;
+	font-size: 25px;
+	color: white;
+	font-weight: thin;
+	margin-bottom: 5px;
+}
+
+#TargetInfo
+{
+	flow-children: right;
+	width: 80%;
+}
+
+#TargetIcon
+{
+	width: 60px;
+	height: 32px;
+	vertical-align: center;
+	background-color: rgba(0, 0, 0, 0.87);
+	border: 1px solid #000;
+	margin-right: 5px;
+}
+
+#TargetName
+{
+	vertical-align: center;
+	font-size: 22px;
+	letter-spacing: 1px;
+	text-overflow: shrink;
+	white-space: nowrap;
+	max-width: 220px;
+}
+
+#QuestionMark
+{
+	vertical-align: center;
+	font-size: 20px;
+	color: white;
+}
+
+#VoteProgress
+{
+	vertical-align: center;
+	horizontal-align: right;
+	width: 100px;
+	height: 200px;
+	margin-right: -20px;
+	flow-children: down;
+}
+
+#Agree,#Disagree
+{
+	margin: 2px;
+	width: 80%;
+	height: 40%;
+	horizontal-align: right;
+	flow-children: right;
+}
+
+#AgreeIcon,#DisagreeIcon
+{
+	width: 34px;
+	height: 34px;
+	vertical-align: center;
+	margin-right: 10px;
+}
+
+#AgreeIcon
+{
+	wash-color: #51c44d;
+}
+
+#DisagreeIcon
+{
+	wash-color: #f55142;
+}
+
+#AgreeCount,#DisagreeCount
+{
+	vertical-align: center;
+	font-size: 35px;
+}
+
+#AgreeCount
+{
+	color: #51c44d;
+}
+
+#DisagreeCount
+{
+	color: #f55142;
+}
+
+#VoteChoice
+{
+	width: 100%;
+	height: 50px;
+}
+
+#ActiveVote
+{
+	width: 100%;
+	height: 100%;
+	flow-children: right;
+	visibility: collapse;
+}
+
+#VoteYes,#VoteNo
+{
+	margin-left: 80px;
+	width: 100px;
+	height: 30px;
+	border-radius: 5px;
+	background-color: #cc333311;
+}
+
+#VoteYes
+{
+	background-color: #33cc4511;
+}
+
+#VoteNo
+{
+	margin-left: 40px;
+}
+
+#VoteYes:hover,#VoteNo:hover
+{
+	border: 1px solid #ff3c22aa;
+	background-color: #aa373344;
+	brightness: 1.2;
+}
+
+#VoteYes:hover
+{
+	border: 1px solid #22ff4baa;
+	background-color: #33aa3744;
+}
+
+#VoteYes > Label,#VoteNo > Label
+{
+	margin: 0px 24px 0px 24px;
+	font-size: 20px;
+	vertical-align: middle;
+	horizontal-align: center;
+	color: #ff6666;
+	letter-spacing: normal;
+	text-transform: uppercase;
+}
+
+#VoteYes > Label
+{
+	color: #66ff75;
+}
+
+#VoteYes:hover > Label,#VoteNo:hover > Label
+{
+	color: white;
+}
+
+#HasVoted
+{
+	visibility: visible;
+	height: 100%;
+	width: 45%;
+	horizontal-align: right;
+	flow-children: right;
+	visibility: collapse;
+}
+
+#LocalVote
+{
+	vertical-align: center;
+	font-size: 24px;
+	color: white;
+}
+
+#LocalChoice
+{
+	vertical-align: center;
+	font-size: 24px;
+	color: white;
+	margin-left: 5px;
+	text-transform: uppercase;
+	font-weight: semi-bold;
+}
+
+#InitiateVote
+{
+	vertical-align: center;
+	horizontal-align: center;
+	width: 800px;
+	height: 500px;
+	background-color: gradient( linear, 0% 0%, 0% 25%, from( #232326 ), to( #1c1d20 ) );
+	box-shadow: #00000099 0px 0px 8px 0px;
+	perspective-origin: 62% 5% invert;
+	border: 2px solid #32383677;
+	padding: 10px;
+	opacity: 0;
+	visibility: collapse;
+	transform: translateY(800px);
+	transition-property: transform, opacity;
+	transition-duration: 0.3s;
+}
+
+#VoteKickLabel
+{
+	vertical-align: top;
+	horizontal-align: center;
+	color: tomato;
+	font-size: 28px;
+	text-transform: uppercase;
+	font-weight: semi-bold;
+	margin-top: 5px;
+}
+
+#ClosePanel
+{
+	width: 40px;
+	height: 40px;
+	background-image: url("s2r://panorama/images/x_close_png.vtex");
+	background-size: 100% 100%;
+	horizontal-align: right;
+	background-repeat: no-repeat;
+	background-position: center;
+	vertical-align: top;
+	wash-color: #777;
+	opacity: 0.5;
+	z-index: 2;
+	transition-property: opacity, wash-color;
+	transition-delay: 0.0s;
+	transition-duration: 0.2s;
+	transition-timing-function: ease-out;
+}
+
+#ClosePanel:hover
+{
+	wash-color: white;
+	opacity: 1;
+}
+
+#PlayerContainer
+{
+	vertical-align: bottom;
+	width: 100%;
+	height: 85%;
+	margin-top: 60px;
+	flow-children: down;
+}
+
+.Player
+{
+	width: 100%;
+	height: 80px;
+	flow-children: right;
+	margin-bottom: 20px;
+	border-radius: 10px;
+	transition-property: background-color;
+	transition-duration: .25s;
+}
+
+.Player:hover
+{
+	background-color:gradient( linear, 0% 0%, 100% 50%, from( #FF634733 ), color-stop( 0.8, #1E1528 ), to( #584e6900 ) );
+}
+
+#PlayerColor
+{
+	width: 4px;
+	height: 95%;
+	vertical-align: center;
+}
+
+#PlayerAvatar
+{
+	width: 80px;
+	height: 100%;
+	vertical-align: center;
+	border: 4px solid #2b2b2b;
+	margin-right: 5px;
+}
+
+#HeroIcon
+{
+	width: 100px;
+	height: 55px;
+	vertical-align: bottom;
+	background-color: rgba(0, 0, 0, 0.87);
+	border: 1px solid #000;
+	margin-bottom: 3px;
+	border-radius: 5px;
+}
+
+#PlayerNameScoreboard
+{
+	width: 300px;
+	margin-left: -100px;
+	font-size: 22px;
+	letter-spacing: 1px;
+	text-overflow: shrink;
+	white-space: nowrap;
+}
+
+#KickPlayer
+{
+	margin-right: 30px;
+	vertical-align: center;
+	horizontal-align: right;
+	width: 100px;
+	height: 30px;
+	background-color: rgba(255, 0, 255, 0.2);
+	border-radius: 5px;
+	background-color: #cc333311;
+}
+
+#KickPlayer:hover
+{
+	border: 1px solid #ff3c22aa;
+	background-color: #aa373344;
+}
+
+#KickPlayer > Label
+{
+	margin: 0px 24px 0px 24px;
+	font-size: 16px;
+	vertical-align: middle;
+	horizontal-align: center;
+	color: #ff6666;
+	letter-spacing: normal;
+	text-transform: uppercase;
+}
+
+#KickPlayer:hover > Label
+{
+	color: white;
+}
+
+#ErrorLabel
+{
+	vertical-align: bottom;
+	horizontal-align: center;
+	color: #ff6666;
+	text-transform: uppercase;
+	opacity: 1;
+}
+
+.FlashWhite
+{
+	animation-name: Flash;
+	animation-duration: 0.5s;
+	animation-timing-function: ease-in;
+	animation-iteration-count: 3;
+}
+
+@keyframes 'Flash'
+{
+	0%
+	{
+		color: #ff6666;
+	}
+	
+	50%
+	{
+		color: white;
+	}
+	
+	100%
+	{
+		color: #ff6666;
+	}
+	
+}
+

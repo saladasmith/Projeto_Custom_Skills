@@ -68,7 +68,7 @@ function modifier_horde_fountain_aura_heal:OnIntervalThink()
 end
 
 function modifier_horde_fountain_aura_heal:GetModifierHealthRegenPercentage(params)
-	return 5
+	return 8
 end
 
 function modifier_horde_fountain_aura_heal:GetModifierTotalPercentageManaRegen(params)

@@ -6724,7 +6724,7 @@
 		//----------------------------------------------------------------
 		
 		"Ability1"					""			// Ability 1.
-		"Ability2"					""			// Ability 2.
+		"Ability2"					"mega_tower_strafe"	// Mega Tower Stats.
 		"Ability3"					""			// Ability 3.
 		"Ability4"					""			// Ability 4.
 		"Ability5"					""			// Ability 5.
@@ -12949,5 +12949,50 @@
 
 		//Inventory
 		"HasInventory"					"1"
+	}
+
+	// Special allied creep: Forest Troll High Priest with reduced support abilities.
+	"npc_dota_creature_special_troll_healer"
+	{
+		"BaseClass" "npc_dota_creature"
+		"Model" "models/creeps/neutral_creeps/n_creep_forest_trolls/n_creep_forest_troll_high_priest.vmdl"
+		"vscripts" "AI/Defenders/RadiantDefenderAI.lua"
+		"SoundSet" "n_creep_Ranged"
+		"Level" "2"
+		"ModelScale" "0.90"
+		"CanBeDominated" "0"
+		"Ability1" "horde_special_troll_heal"
+		"Ability2" "horde_special_troll_mana_aura"
+		"Ability3" "horde_special_troll_unholy_aura"
+		"Ability4" "creep_piercing"
+		"ArmorPhysical" "0"
+		"AttackCapabilities" "DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin" "28"
+		"AttackDamageMax" "34"
+		"AttackRate" "2"
+		"BaseAttackSpeed" "125"
+		"AttackAnimationPoint" "0.3"
+		"AttackAcquisitionRange" "300"
+		"AttackRange" "500"
+		"ProjectileModel" "particles/base_attacks/ranged_badguy.vpcf"
+		"ProjectileSpeed" "1500"
+		"RingRadius" "50"
+		"HealthBarOffset" "170"
+		"BountyXP" "28"
+		"BountyGoldMin" "16"
+		"BountyGoldMax" "18"
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed" "290"
+		"MovementTurnRate" "0.9"
+		"StatusHealth" "450"
+		"StatusHealthRegen" "0.5"
+		"StatusMana" "500"
+		"StatusManaRegen" "1.0"
+		"VisionDaytimeRange" "1400"
+		"VisionNighttimeRange" "800"
+		"TeamName" "DOTA_TEAM_BADGUYS"
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_BASIC"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
 	}
 }

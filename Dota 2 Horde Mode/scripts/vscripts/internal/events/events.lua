@@ -3,6 +3,7 @@ function GameMode:_OnGameRulesStateChange(newState)
     if newState == DOTA_GAMERULES_STATE_WAIT_FOR_PLAYERS_TO_LOAD then
         self.bSeenWaitForPlayers = true
     elseif newState == DOTA_GAMERULES_STATE_HERO_SELECTION then
+        GameMode:LockCustomSkillsMode()
         --In case noone pressed vote buttons, prepare data
 
         _G.GameMode.difficulty_name = "Medium"
@@ -24,6 +25,7 @@ function GameMode:_OnGameRulesStateChange(newState)
         
     elseif newState == DOTA_GAMERULES_STATE_STRATEGY_TIME then
         GameMode:ForceAssignHeroes()
+        GameMode:BeginCustomSkillsDraft()
     end
 end
 

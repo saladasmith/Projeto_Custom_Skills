@@ -1,0 +1,58 @@
+/* Prettified by Source 2 Viewer 21.2.0.0 - https://valveresourceformat.github.io */
+
+.UpperPanel
+{
+	width: 100%;
+	height: 100%;
+}
+
+#LevelUpTower
+{
+	width: 100%;
+	height: 36px;
+	tooltip-position: top;
+	tooltip-body-position: 50% 50%;
+	z-index: 2;
+	transition-property: opacity, brightness;
+	transition-timing-function: ease-in-out;
+	transition-duration: .12s;
+}
+
+#LevelUpTowerButton
+{
+	horizontal-align: center;
+	width: 90%;
+	height: 36px;
+	background-image: url("s2r://panorama/images/hud/reborn/levelup_button_2_psd.vtex");
+	background-size: 100% 100%;
+	background-position: 50% 50%;
+	background-repeat: no-repeat;
+	transition-property: opacity, brightness, pre-transform-scale2d;
+	transition-timing-function: ease-in-out;
+	transition-duration: .12s;
+}
+
+#LevelUpTowerButtonIcon
+{
+	horizontal-align: center;
+	vertical-align: middle;
+	width: 24px;
+	height: 24px;
+	background-image: url("s2r://panorama/images/hud/reborn/levelup_plus_well_psd.vtex");
+	background-size: 100% 100%;
+	background-position: 50% 50%;
+	background-repeat: no-repeat;
+	transition-property: background-image;
+	transition-duration: .12s;
+}
+
+#LevelUpTower:hover #LevelUpTowerButton
+{
+	brightness: 1.4;
+}
+
+#LevelUpTower:hover #LevelUpTowerButtonIcon
+{
+	background-image: url("s2r://panorama/images/hud/reborn/levelup_plus_fill_psd.vtex");
+}
+

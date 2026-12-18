@@ -142,6 +142,7 @@ function GameMode:FixShrines()
 			if hSanctuary then hNewShrine:RemoveAbilityByHandle(hSanctuary) end
 			hSanctuary = hNewShrine:AddAbility("filler_ability")
 			hSanctuary:SetLevel(1)
+			hNewShrine:AddNewModifier(hNewShrine, hSanctuary, "modifier_heal_cdr", {})
 			hSanctuary:StartCooldown(hSanctuary:GetCooldown(1)+PRE_GAME_TIME)
 			hNewShrine:SetInvulnCount(1)
 			table.insert(GameMode.hShrines, hNewShrine:entindex())

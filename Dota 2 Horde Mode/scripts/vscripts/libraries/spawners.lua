@@ -227,6 +227,7 @@ function Spawner:Spawn(keys)
     for i=1,units_to_spawn do
         CreateUnitByNameAsync(keys.unit, point, true, nil, nil, DOTA_TEAM_BADGUYS, function(hUnit) Spawner:UnitParams(hUnit, keys, playerCount, difficulty, waypoint) end)
     end
+
 end
 
 function Spawner:SpawnTimer(keys)
@@ -300,7 +301,11 @@ function Spawner:SpawnFriend(keys)
             if unit_level > 0 then
                 unitArray[i]:AddAbility("creep_enhancer")
                 local stat = unitArray[i]:FindAbilityByName("creep_enhancer")
-                stat:SetLevel(unit_level)
+                if stat then
+                    stat:SetLevel(unit_level)
+                    local modifier = unitArray[i]:FindModifierByName("modifier_creep_enhancer")
+                    if modifier then modifier:ForceRefresh() end
+                end
             end
             unitArray[i].targetWaypoint = waypointEntity
             ExecuteOrderFromTable({ 
@@ -310,6 +315,36 @@ function Spawner:SpawnFriend(keys)
                 Queue = true
             })
             spawned_units = spawned_units + 1
+        end
+    end
+    -- O Troll High Priest substitui o antigo par especial e nasce aliado dos Radiant.
+    local trollAlreadyAlive = false
+    local nearbyUnits = FindUnitsInRadius(
+        DOTA_TEAM_GOODGUYS, point, nil, -1,
+        DOTA_UNIT_TARGET_TEAM_FRIENDLY,
+        DOTA_UNIT_TARGET_HERO + DOTA_UNIT_TARGET_BASIC,
+        DOTA_UNIT_TARGET_FLAG_NONE, FIND_ANY_ORDER, false
+    )
+    for _, existingUnit in pairs(nearbyUnits) do
+        if existingUnit:GetUnitName() == "npc_dota_creature_special_troll_healer" and existingUnit:IsAlive() then
+            trollAlreadyAlive = true
+            break
+        end
+    end
+
+    if not trollAlreadyAlive and RandomInt(1, 100) <= 20 then
+        local hTroll = CreateUnitByName("npc_dota_creature_special_troll_healer", point, true, nil, nil, DOTA_TEAM_GOODGUYS)
+        if hTroll then
+            hTroll:SetModelScale(hTroll:GetModelScale() * (5.0 / 3.0))
+            hTroll.targetWaypoint = waypointEntity
+            hTroll:SetInitialGoalEntity(Entities:FindByName(nil, waypointEntity))
+            ExecuteOrderFromTable({
+                UnitIndex = hTroll:GetEntityIndex(),
+                OrderType = DOTA_UNIT_ORDER_ATTACK_MOVE,
+                Position = waypoint,
+                Queue = true
+            })
+            EmitGlobalSound("Horde.SpecialCreeps.Respawn")
         end
     end
     Spawner:CheckLycanFriends(keys)

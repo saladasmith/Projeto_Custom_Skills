@@ -1,4 +1,16 @@
 
+require('units/friendly_creeps/aura_chief_warrior')
+require('units/friendly_creeps/aura_mage_creep')
+require('units/friendly_creeps/aura_special_troll')
+
+LinkLuaModifier("modifier_aura_chief_warrior", "units/friendly_creeps/aura_chief_warrior", LUA_MODIFIER_MOTION_NONE)
+LinkLuaModifier("modifier_aura_chief_warrior_ally", "units/friendly_creeps/aura_chief_warrior", LUA_MODIFIER_MOTION_NONE)
+LinkLuaModifier("modifier_aura_mage_creep", "units/friendly_creeps/aura_mage_creep", LUA_MODIFIER_MOTION_NONE)
+LinkLuaModifier("modifier_aura_mage_creep_ally", "units/friendly_creeps/aura_mage_creep", LUA_MODIFIER_MOTION_NONE)
+LinkLuaModifier("modifier_aura_special_troll", "units/friendly_creeps/aura_special_troll", LUA_MODIFIER_MOTION_NONE)
+LinkLuaModifier("modifier_aura_special_troll_ally", "units/friendly_creeps/aura_special_troll", LUA_MODIFIER_MOTION_NONE)
+LinkLuaModifier("modifier_heal_cdr", "tower_buff", LUA_MODIFIER_MOTION_NONE)
+
 require('internal/util')
 require('maplogic/init')
 require('gamemode')
@@ -96,3 +108,5 @@ function Activate()
 end
 
 
+
+require("tower_buff") -- v7.1

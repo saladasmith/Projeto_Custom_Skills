@@ -1,0 +1,57 @@
+.CustomSkillsModeRoot {
+    width: 100%;
+    height: 100%;
+    horizontal-align: right;
+    vertical-align: bottom;
+    margin-bottom: 28px;
+    margin-right: 24px;
+    z-index: 1000;
+}
+
+.ModeCard {
+    width: 390px;
+    flow-children: down;
+    padding: 16px 20px 18px 20px;
+    background-color: gradient(linear, 0% 0%, 0% 100%, from(#202a32f5), to(#0d1318f5));
+    border: 1px solid #a18d5e;
+    box-shadow: #000000aa 0px 4px 16px 0px;
+}
+
+.ModeTitle {
+    color: #e8d9b0;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.ModeStatus {
+    margin-top: 6px;
+    color: #c7d6dc;
+    font-size: 16px;
+}
+
+.ModeNote {
+    margin-top: 4px;
+    color: #82949e;
+    font-size: 13px;
+}
+
+.ModeButtons {
+    width: 100%;
+    margin-top: 12px;
+    flow-children: right;
+}
+
+.ModeButton {
+    width: fill-parent-flow(1);
+    height: 42px;
+    margin-right: 8px;
+    background-color: #35434c;
+    border: 1px solid #647783;
+}
+
+.ModeButton:last-child { margin-right: 0; }
+.ModeButton Label { horizontal-align: center; vertical-align: center; color: #e5e9e9; font-size: 15px; font-weight: bold; }
+.ModeButton:hover { brightness: 1.35; }
+.ModeButton.Selected { background-color: #715c2a; border-color: #d7ba70; }
+.ModeButton.Disabled { saturation: 0.25; wash-color: #555555; }
